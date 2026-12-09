@@ -1,0 +1,1282 @@
+{
+ "note": "Values read by eye from the published combo_NNN.png in End_plates_verification_S355.zip (https://www.ideastatica.com/support-center/verification-examples/bolted-end-plate-connections-verification-ec). Labels are integers as printed (kN, mm, %). A label partly hidden by a marker or cut by the axes edge is null; the reason is in \"unreadable\". Nothing here is interpolated. Row order: row 1 (top, extended part) to row 5 (bottom).",
+ "fields": {
+  "idea_force_kN": "brown number under each orange diamond: IDEA bolt-row tension F_t,Ed per row",
+  "blue_label_kN": "dark-blue \"NNN kN\" at the end of the blue bar: hand-calc reduced row resistance F_tr,Rd",
+  "grey_label_kN": "grey \"(NNN)\" at the end of the grey bar: hand-calc row resistance before the triangular limit; drawn only where it differs from the blue bar",
+  "pivot_label_kN": "red \"pivot (NNN kN)\" annotation; null when there is no pivot",
+  "geometry_labels": "front view title, \"e = .. w = .. mm\" dimension (the letters before the numbers are under the BEAM box), \u00d8 label, END PLATE box, BEAM box; row heights from the side view (the front-view row-1 label is partly under the \u00d8 box). Row-height labels are the exact heights (.5 mm) rounded, not consistently up or down.",
+  "crosscheck": "computed, not read: idea_px = pixel centre of the orange diamond (tools/end_plate_png.py); model_reduced = tools/end_plate_cm.py; png_w, png_b_p = pixel-measured w and b_p"
+ },
+ "findings": [
+  "All 13 utilisation boxes agree with the xlsx percentages after rounding to 0.1.",
+  "All e, w, b_p labels agree with the pixel measurement in end_plates_png.json; e = (b_p - w)/2 in every case.",
+  "Where the row-5 diamond touches the y axis (124, 175, 178, 186, 298, 147) the diamond is clipped at x = 0; tools/end_plate_png.py now takes the centre as the right tip minus 16 px and agrees with the printed labels (0 to 5 kN). Over all 13 cases the readable IDEA labels and the pixel centres differ by at most 1.1 kN."
+ ],
+ "cases": [
+  {
+   "combo": 164,
+   "source": "combo_164.png",
+   "title": "reduction starts at row 2",
+   "xlsx": {
+    "t": 20.0,
+    "d": 20,
+    "mode3_row_cm": 2,
+    "M_cm": 376.0,
+    "M_cbfem": 382.0,
+    "bolts_ut": 99.39,
+    "plates_ut": 0.61,
+    "welds_ut": 98.2
+   },
+   "idea_force_kN": [
+    280,
+    266,
+    237,
+    115,
+    8
+   ],
+   "blue_label_kN": [
+    231,
+    282,
+    null,
+    null,
+    30
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    282,
+    282,
+    282
+   ],
+   "pivot_label_kN": 282,
+   "idea_utilization": {
+    "bolts": 99.4,
+    "plates": 0.6,
+    "welds": 98.2,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M20 / t_ep = 20 mm",
+    "e": 40,
+    "w": 150,
+    "bolt_dia": 20,
+    "side_t": 20,
+    "end_plate": {
+     "t": 20,
+     "b_p": 230,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     651,
+     470,
+     350,
+     170,
+     50
+    ]
+   },
+   "unreadable": {
+    "blue_row3": "label \"2?? kN\", digits 2-3 under the row-3 diamond",
+    "blue_row4": "label \"?02 kN\", first digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     280.5,
+     266.8,
+     237.2,
+     115.2,
+     8.4
+    ],
+    "model_reduced": [
+     231.2,
+     282.2,
+     210.3,
+     102.3,
+     30.3
+    ],
+    "model_pivot_row": 2,
+    "png_w": 150.0,
+    "png_b_p": 230.0,
+    "exact_row_heights": [
+     650.5,
+     470.5,
+     350.5,
+     170.5,
+     50.5
+    ]
+   }
+  },
+  {
+   "combo": 3,
+   "source": "combo_003.png",
+   "title": "no reduction",
+   "xlsx": {
+    "t": 8.0,
+    "d": 16,
+    "mode3_row_cm": 0,
+    "M_cm": 149.0,
+    "M_cbfem": 124.0,
+    "bolts_ut": 86.51,
+    "plates_ut": 3.32,
+    "welds_ut": 98.07
+   },
+   "idea_force_kN": [
+    156,
+    148,
+    145,
+    90,
+    29
+   ],
+   "blue_label_kN": [
+    64,
+    102,
+    100,
+    100,
+    107
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "pivot_label_kN": null,
+   "idea_utilization": {
+    "bolts": 86.5,
+    "plates": 3.3,
+    "welds": 98.1,
+    "collapse": "Plate collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M16 / t_ep = 8 mm",
+    "e": 40,
+    "w": 170,
+    "bolt_dia": 16,
+    "side_t": 8,
+    "end_plate": {
+     "t": 8,
+     "b_p": 250,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     651,
+     476,
+     356,
+     176,
+     55
+    ]
+   },
+   "unreadable": {},
+   "crosscheck": {
+    "idea_px": [
+     156.6,
+     148.1,
+     145.0,
+     90.6,
+     28.9
+    ],
+    "model_reduced": [
+     64.3,
+     100.8,
+     99.9,
+     99.9,
+     105.9
+    ],
+    "model_pivot_row": 0,
+    "png_w": 170.0,
+    "png_b_p": 250.0,
+    "exact_row_heights": [
+     650.5,
+     475.5,
+     355.5,
+     175.5,
+     55.5
+    ]
+   }
+  },
+  {
+   "combo": 19,
+   "source": "combo_019.png",
+   "title": "no reduction",
+   "xlsx": {
+    "t": 12.0,
+    "d": 20,
+    "mode3_row_cm": 0,
+    "M_cm": 272.0,
+    "M_cbfem": 278.0,
+    "bolts_ut": 90.72,
+    "plates_ut": 3.81,
+    "welds_ut": 98.26
+   },
+   "idea_force_kN": [
+    254,
+    255,
+    239,
+    226,
+    42
+   ],
+   "blue_label_kN": [
+    114,
+    192,
+    192,
+    null,
+    209
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "pivot_label_kN": null,
+   "idea_utilization": {
+    "bolts": 90.7,
+    "plates": 3.8,
+    "welds": 98.3,
+    "collapse": "Plate collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M20 / t_ep = 12 mm",
+    "e": 40,
+    "w": 140,
+    "bolt_dia": 20,
+    "side_t": 12,
+    "end_plate": {
+     "t": 12,
+     "b_p": 220,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     656,
+     465,
+     335,
+     176,
+     45
+    ]
+   },
+   "unreadable": {
+    "blue_row4": "label \"19? kN\", third digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     253.8,
+     255.6,
+     239.5,
+     226.2,
+     42.2
+    ],
+    "model_reduced": [
+     114.4,
+     192.1,
+     191.5,
+     191.5,
+     211.1
+    ],
+    "model_pivot_row": 0,
+    "png_w": 140.0,
+    "png_b_p": 220.0,
+    "exact_row_heights": [
+     655.5,
+     465.5,
+     335.5,
+     175.5,
+     45.5
+    ]
+   }
+  },
+  {
+   "combo": 124,
+   "source": "combo_124.png",
+   "title": "no reduction",
+   "xlsx": {
+    "t": 24.0,
+    "d": 27,
+    "mode3_row_cm": 0,
+    "M_cm": 784.0,
+    "M_cbfem": 613.0,
+    "bolts_ut": 99.79,
+    "plates_ut": 1.36,
+    "welds_ut": 98.3
+   },
+   "idea_force_kN": [
+    527,
+    478,
+    440,
+    116,
+    5
+   ],
+   "blue_label_kN": [
+    null,
+    490,
+    490,
+    490,
+    490
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "pivot_label_kN": null,
+   "idea_utilization": {
+    "bolts": 99.8,
+    "plates": 1.4,
+    "welds": 98.3,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M27 / t_ep = 24 mm",
+    "e": 40,
+    "w": 170,
+    "bolt_dia": 27,
+    "side_t": 24,
+    "end_plate": {
+     "t": 24,
+     "b_p": 250,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     641,
+     460,
+     350,
+     150,
+     40
+    ]
+   },
+   "unreadable": {
+    "blue_row1": "label \"45? kN\", third digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     528.1,
+     478.7,
+     440.7,
+     116.5,
+     5.3
+    ],
+    "model_reduced": [
+     457.5,
+     490.4,
+     490.4,
+     490.4,
+     490.4
+    ],
+    "model_pivot_row": 0,
+    "png_w": 170.0,
+    "png_b_p": 250.0,
+    "exact_row_heights": [
+     640.5,
+     460.5,
+     350.5,
+     150.5,
+     40.5
+    ]
+   }
+  },
+  {
+   "combo": 182,
+   "source": "combo_182.png",
+   "title": "reduction starts at row 1",
+   "xlsx": {
+    "t": 16.0,
+    "d": 16,
+    "mode3_row_cm": 1,
+    "M_cm": 220.0,
+    "M_cbfem": 234.0,
+    "bolts_ut": 99.46,
+    "plates_ut": 0.07,
+    "welds_ut": 98.01
+   },
+   "idea_force_kN": [
+    180,
+    160,
+    147,
+    52,
+    5
+   ],
+   "blue_label_kN": [
+    181,
+    132,
+    101,
+    null,
+    13
+   ],
+   "grey_label_kN": [
+    null,
+    181,
+    181,
+    181,
+    181
+   ],
+   "pivot_label_kN": 181,
+   "idea_utilization": {
+    "bolts": 99.5,
+    "plates": 0.1,
+    "welds": 98.0,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M16 / t_ep = 16 mm",
+    "e": 50,
+    "w": 150,
+    "bolt_dia": 16,
+    "side_t": 16,
+    "end_plate": {
+     "t": 16,
+     "b_p": 250,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     636,
+     465,
+     356,
+     156,
+     46
+    ]
+   },
+   "unreadable": {
+    "blue_row4": "label \"?4 kN\", first digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     180.1,
+     159.9,
+     147.5,
+     51.7,
+     5.1
+    ],
+    "model_reduced": [
+     180.9,
+     132.5,
+     101.2,
+     44.3,
+     12.9
+    ],
+    "model_pivot_row": 1,
+    "png_w": 150.0,
+    "png_b_p": 250.0,
+    "exact_row_heights": [
+     635.5,
+     465.5,
+     355.5,
+     155.5,
+     45.5
+    ]
+   }
+  },
+  {
+   "combo": 195,
+   "source": "combo_195.png",
+   "title": "reduction starts at row 1",
+   "xlsx": {
+    "t": 24.0,
+    "d": 20,
+    "mode3_row_cm": 1,
+    "M_cm": 341.0,
+    "M_cbfem": 389.0,
+    "bolts_ut": 99.43,
+    "plates_ut": 0.09,
+    "welds_ut": 98.02
+   },
+   "idea_force_kN": [
+    281,
+    257,
+    232,
+    94,
+    6
+   ],
+   "blue_label_kN": [
+    null,
+    200,
+    150,
+    null,
+    23
+   ],
+   "grey_label_kN": [
+    null,
+    282,
+    282,
+    282,
+    282
+   ],
+   "pivot_label_kN": 274,
+   "idea_utilization": {
+    "bolts": 99.4,
+    "plates": 0.1,
+    "welds": 98.0,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M20 / t_ep = 24 mm",
+    "e": 40,
+    "w": 150,
+    "bolt_dia": 20,
+    "side_t": 24,
+    "end_plate": {
+     "t": 24,
+     "b_p": 230,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     651,
+     476,
+     356,
+     176,
+     55
+    ]
+   },
+   "unreadable": {
+    "blue_row1": "label \"?74 kN\", first digit under the pivot dot (pivot label reads 274)",
+    "blue_row4": "label \"7? kN\", second digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     281.0,
+     257.1,
+     232.2,
+     94.3,
+     6.3
+    ],
+    "model_reduced": [
+     273.8,
+     200.2,
+     149.7,
+     73.9,
+     23.4
+    ],
+    "model_pivot_row": 1,
+    "png_w": 150.0,
+    "png_b_p": 230.0,
+    "exact_row_heights": [
+     650.5,
+     475.5,
+     355.5,
+     175.5,
+     55.5
+    ]
+   }
+  },
+  {
+   "combo": 175,
+   "source": "combo_175.png",
+   "title": "reduction starts at row 1",
+   "xlsx": {
+    "t": 26.0,
+    "d": 27,
+    "mode3_row_cm": 1,
+    "M_cm": 627.0,
+    "M_cbfem": 641.0,
+    "bolts_ut": 99.24,
+    "plates_ut": 1.13,
+    "welds_ut": 98.13
+   },
+   "idea_force_kN": [
+    525,
+    466,
+    423,
+    41,
+    4
+   ],
+   "blue_label_kN": [
+    null,
+    377,
+    282,
+    139,
+    44
+   ],
+   "grey_label_kN": [
+    null,
+    511,
+    511,
+    511,
+    511
+   ],
+   "pivot_label_kN": 504,
+   "idea_utilization": {
+    "bolts": 99.2,
+    "plates": 1.1,
+    "welds": 98.1,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M27 / t_ep = 26 mm",
+    "e": 50,
+    "w": 130,
+    "bolt_dia": 27,
+    "side_t": 26,
+    "end_plate": {
+     "t": 26,
+     "b_p": 230,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     636,
+     476,
+     356,
+     176,
+     55
+    ]
+   },
+   "unreadable": {
+    "blue_row1": "label \"?04 kN\", first digit under the diamond (pivot label reads 504)"
+   },
+   "crosscheck": {
+    "idea_px": [
+     525.0,
+     466.4,
+     422.9,
+     40.8,
+     4.8
+    ],
+    "model_reduced": [
+     504.1,
+     377.2,
+     282.0,
+     139.2,
+     44.0
+    ],
+    "model_pivot_row": 1,
+    "png_w": 130.0,
+    "png_b_p": 230.0,
+    "exact_row_heights": [
+     635.5,
+     475.5,
+     355.5,
+     175.5,
+     55.5
+    ]
+   }
+  },
+  {
+   "combo": 42,
+   "source": "combo_042.png",
+   "title": "reduction starts at row 2",
+   "xlsx": {
+    "t": 14.0,
+    "d": 16,
+    "mode3_row_cm": 2,
+    "M_cm": 236.0,
+    "M_cbfem": 236.0,
+    "bolts_ut": 99.46,
+    "plates_ut": 0.4,
+    "welds_ut": 98.13
+   },
+   "idea_force_kN": [
+    180,
+    167,
+    149,
+    94,
+    14
+   ],
+   "blue_label_kN": [
+    142,
+    178,
+    null,
+    74,
+    22
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    173,
+    173,
+    181
+   ],
+   "pivot_label_kN": 178,
+   "idea_utilization": {
+    "bolts": 99.5,
+    "plates": 0.4,
+    "welds": 98.1,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M16 / t_ep = 14 mm",
+    "e": 40,
+    "w": 150,
+    "bolt_dia": 16,
+    "side_t": 14,
+    "end_plate": {
+     "t": 14,
+     "b_p": 230,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     646,
+     480,
+     340,
+     200,
+     60
+    ]
+   },
+   "unreadable": {
+    "blue_row3": "label \"12? kN\", third digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     179.8,
+     167.4,
+     149.5,
+     93.7,
+     13.9
+    ],
+    "model_reduced": [
+     141.9,
+     175.6,
+     124.5,
+     73.3,
+     22.1
+    ],
+    "model_pivot_row": 2,
+    "png_w": 150.0,
+    "png_b_p": 230.0,
+    "exact_row_heights": [
+     645.5,
+     480.5,
+     340.5,
+     200.5,
+     60.5
+    ]
+   }
+  },
+  {
+   "combo": 178,
+   "source": "combo_178.png",
+   "title": "reduction starts at row 2",
+   "xlsx": {
+    "t": 20.0,
+    "d": 24,
+    "mode3_row_cm": 2,
+    "M_cm": 519.0,
+    "M_cbfem": 506.0,
+    "bolts_ut": 99.22,
+    "plates_ut": 1.15,
+    "welds_ut": 98.33
+   },
+   "idea_force_kN": [
+    403,
+    389,
+    342,
+    117,
+    0
+   ],
+   "blue_label_kN": [
+    315,
+    399,
+    null,
+    142,
+    39
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    399,
+    399,
+    407
+   ],
+   "pivot_label_kN": 399,
+   "idea_utilization": {
+    "bolts": 99.2,
+    "plates": 1.2,
+    "welds": 98.3,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M24 / t_ep = 20 mm",
+    "e": 60,
+    "w": 130,
+    "bolt_dia": 24,
+    "side_t": 20,
+    "end_plate": {
+     "t": 20,
+     "b_p": 250,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     651,
+     465,
+     346,
+     165,
+     45
+    ]
+   },
+   "unreadable": {
+    "blue_row3": "label \"29? kN\", third digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     403.3,
+     389.4,
+     342.5,
+     116.8,
+     0.4
+    ],
+    "model_reduced": [
+     315.2,
+     400.8,
+     297.5,
+     142.5,
+     39.2
+    ],
+    "model_pivot_row": 2,
+    "png_w": 130.0,
+    "png_b_p": 250.0,
+    "exact_row_heights": [
+     650.5,
+     465.5,
+     345.5,
+     165.5,
+     45.5
+    ]
+   }
+  },
+  {
+   "combo": 186,
+   "source": "combo_186.png",
+   "title": "reduction starts at row 2",
+   "xlsx": {
+    "t": 26.0,
+    "d": 27,
+    "mode3_row_cm": 2,
+    "M_cm": 702.0,
+    "M_cbfem": 642.0,
+    "bolts_ut": 99.4,
+    "plates_ut": 1.43,
+    "welds_ut": 98.33
+   },
+   "idea_force_kN": [
+    526,
+    478,
+    427,
+    51,
+    0
+   ],
+   "blue_label_kN": [
+    null,
+    511,
+    null,
+    178,
+    45
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    511,
+    511,
+    511
+   ],
+   "pivot_label_kN": 511,
+   "idea_utilization": {
+    "bolts": 99.4,
+    "plates": 1.4,
+    "welds": 98.3,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M27 / t_ep = 26 mm",
+    "e": 50,
+    "w": 140,
+    "bolt_dia": 27,
+    "side_t": 26,
+    "end_plate": {
+     "t": 26,
+     "b_p": 240,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     641,
+     460,
+     340,
+     160,
+     40
+    ]
+   },
+   "unreadable": {
+    "blue_row1": "label \"4?1 kN\", middle digit under the diamond",
+    "blue_row3": "label \"37? kN\", third digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     526.3,
+     478.9,
+     427.8,
+     52.0,
+     0.9
+    ],
+    "model_reduced": [
+     481.1,
+     510.4,
+     377.4,
+     177.9,
+     44.9
+    ],
+    "model_pivot_row": 2,
+    "png_w": 140.0,
+    "png_b_p": 240.0,
+    "exact_row_heights": [
+     640.5,
+     460.5,
+     340.5,
+     160.5,
+     40.5
+    ]
+   }
+  },
+  {
+   "combo": 94,
+   "source": "combo_094.png",
+   "title": "reduction starts at row 5",
+   "xlsx": {
+    "t": 12.0,
+    "d": 16,
+    "mode3_row_cm": 5,
+    "M_cm": 261.0,
+    "M_cbfem": 235.0,
+    "bolts_ut": 99.65,
+    "plates_ut": 0.72,
+    "welds_ut": 98.11
+   },
+   "idea_force_kN": [
+    180,
+    176,
+    155,
+    106,
+    19
+   ],
+   "blue_label_kN": [
+    129,
+    null,
+    163,
+    163,
+    173
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "pivot_label_kN": 173,
+   "idea_utilization": {
+    "bolts": 99.6,
+    "plates": 0.7,
+    "welds": 98.1,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M16 / t_ep = 12 mm",
+    "e": 60,
+    "w": 130,
+    "bolt_dia": 16,
+    "side_t": 12,
+    "end_plate": {
+     "t": 12,
+     "b_p": 250,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     656,
+     480,
+     360,
+     180,
+     60
+    ]
+   },
+   "unreadable": {
+    "blue_row2": "label \"1?4 kN\", middle digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     180.0,
+     176.1,
+     155.1,
+     105.8,
+     18.9
+    ],
+    "model_reduced": [
+     128.7,
+     164.0,
+     162.6,
+     162.6,
+     172.8
+    ],
+    "model_pivot_row": 5,
+    "png_w": 130.0,
+    "png_b_p": 250.0,
+    "exact_row_heights": [
+     655.5,
+     480.5,
+     360.5,
+     180.5,
+     60.5
+    ]
+   }
+  },
+  {
+   "combo": 298,
+   "source": "combo_298.png",
+   "title": "reduction starts at row 5",
+   "xlsx": {
+    "t": 16.0,
+    "d": 20,
+    "mode3_row_cm": 5,
+    "M_cm": 377.0,
+    "M_cbfem": 336.0,
+    "bolts_ut": 99.64,
+    "plates_ut": 0.82,
+    "welds_ut": 98.4
+   },
+   "idea_force_kN": [
+    280,
+    266,
+    238,
+    112,
+    null
+   ],
+   "blue_label_kN": [
+    197,
+    null,
+    257,
+    257,
+    282
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "pivot_label_kN": 282,
+   "idea_utilization": {
+    "bolts": 99.6,
+    "plates": 0.8,
+    "welds": 98.4,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M20 / t_ep = 16 mm",
+    "e": 50,
+    "w": 140,
+    "bolt_dia": 20,
+    "side_t": 16,
+    "end_plate": {
+     "t": 16,
+     "b_p": 240,
+     "h_p": 780
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     656,
+     450,
+     330,
+     150,
+     30
+    ]
+   },
+   "unreadable": {
+    "idea_row5": "one digit, its upper half under the red cc line: 3 or 5 by eye (pixel diamond centre 3.3)",
+    "blue_row2": "label \"?57 kN\", first digit under the diamond"
+   },
+   "crosscheck": {
+    "idea_px": [
+     280.5,
+     266.2,
+     238.3,
+     112.1,
+     3.3
+    ],
+    "model_reduced": [
+     197.3,
+     257.1,
+     256.7,
+     256.7,
+     282.2
+    ],
+    "model_pivot_row": 5,
+    "png_w": 140.0,
+    "png_b_p": 240.0,
+    "exact_row_heights": [
+     655.5,
+     450.5,
+     330.5,
+     150.5,
+     30.5
+    ]
+   }
+  },
+  {
+   "combo": 147,
+   "source": "combo_147.png",
+   "title": "reduction starts at row 5",
+   "xlsx": {
+    "t": 22.0,
+    "d": 27,
+    "mode3_row_cm": 5,
+    "M_cm": 791.0,
+    "M_cbfem": 618.0,
+    "bolts_ut": 98.99,
+    "plates_ut": 1.58,
+    "welds_ut": 98.39
+   },
+   "idea_force_kN": [
+    523,
+    483,
+    424,
+    66,
+    5
+   ],
+   "blue_label_kN": [
+    439,
+    498,
+    496,
+    496,
+    529
+   ],
+   "grey_label_kN": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "pivot_label_kN": 529,
+   "idea_utilization": {
+    "bolts": 99.0,
+    "plates": 1.6,
+    "welds": 98.4,
+    "collapse": "Bolt collapse"
+   },
+   "geometry_labels": {
+    "front_title": "M27 / t_ep = 22 mm",
+    "e": 60,
+    "w": 140,
+    "bolt_dia": 27,
+    "side_t": 22,
+    "end_plate": {
+     "t": 22,
+     "b_p": null,
+     "h_p": null
+    },
+    "beam": {
+     "h": 600,
+     "b": 220,
+     "tw": 12,
+     "tf": 19
+    },
+    "row_heights": [
+     641,
+     465,
+     325,
+     186,
+     45
+    ]
+   },
+   "unreadable": {
+    "b_p_label": "\"b_p = 26(\" third digit cut by the axes edge (pixel measurement 260)",
+    "h_p_label": "\"h_p = 78(\" third digit cut by the axes edge (pixel measurement 780)"
+   },
+   "crosscheck": {
+    "idea_px": [
+     523.6,
+     483.5,
+     424.4,
+     65.9,
+     4.9
+    ],
+    "model_reduced": [
+     439.1,
+     499.2,
+     496.3,
+     496.3,
+     528.8
+    ],
+    "model_pivot_row": 5,
+    "png_w": 140.0,
+    "png_b_p": 260.0,
+    "exact_row_heights": [
+     640.5,
+     465.5,
+     325.5,
+     185.5,
+     45.5
+    ]
+   }
+  }
+ ]
+}

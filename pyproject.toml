@@ -1,0 +1,16 @@
+[project]
+name = "steeljoint"
+version = "0.1.0"
+description = "Расчётное ядро стальных узлов на CalculiX: сборка МКЭ-модели, запуск ccx, усилия в компонентах"
+requires-python = ">=3.11"
+dependencies = ["numpy", "gmsh>=4.11"]
+
+[project.optional-dependencies]
+# second solver, analysis.solver = "shell"
+shell = ["scipy", "numba", "pypardiso"]
+
+[project.scripts]
+steeljoint = "steeljoint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

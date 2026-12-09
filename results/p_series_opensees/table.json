@@ -1,0 +1,2440 @@
+{
+ "rows": [
+  {
+   "case": "P100",
+   "length": 100.0,
+   "throat": 3.0,
+   "thickness": 20.0,
+   "status": "limit_reached",
+   "F_Rd_kN": 248.17362353625393,
+   "bracket_kN": [
+    248.12387018021198,
+    248.20366378062604
+   ],
+   "governing": "parallel_1 x = 0",
+   "steps": 23,
+   "displacement_mm": 0.3500000000000002,
+   "IDEA_kN": 234.0,
+   "CM_kN": 249.41531628991837,
+   "weld_force_sum_kN": 124.10183189031297,
+   "joint_force_at_end_kN": 248.20366378062604,
+   "max_plate_membrane_stress_MPa": 98.30811294345527,
+   "nodes": 1008,
+   "plate_elements": 876,
+   "weld_stations": 22,
+   "iterations": 53,
+   "seconds": 5.545567199995276,
+   "seconds_build": 0.02592230000300333,
+   "stations": [
+    {
+     "weld": "parallel_1",
+     "x": 0.0,
+     "force_along_kN": 3.1018770604098074,
+     "tau_par_MPa": 206.79180402732047,
+     "sigma_perp_MPa": -32.325885392673094,
+     "tau_perp_MPa": -14.513776871528844,
+     "plastic_strain": 0.050722969487183536
+    },
+    {
+     "weld": "parallel_1",
+     "x": 10.0,
+     "force_along_kN": 6.207825223577299,
+     "tau_par_MPa": 206.92750745257663,
+     "sigma_perp_MPa": -30.067521484103157,
+     "tau_perp_MPa": -14.02364685628503,
+     "plastic_strain": 0.04872034944582272
+    },
+    {
+     "weld": "parallel_1",
+     "x": 20.0,
+     "force_along_kN": 6.2170382326399265,
+     "tau_par_MPa": 207.2346077546642,
+     "sigma_perp_MPa": -24.942603504870288,
+     "tau_perp_MPa": -12.68501179836671,
+     "plastic_strain": 0.047664278877203696
+    },
+    {
+     "weld": "parallel_1",
+     "x": 30.0,
+     "force_along_kN": 6.228360708184305,
+     "tau_par_MPa": 207.6120236061435,
+     "sigma_perp_MPa": -17.391763702428918,
+     "tau_perp_MPa": -10.446995857711496,
+     "plastic_strain": 0.04693463382815815
+    },
+    {
+     "weld": "parallel_1",
+     "x": 40.0,
+     "force_along_kN": 6.2381400834667975,
+     "tau_par_MPa": 207.9380027822266,
+     "sigma_perp_MPa": -7.55087456670034,
+     "tau_perp_MPa": -7.3615809114987565,
+     "plastic_strain": 0.046391404751679
+    },
+    {
+     "weld": "parallel_1",
+     "x": 50.0,
+     "force_along_kN": 6.242006484549237,
+     "tau_par_MPa": 208.0668828183079,
+     "sigma_perp_MPa": 4.270499126974358,
+     "tau_perp_MPa": -3.5419978089590454,
+     "plastic_strain": 0.04599250754679754
+    },
+    {
+     "weld": "parallel_1",
+     "x": 60.0,
+     "force_along_kN": 6.235802778615962,
+     "tau_par_MPa": 207.8600926205321,
+     "sigma_perp_MPa": 17.607095216173427,
+     "tau_perp_MPa": 0.8364762696277429,
+     "plastic_strain": 0.04574360340606965
+    },
+    {
+     "weld": "parallel_1",
+     "x": 70.0,
+     "force_along_kN": 6.216637896488032,
+     "tau_par_MPa": 207.22126321626772,
+     "sigma_perp_MPa": 31.85829891359682,
+     "tau_perp_MPa": 5.545882871445,
+     "plastic_strain": 0.04569009562400523
+    },
+    {
+     "weld": "parallel_1",
+     "x": 80.0,
+     "force_along_kN": 6.183716954287985,
+     "tau_par_MPa": 206.12389847626616,
+     "sigma_perp_MPa": 46.36652798843253,
+     "tau_perp_MPa": 10.326554932565731,
+     "plastic_strain": 0.04593634477959814
+    },
+    {
+     "weld": "parallel_1",
+     "x": 90.0,
+     "force_along_kN": 6.1383662401492325,
+     "tau_par_MPa": 204.61220800497443,
+     "sigma_perp_MPa": 60.58156094099988,
+     "tau_perp_MPa": 14.919145983525047,
+     "plastic_strain": 0.04668296399740395
+    },
+    {
+     "weld": "parallel_1",
+     "x": 100.0,
+     "force_along_kN": 3.041144282564819,
+     "tau_par_MPa": 202.74295217098793,
+     "sigma_perp_MPa": 74.45602567651052,
+     "tau_perp_MPa": 19.12789943761653,
+     "plastic_strain": 0.049333327434842256
+    },
+    {
+     "weld": "parallel_2",
+     "x": 0.0,
+     "force_along_kN": 3.1018770604790604,
+     "tau_par_MPa": 206.79180403193735,
+     "sigma_perp_MPa": -32.32588533409781,
+     "tau_perp_MPa": -14.513776849086058,
+     "plastic_strain": 0.05072296948537621
+    },
+    {
+     "weld": "parallel_2",
+     "x": 10.0,
+     "force_along_kN": 6.207825223587698,
+     "tau_par_MPa": 206.92750745292327,
+     "sigma_perp_MPa": -30.067521486654876,
+     "tau_perp_MPa": -14.023646849140697,
+     "plastic_strain": 0.04872034944341935
+    },
+    {
+     "weld": "parallel_2",
+     "x": 20.0,
+     "force_along_kN": 6.2170382326326825,
+     "tau_par_MPa": 207.23460775442274,
+     "sigma_perp_MPa": -24.942603514366468,
+     "tau_perp_MPa": -12.685011795830523,
+     "plastic_strain": 0.047664278874490394
+    },
+    {
+     "weld": "parallel_2",
+     "x": 30.0,
+     "force_along_kN": 6.228360708190272,
+     "tau_par_MPa": 207.6120236063424,
+     "sigma_perp_MPa": -17.39176370306268,
+     "tau_perp_MPa": -10.446995853053206,
+     "plastic_strain": 0.046934633825079376
+    },
+    {
+     "weld": "parallel_2",
+     "x": 40.0,
+     "force_along_kN": 6.238140083466816,
+     "tau_par_MPa": 207.93800278222722,
+     "sigma_perp_MPa": -7.550874579376499,
+     "tau_perp_MPa": -7.361580906769572,
+     "plastic_strain": 0.04639140474936483
+    },
+    {
+     "weld": "parallel_2",
+     "x": 50.0,
+     "force_along_kN": 6.242006484543996,
+     "tau_par_MPa": 208.0668828181332,
+     "sigma_perp_MPa": 4.270499131764112,
+     "tau_perp_MPa": -3.541997816384266,
+     "plastic_strain": 0.045992507544104715
+    },
+    {
+     "weld": "parallel_2",
+     "x": 60.0,
+     "force_along_kN": 6.235802778589635,
+     "tau_par_MPa": 207.8600926196545,
+     "sigma_perp_MPa": 17.60709524833775,
+     "tau_perp_MPa": 0.836476257827826,
+     "plastic_strain": 0.04574360340314551
+    },
+    {
+     "weld": "parallel_2",
+     "x": 70.0,
+     "force_along_kN": 6.216637896364481,
+     "tau_par_MPa": 207.22126321214938,
+     "sigma_perp_MPa": 31.858298999237963,
+     "tau_perp_MPa": 5.545882860740452,
+     "plastic_strain": 0.045690095621241725
+    },
+    {
+     "weld": "parallel_2",
+     "x": 80.0,
+     "force_along_kN": 6.183716954244245,
+     "tau_par_MPa": 206.1238984748082,
+     "sigma_perp_MPa": 46.366527990333836,
+     "tau_perp_MPa": 10.326554958654523,
+     "plastic_strain": 0.045936344778161664
+    },
+    {
+     "weld": "parallel_2",
+     "x": 90.0,
+     "force_along_kN": 6.138366240111357,
+     "tau_par_MPa": 204.6122080037119,
+     "sigma_perp_MPa": 60.58156097812187,
+     "tau_perp_MPa": 14.919145950438674,
+     "plastic_strain": 0.0466829639954812
+    },
+    {
+     "weld": "parallel_2",
+     "x": 100.0,
+     "force_along_kN": 3.0411442831693254,
+     "tau_par_MPa": 202.74295221128835,
+     "sigma_perp_MPa": 74.45602534068668,
+     "tau_perp_MPa": 19.12789944616516,
+     "plastic_strain": 0.04933332743437946
+    }
+   ]
+  },
+  {
+   "case": "P200",
+   "length": 200.0,
+   "throat": 3.0,
+   "thickness": 20.0,
+   "status": "limit_reached",
+   "F_Rd_kN": 497.3479372695787,
+   "bracket_kN": [
+    497.3457975255349,
+    497.420693813273
+   ],
+   "governing": "parallel_1 x = 0",
+   "steps": 24,
+   "displacement_mm": 0.4000000000000002,
+   "IDEA_kN": 480.0,
+   "CM_kN": 498.83063257983673,
+   "weld_force_sum_kN": 248.7103469066364,
+   "joint_force_at_end_kN": 497.420693813273,
+   "max_plate_membrane_stress_MPa": 106.97203766682885,
+   "nodes": 1608,
+   "plate_elements": 1416,
+   "weld_stations": 42,
+   "iterations": 60,
+   "seconds": 11.473459200002253,
+   "seconds_build": 0.05072409997228533,
+   "stations": [
+    {
+     "weld": "parallel_1",
+     "x": 0.0,
+     "force_along_kN": 3.1076688491489404,
+     "tau_par_MPa": 207.17792327659603,
+     "sigma_perp_MPa": -32.47836915492098,
+     "tau_perp_MPa": -7.090324581506275,
+     "plastic_strain": 0.05187072130738792
+    },
+    {
+     "weld": "parallel_1",
+     "x": 10.0,
+     "force_along_kN": 6.21473443969957,
+     "tau_par_MPa": 207.15781465665233,
+     "sigma_perp_MPa": -32.78275550866662,
+     "tau_perp_MPa": -6.8671770416638065,
+     "plastic_strain": 0.04986323694801196
+    },
+    {
+     "weld": "parallel_1",
+     "x": 20.0,
+     "force_along_kN": 6.217254812316733,
+     "tau_par_MPa": 207.24182707722443,
+     "sigma_perp_MPa": -31.232893153502022,
+     "tau_perp_MPa": -6.554460032135667,
+     "plastic_strain": 0.0488420236483205
+    },
+    {
+     "weld": "parallel_1",
+     "x": 30.0,
+     "force_along_kN": 6.221248409191195,
+     "tau_par_MPa": 207.3749469730398,
+     "sigma_perp_MPa": -28.716722726110145,
+     "tau_perp_MPa": -6.03647275624713,
+     "plastic_strain": 0.048172362874711605
+    },
+    {
+     "weld": "parallel_1",
+     "x": 40.0,
+     "force_along_kN": 6.225885578046764,
+     "tau_par_MPa": 207.52951926822547,
+     "sigma_perp_MPa": -25.510672468098825,
+     "tau_perp_MPa": -5.395912301218464,
+     "plastic_strain": 0.047697030679274464
+    },
+    {
+     "weld": "parallel_1",
+     "x": 50.0,
+     "force_along_kN": 6.230417633617877,
+     "tau_par_MPa": 207.68058778726257,
+     "sigma_perp_MPa": -21.91332470604539,
+     "tau_perp_MPa": -4.73408656820216,
+     "plastic_strain": 0.047345000369572635
+    },
+    {
+     "weld": "parallel_1",
+     "x": 60.0,
+     "force_along_kN": 6.234354012161384,
+     "tau_par_MPa": 207.81180040537944,
+     "sigma_perp_MPa": -18.177775057398726,
+     "tau_perp_MPa": -4.143148128276678,
+     "plastic_strain": 0.04707501288444223
+    },
+    {
+     "weld": "parallel_1",
+     "x": 70.0,
+     "force_along_kN": 6.2374852997613734,
+     "tau_par_MPa": 207.91617665871246,
+     "sigma_perp_MPa": -14.473923598949563,
+     "tau_perp_MPa": -3.6833275154241636,
+     "plastic_strain": 0.04685904738951548
+    },
+    {
+     "weld": "parallel_1",
+     "x": 80.0,
+     "force_along_kN": 6.239812172775545,
+     "tau_par_MPa": 207.99373909251815,
+     "sigma_perp_MPa": -10.864052236993983,
+     "tau_perp_MPa": -3.3708366529659517,
+     "plastic_strain": 0.04667831510840784
+    },
+    {
+     "weld": "parallel_1",
+     "x": 90.0,
+     "force_along_kN": 6.241434483896813,
+     "tau_par_MPa": 208.0478161298938,
+     "sigma_perp_MPa": -7.296989819999234,
+     "tau_perp_MPa": -3.1746178450905655,
+     "plastic_strain": 0.04652022665636095
+    },
+    {
+     "weld": "parallel_1",
+     "x": 100.0,
+     "force_along_kN": 6.242443161022971,
+     "tau_par_MPa": 208.0814387007657,
+     "sigma_perp_MPa": -3.6195082287543765,
+     "tau_perp_MPa": -3.02049351619208,
+     "plastic_strain": 0.04637656941453614
+    },
+    {
+     "weld": "parallel_1",
+     "x": 110.0,
+     "force_along_kN": 6.242822931517837,
+     "tau_par_MPa": 208.09409771726126,
+     "sigma_perp_MPa": 0.39868618769541847,
+     "tau_perp_MPa": -2.801153124557117,
+     "plastic_strain": 0.04624236192189043
+    },
+    {
+     "weld": "parallel_1",
+     "x": 120.0,
+     "force_along_kN": 6.242350682835393,
+     "tau_par_MPa": 208.0783560945131,
+     "sigma_perp_MPa": 5.029407431796646,
+     "tau_perp_MPa": -2.3905809554115915,
+     "plastic_strain": 0.046115795743262585
+    },
+    {
+     "weld": "parallel_1",
+     "x": 130.0,
+     "force_along_kN": 6.240480549553728,
+     "tau_par_MPa": 208.01601831845758,
+     "sigma_perp_MPa": 10.541812866789845,
+     "tau_perp_MPa": -1.6618887837896874,
+     "plastic_strain": 0.045999372011063425
+    },
+    {
+     "weld": "parallel_1",
+     "x": 140.0,
+     "force_along_kN": 6.236243138104562,
+     "tau_par_MPa": 207.87477127015208,
+     "sigma_perp_MPa": 17.151545660162455,
+     "tau_perp_MPa": -0.5076330334056176,
+     "plastic_strain": 0.04590270533901712
+    },
+    {
+     "weld": "parallel_1",
+     "x": 150.0,
+     "force_along_kN": 6.2282358631526975,
+     "tau_par_MPa": 207.60786210508994,
+     "sigma_perp_MPa": 24.96689517859377,
+     "tau_perp_MPa": 1.1390396934086235,
+     "plastic_strain": 0.0458473770095411
+    },
+    {
+     "weld": "parallel_1",
+     "x": 160.0,
+     "force_along_kN": 6.21480700981491,
+     "tau_par_MPa": 207.160233660497,
+     "sigma_perp_MPa": 33.94172490268992,
+     "tau_perp_MPa": 3.285493083360048,
+     "plastic_strain": 0.04587511971203594
+    },
+    {
+     "weld": "parallel_1",
+     "x": 170.0,
+     "force_along_kN": 6.194491663428915,
+     "tau_par_MPa": 206.4830554476305,
+     "sigma_perp_MPa": 43.84885541777579,
+     "tau_perp_MPa": 5.869437496411285,
+     "plastic_strain": 0.04605797753613543
+    },
+    {
+     "weld": "parallel_1",
+     "x": 180.0,
+     "force_along_kN": 6.166574641328295,
+     "tau_par_MPa": 205.5524880442765,
+     "sigma_perp_MPa": 54.30852114574536,
+     "tau_perp_MPa": 8.76115939075933,
+     "plastic_strain": 0.046520669022436956
+    },
+    {
+     "weld": "parallel_1",
+     "x": 190.0,
+     "force_along_kN": 6.131453206641041,
+     "tau_par_MPa": 204.38177355470137,
+     "sigma_perp_MPa": 64.88220406395858,
+     "tau_perp_MPa": 11.785080358106136,
+     "plastic_strain": 0.04748158268950667
+    },
+    {
+     "weld": "parallel_1",
+     "x": 200.0,
+     "force_along_kN": 3.0449749152524888,
+     "tau_par_MPa": 202.99832768349924,
+     "sigma_perp_MPa": 75.37340371870125,
+     "tau_perp_MPa": 14.793728556317744,
+     "plastic_strain": 0.05033652115169957
+    },
+    {
+     "weld": "parallel_2",
+     "x": 0.0,
+     "force_along_kN": 3.1076688491704263,
+     "tau_par_MPa": 207.17792327802843,
+     "sigma_perp_MPa": -32.47836911686535,
+     "tau_perp_MPa": -7.090324596437616,
+     "plastic_strain": 0.05187072129958768
+    },
+    {
+     "weld": "parallel_2",
+     "x": 10.0,
+     "force_along_kN": 6.214734439633903,
+     "tau_par_MPa": 207.1578146544634,
+     "sigma_perp_MPa": -32.78275555739655,
+     "tau_perp_MPa": -6.867177028695609,
+     "plastic_strain": 0.04986323693967027
+    },
+    {
+     "weld": "parallel_2",
+     "x": 20.0,
+     "force_along_kN": 6.217254812292466,
+     "tau_par_MPa": 207.24182707641552,
+     "sigma_perp_MPa": -31.232893174132137,
+     "tau_perp_MPa": -6.554460023132602,
+     "plastic_strain": 0.04884202363844204
+    },
+    {
+     "weld": "parallel_2",
+     "x": 30.0,
+     "force_along_kN": 6.221248409220942,
+     "tau_par_MPa": 207.3749469740314,
+     "sigma_perp_MPa": -28.716722701997274,
+     "tau_perp_MPa": -6.036472758769057,
+     "plastic_strain": 0.04817236286641254
+    },
+    {
+     "weld": "parallel_2",
+     "x": 40.0,
+     "force_along_kN": 6.225885578035963,
+     "tau_par_MPa": 207.52951926786542,
+     "sigma_perp_MPa": -25.51067247922186,
+     "tau_perp_MPa": -5.395912295592141,
+     "plastic_strain": 0.04769703067054289
+    },
+    {
+     "weld": "parallel_2",
+     "x": 50.0,
+     "force_along_kN": 6.230417633625501,
+     "tau_par_MPa": 207.68058778751669,
+     "sigma_perp_MPa": -21.913324696789793,
+     "tau_perp_MPa": -4.734086569186522,
+     "plastic_strain": 0.04734500036111289
+    },
+    {
+     "weld": "parallel_2",
+     "x": 60.0,
+     "force_along_kN": 6.2343540121546575,
+     "tau_par_MPa": 207.81180040515525,
+     "sigma_perp_MPa": -18.177775062703173,
+     "tau_perp_MPa": -4.143148129336593,
+     "plastic_strain": 0.04707501287607293
+    },
+    {
+     "weld": "parallel_2",
+     "x": 70.0,
+     "force_along_kN": 6.237485299740782,
+     "tau_par_MPa": 207.91617665802605,
+     "sigma_perp_MPa": -14.473923621681683,
+     "tau_perp_MPa": -3.6833275214041503,
+     "plastic_strain": 0.046859047380343466
+    },
+    {
+     "weld": "parallel_2",
+     "x": 80.0,
+     "force_along_kN": 6.239812172769835,
+     "tau_par_MPa": 207.99373909232781,
+     "sigma_perp_MPa": -10.864052235473375,
+     "tau_perp_MPa": -3.3708366631154356,
+     "plastic_strain": 0.04667831509935022
+    },
+    {
+     "weld": "parallel_2",
+     "x": 90.0,
+     "force_along_kN": 6.241434483894519,
+     "tau_par_MPa": 208.0478161298173,
+     "sigma_perp_MPa": -7.2969897989845185,
+     "tau_perp_MPa": -3.1746178629727124,
+     "plastic_strain": 0.04652022664782414
+    },
+    {
+     "weld": "parallel_2",
+     "x": 100.0,
+     "force_along_kN": 6.2424431610049425,
+     "tau_par_MPa": 208.08143870016474,
+     "sigma_perp_MPa": -3.619508228673176,
+     "tau_perp_MPa": -3.0204935542217672,
+     "plastic_strain": 0.04637656940598066
+    },
+    {
+     "weld": "parallel_2",
+     "x": 110.0,
+     "force_along_kN": 6.24282293151644,
+     "tau_par_MPa": 208.09409771721465,
+     "sigma_perp_MPa": 0.3986861152166649,
+     "tau_perp_MPa": -2.8011531279251662,
+     "plastic_strain": 0.04624236191365002
+    },
+    {
+     "weld": "parallel_2",
+     "x": 120.0,
+     "force_along_kN": 6.242350682821869,
+     "tau_par_MPa": 208.07835609406231,
+     "sigma_perp_MPa": 5.029407441523928,
+     "tau_perp_MPa": -2.3905809827977937,
+     "plastic_strain": 0.046115795733256845
+    },
+    {
+     "weld": "parallel_2",
+     "x": 130.0,
+     "force_along_kN": 6.240480549572118,
+     "tau_par_MPa": 208.0160183190706,
+     "sigma_perp_MPa": 10.541812843702354,
+     "tau_perp_MPa": -1.6618887490968992,
+     "plastic_strain": 0.04599937200168441
+    },
+    {
+     "weld": "parallel_2",
+     "x": 140.0,
+     "force_along_kN": 6.236243138037436,
+     "tau_par_MPa": 207.87477126791453,
+     "sigma_perp_MPa": 17.15154574113455,
+     "tau_perp_MPa": -0.5076330116568794,
+     "plastic_strain": 0.04590270532799544
+    },
+    {
+     "weld": "parallel_2",
+     "x": 150.0,
+     "force_along_kN": 6.22823586301618,
+     "tau_par_MPa": 207.60786210053934,
+     "sigma_perp_MPa": 24.966895287555708,
+     "tau_perp_MPa": 1.1390397194106943,
+     "plastic_strain": 0.04584737700261754
+    },
+    {
+     "weld": "parallel_2",
+     "x": 160.0,
+     "force_along_kN": 6.214807009678339,
+     "tau_par_MPa": 207.16023365594464,
+     "sigma_perp_MPa": 33.941724983831115,
+     "tau_perp_MPa": 3.285493088672062,
+     "plastic_strain": 0.045875119705724235
+    },
+    {
+     "weld": "parallel_2",
+     "x": 170.0,
+     "force_along_kN": 6.194491663292607,
+     "tau_par_MPa": 206.4830554430869,
+     "sigma_perp_MPa": 43.84885547719146,
+     "tau_perp_MPa": 5.869437506887134,
+     "plastic_strain": 0.046057977529262044
+    },
+    {
+     "weld": "parallel_2",
+     "x": 180.0,
+     "force_along_kN": 6.166574641625093,
+     "tau_par_MPa": 205.55248805416977,
+     "sigma_perp_MPa": 54.30852100071851,
+     "tau_perp_MPa": 8.76115945766905,
+     "plastic_strain": 0.04652066901776112
+    },
+    {
+     "weld": "parallel_2",
+     "x": 190.0,
+     "force_along_kN": 6.131453206944422,
+     "tau_par_MPa": 204.38177356481407,
+     "sigma_perp_MPa": 64.88220397344307,
+     "tau_perp_MPa": 11.78508034806183,
+     "plastic_strain": 0.04748158268190368
+    },
+    {
+     "weld": "parallel_2",
+     "x": 200.0,
+     "force_along_kN": 3.0449749153189183,
+     "tau_par_MPa": 202.99832768792788,
+     "sigma_perp_MPa": 75.37340376430072,
+     "tau_perp_MPa": 14.793728417388092,
+     "plastic_strain": 0.050336521142858526
+    }
+   ]
+  },
+  {
+   "case": "P300",
+   "length": 300.0,
+   "throat": 3.0,
+   "thickness": 20.0,
+   "status": "limit_reached",
+   "F_Rd_kN": 746.9934094289189,
+   "bracket_kN": [
+    746.9039725376996,
+    747.0295279832096
+   ],
+   "governing": "parallel_1 x = 0",
+   "steps": 24,
+   "displacement_mm": 0.44000000000000017,
+   "IDEA_kN": 738.0,
+   "CM_kN": 748.245948869755,
+   "weld_force_sum_kN": 373.51476399160464,
+   "joint_force_at_end_kN": 747.0295279832096,
+   "max_plate_membrane_stress_MPa": 119.05046076013984,
+   "nodes": 2208,
+   "plate_elements": 1956,
+   "weld_stations": 62,
+   "iterations": 60,
+   "seconds": 17.747984100016765,
+   "seconds_build": 0.08135190000757575,
+   "stations": [
+    {
+     "weld": "parallel_1",
+     "x": 0.0,
+     "force_along_kN": 3.1066900996809257,
+     "tau_par_MPa": 207.11267331206173,
+     "sigma_perp_MPa": -35.14638845898926,
+     "tau_perp_MPa": -3.741259482203162,
+     "plastic_strain": 0.05055312039694943
+    },
+    {
+     "weld": "parallel_1",
+     "x": 10.0,
+     "force_along_kN": 6.212859674700056,
+     "tau_par_MPa": 207.09532249000185,
+     "sigma_perp_MPa": -35.38248501323533,
+     "tau_perp_MPa": -3.2646268245049916,
+     "plastic_strain": 0.048482825541408404
+    },
+    {
+     "weld": "parallel_1",
+     "x": 20.0,
+     "force_along_kN": 6.215903238692842,
+     "tau_par_MPa": 207.19677462309474,
+     "sigma_perp_MPa": -33.59849303483232,
+     "tau_perp_MPa": -2.6611072882919986,
+     "plastic_strain": 0.047415088026996864
+    },
+    {
+     "weld": "parallel_1",
+     "x": 30.0,
+     "force_along_kN": 6.220432536284984,
+     "tau_par_MPa": 207.34775120949948,
+     "sigma_perp_MPa": -30.78236017706305,
+     "tau_perp_MPa": -1.7954011167082267,
+     "plastic_strain": 0.046704965709364464
+    },
+    {
+     "weld": "parallel_1",
+     "x": 40.0,
+     "force_along_kN": 6.225484782964818,
+     "tau_par_MPa": 207.5161594321606,
+     "sigma_perp_MPa": -27.243691396796088,
+     "tau_perp_MPa": -0.757445671541213,
+     "plastic_strain": 0.04619385860060679
+    },
+    {
+     "weld": "parallel_1",
+     "x": 50.0,
+     "force_along_kN": 6.230214795443361,
+     "tau_par_MPa": 207.6738265147787,
+     "sigma_perp_MPa": -23.33347054976215,
+     "tau_perp_MPa": 0.33367169566036525,
+     "plastic_strain": 0.045809675490621135
+    },
+    {
+     "weld": "parallel_1",
+     "x": 60.0,
+     "force_along_kN": 6.234104128621382,
+     "tau_par_MPa": 207.80347095404608,
+     "sigma_perp_MPa": -19.378045523607817,
+     "tau_perp_MPa": 1.3575824742143028,
+     "plastic_strain": 0.04551086619320098
+    },
+    {
+     "weld": "parallel_1",
+     "x": 70.0,
+     "force_along_kN": 6.236986224336933,
+     "tau_par_MPa": 207.89954081123108,
+     "sigma_perp_MPa": -15.645488437860495,
+     "tau_perp_MPa": 2.2142409253336544,
+     "plastic_strain": 0.045269745924744836
+    },
+    {
+     "weld": "parallel_1",
+     "x": 80.0,
+     "force_along_kN": 6.238958853248346,
+     "tau_par_MPa": 207.96529510827818,
+     "sigma_perp_MPa": -12.325006848940742,
+     "tau_perp_MPa": 2.8342035487617303,
+     "plastic_strain": 0.04506843265991365
+    },
+    {
+     "weld": "parallel_1",
+     "x": 90.0,
+     "force_along_kN": 6.240250221132467,
+     "tau_par_MPa": 208.00834070441553,
+     "sigma_perp_MPa": -9.523416890090585,
+     "tau_perp_MPa": 3.1804739119944823,
+     "plastic_strain": 0.04489577179962063
+    },
+    {
+     "weld": "parallel_1",
+     "x": 100.0,
+     "force_along_kN": 6.241102319194141,
+     "tau_par_MPa": 208.03674397313804,
+     "sigma_perp_MPa": -7.274888359644362,
+     "tau_perp_MPa": 3.244588850420063,
+     "plastic_strain": 0.044745331310791364
+    },
+    {
+     "weld": "parallel_1",
+     "x": 110.0,
+     "force_along_kN": 6.241702020642785,
+     "tau_par_MPa": 208.05673402142617,
+     "sigma_perp_MPa": -5.55739961211369,
+     "tau_perp_MPa": 3.039745573657881,
+     "plastic_strain": 0.044613822996343866
+    },
+    {
+     "weld": "parallel_1",
+     "x": 120.0,
+     "force_along_kN": 6.242159239389252,
+     "tau_par_MPa": 208.0719746463084,
+     "sigma_perp_MPa": -4.310307247796978,
+     "tau_perp_MPa": 2.59349893584637,
+     "plastic_strain": 0.04449990753141248
+    },
+    {
+     "weld": "parallel_1",
+     "x": 130.0,
+     "force_along_kN": 6.2425161816883366,
+     "tau_par_MPa": 208.08387272294456,
+     "sigma_perp_MPa": -3.4490212670305995,
+     "tau_perp_MPa": 1.9417257007275168,
+     "plastic_strain": 0.044403297311890556
+    },
+    {
+     "weld": "parallel_1",
+     "x": 140.0,
+     "force_along_kN": 6.242770319236707,
+     "tau_par_MPa": 208.0923439745569,
+     "sigma_perp_MPa": -2.8747343204872995,
+     "tau_perp_MPa": 1.124751757735162,
+     "plastic_strain": 0.04432412453297786
+    },
+    {
+     "weld": "parallel_1",
+     "x": 150.0,
+     "force_along_kN": 6.2428992799271095,
+     "tau_par_MPa": 208.09664266423698,
+     "sigma_perp_MPa": -2.4787348880657047,
+     "tau_perp_MPa": 0.18587292591188623,
+     "plastic_strain": 0.04426248895385484
+    },
+    {
+     "weld": "parallel_1",
+     "x": 160.0,
+     "force_along_kN": 6.242882064943367,
+     "tau_par_MPa": 208.0960688314456,
+     "sigma_perp_MPa": -2.141920646899733,
+     "tau_perp_MPa": -0.828014189928911,
+     "plastic_strain": 0.04421815435299802
+    },
+    {
+     "weld": "parallel_1",
+     "x": 170.0,
+     "force_along_kN": 6.242714379363177,
+     "tau_par_MPa": 208.09047931210588,
+     "sigma_perp_MPa": -1.730962155343825,
+     "tau_perp_MPa": -1.8643030553436908,
+     "plastic_strain": 0.04419035692933302
+    },
+    {
+     "weld": "parallel_1",
+     "x": 180.0,
+     "force_along_kN": 6.242415572318536,
+     "tau_par_MPa": 208.08051907728452,
+     "sigma_perp_MPa": -1.093123702162184,
+     "tau_perp_MPa": -2.8619663159863324,
+     "plastic_strain": 0.04417771727166934
+    },
+    {
+     "weld": "parallel_1",
+     "x": 190.0,
+     "force_along_kN": 6.242021425525586,
+     "tau_par_MPa": 208.06738085085286,
+     "sigma_perp_MPa": -0.05212825680698027,
+     "tau_perp_MPa": -3.7492738330524515,
+     "plastic_strain": 0.0441782820169713
+    },
+    {
+     "weld": "parallel_1",
+     "x": 200.0,
+     "force_along_kN": 6.24155279572067,
+     "tau_par_MPa": 208.05175985735568,
+     "sigma_perp_MPa": 1.592317149067708,
+     "tau_perp_MPa": -4.443039306922681,
+     "plastic_strain": 0.04418976866872175
+    },
+    {
+     "weld": "parallel_1",
+     "x": 210.0,
+     "force_along_kN": 6.240948348198032,
+     "tau_par_MPa": 208.03161160660105,
+     "sigma_perp_MPa": 4.058689120989988,
+     "tau_perp_MPa": -4.850481279970344,
+     "plastic_strain": 0.04421017947848233
+    },
+    {
+     "weld": "parallel_1",
+     "x": 220.0,
+     "force_along_kN": 6.239955350963955,
+     "tau_par_MPa": 207.9985116987985,
+     "sigma_perp_MPa": 7.568830312748185,
+     "tau_perp_MPa": -4.874616402179057,
+     "plastic_strain": 0.04423885369950083
+    },
+    {
+     "weld": "parallel_1",
+     "x": 230.0,
+     "force_along_kN": 6.237991007041848,
+     "tau_par_MPa": 207.9330335680616,
+     "sigma_perp_MPa": 12.322668671227634,
+     "tau_perp_MPa": -4.423951355376503,
+     "plastic_strain": 0.04427853993127931
+    },
+    {
+     "weld": "parallel_1",
+     "x": 240.0,
+     "force_along_kN": 6.234020448890701,
+     "tau_par_MPa": 207.80068162969005,
+     "sigma_perp_MPa": 18.461939448381568,
+     "tau_perp_MPa": -3.426500818648147,
+     "plastic_strain": 0.044338777270940856
+    },
+    {
+     "weld": "parallel_1",
+     "x": 250.0,
+     "force_along_kN": 6.226538235458365,
+     "tau_par_MPa": 207.55127451527883,
+     "sigma_perp_MPa": 26.02585034989078,
+     "tau_perp_MPa": -1.8469325747521887,
+     "plastic_strain": 0.044441045047696616
+    },
+    {
+     "weld": "parallel_1",
+     "x": 260.0,
+     "force_along_kN": 6.213758364649062,
+     "tau_par_MPa": 207.1252788216354,
+     "sigma_perp_MPa": 34.908532055539645,
+     "tau_perp_MPa": 0.29623710434791517,
+     "plastic_strain": 0.044626820146055915
+    },
+    {
+     "weld": "parallel_1",
+     "x": 270.0,
+     "force_along_kN": 6.194070885011931,
+     "tau_par_MPa": 206.46902950039768,
+     "sigma_perp_MPa": 44.83304601173962,
+     "tau_perp_MPa": 2.9202738563350104,
+     "plastic_strain": 0.04496725499790419
+    },
+    {
+     "weld": "parallel_1",
+     "x": 280.0,
+     "force_along_kN": 6.1666328869904214,
+     "tau_par_MPa": 205.5544295663474,
+     "sigma_perp_MPa": 55.37927822221429,
+     "tau_perp_MPa": 5.878737876096454,
+     "plastic_strain": 0.04558415069736015
+    },
+    {
+     "weld": "parallel_1",
+     "x": 290.0,
+     "force_along_kN": 6.131754678131852,
+     "tau_par_MPa": 204.39182260439506,
+     "sigma_perp_MPa": 66.07818247661534,
+     "tau_perp_MPa": 8.9812331158062,
+     "plastic_strain": 0.046687127514748954
+    },
+    {
+     "weld": "parallel_1",
+     "x": 300.0,
+     "force_along_kN": 3.0450916368099086,
+     "tau_par_MPa": 203.0061091206606,
+     "sigma_perp_MPa": 76.7214509509199,
+     "tau_perp_MPa": 12.072085496034545,
+     "plastic_strain": 0.049664048589105815
+    },
+    {
+     "weld": "parallel_2",
+     "x": 0.0,
+     "force_along_kN": 3.1066900997481337,
+     "tau_par_MPa": 207.11267331654227,
+     "sigma_perp_MPa": -35.14638838579078,
+     "tau_perp_MPa": -3.7412594596426874,
+     "plastic_strain": 0.050553120385311935
+    },
+    {
+     "weld": "parallel_2",
+     "x": 10.0,
+     "force_along_kN": 6.212859674577309,
+     "tau_par_MPa": 207.0953224859103,
+     "sigma_perp_MPa": -35.3824850897957,
+     "tau_perp_MPa": -3.264626802004246,
+     "plastic_strain": 0.04848282552655307
+    },
+    {
+     "weld": "parallel_2",
+     "x": 20.0,
+     "force_along_kN": 6.215903238636429,
+     "tau_par_MPa": 207.1967746212143,
+     "sigma_perp_MPa": -33.598493066583465,
+     "tau_perp_MPa": -2.6611072941898612,
+     "plastic_strain": 0.04741508801175006
+    },
+    {
+     "weld": "parallel_2",
+     "x": 30.0,
+     "force_along_kN": 6.220432536223871,
+     "tau_par_MPa": 207.34775120746238,
+     "sigma_perp_MPa": -30.782360215611327,
+     "tau_perp_MPa": -1.7954011216406969,
+     "plastic_strain": 0.04670496569438798
+    },
+    {
+     "weld": "parallel_2",
+     "x": 40.0,
+     "force_along_kN": 6.225484782925705,
+     "tau_par_MPa": 207.51615943085685,
+     "sigma_perp_MPa": -27.243691424003565,
+     "tau_perp_MPa": -0.757445678123175,
+     "plastic_strain": 0.04619385858522505
+    },
+    {
+     "weld": "parallel_2",
+     "x": 50.0,
+     "force_along_kN": 6.230214795409182,
+     "tau_par_MPa": 207.67382651363943,
+     "sigma_perp_MPa": -23.333470578554124,
+     "tau_perp_MPa": 0.3336716818291601,
+     "plastic_strain": 0.04580967547624605
+    },
+    {
+     "weld": "parallel_2",
+     "x": 60.0,
+     "force_along_kN": 6.234104128533874,
+     "tau_par_MPa": 207.8034709511291,
+     "sigma_perp_MPa": -19.37804561938278,
+     "tau_perp_MPa": 1.3575824526534954,
+     "plastic_strain": 0.04551086617923455
+    },
+    {
+     "weld": "parallel_2",
+     "x": 70.0,
+     "force_along_kN": 6.236986224234051,
+     "tau_par_MPa": 207.89954080780169,
+     "sigma_perp_MPa": -15.64548858306335,
+     "tau_perp_MPa": 2.2142408963211255,
+     "plastic_strain": 0.04526974590813417
+    },
+    {
+     "weld": "parallel_2",
+     "x": 80.0,
+     "force_along_kN": 6.2389588532037115,
+     "tau_par_MPa": 207.9652951067904,
+     "sigma_perp_MPa": -12.32500693455651,
+     "tau_perp_MPa": 2.8342035259924425,
+     "plastic_strain": 0.04506843264144106
+    },
+    {
+     "weld": "parallel_2",
+     "x": 90.0,
+     "force_along_kN": 6.240250221101969,
+     "tau_par_MPa": 208.00834070339897,
+     "sigma_perp_MPa": -9.523416946970196,
+     "tau_perp_MPa": 3.1804739150418797,
+     "plastic_strain": 0.04489577178197663
+    },
+    {
+     "weld": "parallel_2",
+     "x": 100.0,
+     "force_along_kN": 6.241102319169491,
+     "tau_par_MPa": 208.03674397231637,
+     "sigma_perp_MPa": -7.27488838867379,
+     "tau_perp_MPa": 3.2445888739778233,
+     "plastic_strain": 0.04474533129073029
+    },
+    {
+     "weld": "parallel_2",
+     "x": 110.0,
+     "force_along_kN": 6.24170202064256,
+     "tau_par_MPa": 208.05673402141866,
+     "sigma_perp_MPa": -5.557399555789005,
+     "tau_perp_MPa": 3.0397456009064237,
+     "plastic_strain": 0.04461382297714221
+    },
+    {
+     "weld": "parallel_2",
+     "x": 120.0,
+     "force_along_kN": 6.242159239393571,
+     "tau_par_MPa": 208.07197464645236,
+     "sigma_perp_MPa": -4.31030716981932,
+     "tau_perp_MPa": 2.5934989592451227,
+     "plastic_strain": 0.04449990751360502
+    },
+    {
+     "weld": "parallel_2",
+     "x": 130.0,
+     "force_along_kN": 6.242516181685185,
+     "tau_par_MPa": 208.08387272283952,
+     "sigma_perp_MPa": -3.4490212190930754,
+     "tau_perp_MPa": 1.9417257300231383,
+     "plastic_strain": 0.044403297295173144
+    },
+    {
+     "weld": "parallel_2",
+     "x": 140.0,
+     "force_along_kN": 6.242770319240272,
+     "tau_par_MPa": 208.0923439746757,
+     "sigma_perp_MPa": -2.874734235693377,
+     "tau_perp_MPa": 1.1247517888922431,
+     "plastic_strain": 0.04432412451510238
+    },
+    {
+     "weld": "parallel_2",
+     "x": 150.0,
+     "force_along_kN": 6.242899279932277,
+     "tau_par_MPa": 208.09664266440922,
+     "sigma_perp_MPa": -2.478734813877942,
+     "tau_perp_MPa": 0.1858729592517965,
+     "plastic_strain": 0.044262488937820754
+    },
+    {
+     "weld": "parallel_2",
+     "x": 160.0,
+     "force_along_kN": 6.242882064949289,
+     "tau_par_MPa": 208.09606883164298,
+     "sigma_perp_MPa": -2.1419206006003924,
+     "tau_perp_MPa": -0.828014155321634,
+     "plastic_strain": 0.044218154335829526
+    },
+    {
+     "weld": "parallel_2",
+     "x": 170.0,
+     "force_along_kN": 6.2427143793724005,
+     "tau_par_MPa": 208.09047931241335,
+     "sigma_perp_MPa": -1.7309620774551273,
+     "tau_perp_MPa": -1.8643030350822045,
+     "plastic_strain": 0.04419035691373436
+    },
+    {
+     "weld": "parallel_2",
+     "x": 180.0,
+     "force_along_kN": 6.242415572324742,
+     "tau_par_MPa": 208.08051907749137,
+     "sigma_perp_MPa": -1.0931236535249893,
+     "tau_perp_MPa": -2.8619663007699887,
+     "plastic_strain": 0.04417771725648902
+    },
+    {
+     "weld": "parallel_2",
+     "x": 190.0,
+     "force_along_kN": 6.242021425529134,
+     "tau_par_MPa": 208.06738085097112,
+     "sigma_perp_MPa": -0.05212819376772207,
+     "tau_perp_MPa": -3.7492738224137496,
+     "plastic_strain": 0.044178282003350985
+    },
+    {
+     "weld": "parallel_2",
+     "x": 200.0,
+     "force_along_kN": 6.241552795726113,
+     "tau_par_MPa": 208.0517598575371,
+     "sigma_perp_MPa": 1.5923172277718274,
+     "tau_perp_MPa": -4.4430392849168525,
+     "plastic_strain": 0.04418976865351978
+    },
+    {
+     "weld": "parallel_2",
+     "x": 210.0,
+     "force_along_kN": 6.240948348203461,
+     "tau_par_MPa": 208.03161160678204,
+     "sigma_perp_MPa": 4.05868919219139,
+     "tau_perp_MPa": -4.850481249084088,
+     "plastic_strain": 0.04421017946531392
+    },
+    {
+     "weld": "parallel_2",
+     "x": 220.0,
+     "force_along_kN": 6.239955350965276,
+     "tau_par_MPa": 207.99851169884252,
+     "sigma_perp_MPa": 7.568830332869769,
+     "tau_perp_MPa": -4.874616386695529,
+     "plastic_strain": 0.04423885368656101
+    },
+    {
+     "weld": "parallel_2",
+     "x": 230.0,
+     "force_along_kN": 6.237991007009777,
+     "tau_par_MPa": 207.93303356699255,
+     "sigma_perp_MPa": 12.322668714116903,
+     "tau_perp_MPa": -4.423951361906359,
+     "plastic_strain": 0.044278539916928455
+    },
+    {
+     "weld": "parallel_2",
+     "x": 240.0,
+     "force_along_kN": 6.234020448836039,
+     "tau_par_MPa": 207.80068162786796,
+     "sigma_perp_MPa": 18.46193952779984,
+     "tau_perp_MPa": -3.4265007816094157,
+     "plastic_strain": 0.04433877725695099
+    },
+    {
+     "weld": "parallel_2",
+     "x": 250.0,
+     "force_along_kN": 6.226538235376697,
+     "tau_par_MPa": 207.55127451255657,
+     "sigma_perp_MPa": 26.02585041734382,
+     "tau_perp_MPa": -1.8469325566495305,
+     "plastic_strain": 0.04444104503665519
+    },
+    {
+     "weld": "parallel_2",
+     "x": 260.0,
+     "force_along_kN": 6.213758364551822,
+     "tau_par_MPa": 207.12527881839407,
+     "sigma_perp_MPa": 34.908532112673456,
+     "tau_perp_MPa": 0.2962370770531379,
+     "plastic_strain": 0.04462682013388731
+    },
+    {
+     "weld": "parallel_2",
+     "x": 270.0,
+     "force_along_kN": 6.19407088478034,
+     "tau_par_MPa": 206.469029492678,
+     "sigma_perp_MPa": 44.83304613212172,
+     "tau_perp_MPa": 2.9202737812674133,
+     "plastic_strain": 0.044967254986189927
+    },
+    {
+     "weld": "parallel_2",
+     "x": 280.0,
+     "force_along_kN": 6.166632887115707,
+     "tau_par_MPa": 205.55442957052355,
+     "sigma_perp_MPa": 55.379278195743396,
+     "tau_perp_MPa": 5.8787378114293345,
+     "plastic_strain": 0.04558415068871668
+    },
+    {
+     "weld": "parallel_2",
+     "x": 290.0,
+     "force_along_kN": 6.131754678792853,
+     "tau_par_MPa": 204.39182262642845,
+     "sigma_perp_MPa": 66.07818229064141,
+     "tau_perp_MPa": 8.98123306934701,
+     "plastic_strain": 0.046687127506357645
+    },
+    {
+     "weld": "parallel_2",
+     "x": 300.0,
+     "force_along_kN": 3.0450916382115514,
+     "tau_par_MPa": 203.00610921410345,
+     "sigma_perp_MPa": 76.72145029383601,
+     "tau_perp_MPa": 12.072085316392686,
+     "plastic_strain": 0.049664048586343344
+    }
+   ]
+  },
+  {
+   "case": "P200a4",
+   "length": 200.0,
+   "throat": 4.0,
+   "thickness": 20.0,
+   "status": "limit_reached",
+   "F_Rd_kN": 663.3508137360899,
+   "bracket_kN": [
+    663.3473631960085,
+    663.4191408029812
+   ],
+   "governing": "parallel_1 x = 0",
+   "steps": 33,
+   "displacement_mm": 0.5300000000000002,
+   "IDEA_kN": null,
+   "CM_kN": 665.1075101064489,
+   "weld_force_sum_kN": 331.70957040149057,
+   "joint_force_at_end_kN": 663.4191408029812,
+   "max_plate_membrane_stress_MPa": 143.44621593208277,
+   "nodes": 1608,
+   "plate_elements": 1416,
+   "weld_stations": 42,
+   "iterations": 76,
+   "seconds": 14.851728499983437,
+   "seconds_build": 0.05728770000860095,
+   "stations": [
+    {
+     "weld": "parallel_1",
+     "x": 0.0,
+     "force_along_kN": 4.144741071845995,
+     "tau_par_MPa": 207.23705359229976,
+     "sigma_perp_MPa": -31.46794235516008,
+     "tau_perp_MPa": -6.790701651121482,
+     "plastic_strain": 0.05137465169178949
+    },
+    {
+     "weld": "parallel_1",
+     "x": 10.0,
+     "force_along_kN": 8.288768152403936,
+     "tau_par_MPa": 207.2192038100984,
+     "sigma_perp_MPa": -31.724921486397268,
+     "tau_perp_MPa": -6.577100649527898,
+     "plastic_strain": 0.049360699637036896
+    },
+    {
+     "weld": "parallel_1",
+     "x": 20.0,
+     "force_along_kN": 8.291986417826172,
+     "tau_par_MPa": 207.2996604456543,
+     "sigma_perp_MPa": -30.18183811444934,
+     "tau_perp_MPa": -6.271760607542771,
+     "plastic_strain": 0.04835585126907717
+    },
+    {
+     "weld": "parallel_1",
+     "x": 30.0,
+     "force_along_kN": 8.297023470519564,
+     "tau_par_MPa": 207.4255867629891,
+     "sigma_perp_MPa": -27.7092580141666,
+     "tau_perp_MPa": -5.763565926786237,
+     "plastic_strain": 0.04768802408606858
+    },
+    {
+     "weld": "parallel_1",
+     "x": 40.0,
+     "force_along_kN": 8.302848193895262,
+     "tau_par_MPa": 207.57120484738152,
+     "sigma_perp_MPa": -24.566677192616474,
+     "tau_perp_MPa": -5.138461890126973,
+     "plastic_strain": 0.04721185410266839
+    },
+    {
+     "weld": "parallel_1",
+     "x": 50.0,
+     "force_along_kN": 8.308508208956587,
+     "tau_par_MPa": 207.7127052239147,
+     "sigma_perp_MPa": -21.051978545874064,
+     "tau_perp_MPa": -4.497770529153106,
+     "plastic_strain": 0.046855529186642125
+    },
+    {
+     "weld": "parallel_1",
+     "x": 60.0,
+     "force_along_kN": 8.313387419905181,
+     "tau_par_MPa": 207.83468549762952,
+     "sigma_perp_MPa": -17.418968287080315,
+     "tau_perp_MPa": -3.9327667063341694,
+     "plastic_strain": 0.046579575013968574
+    },
+    {
+     "weld": "parallel_1",
+     "x": 70.0,
+     "force_along_kN": 8.317232721886445,
+     "tau_par_MPa": 207.93081804716113,
+     "sigma_perp_MPa": -13.838338822902301,
+     "tau_perp_MPa": -3.502887178529966,
+     "plastic_strain": 0.04635703624138985
+    },
+    {
+     "weld": "parallel_1",
+     "x": 80.0,
+     "force_along_kN": 8.320059647109224,
+     "tau_par_MPa": 208.00149117773057,
+     "sigma_perp_MPa": -10.373094316091992,
+     "tau_perp_MPa": -3.2236606453753085,
+     "plastic_strain": 0.046170121947597814
+    },
+    {
+     "weld": "parallel_1",
+     "x": 90.0,
+     "force_along_kN": 8.322009260198332,
+     "tau_par_MPa": 208.0502315049583,
+     "sigma_perp_MPa": -6.97218438703908,
+     "tau_perp_MPa": -3.063442239637591,
+     "plastic_strain": 0.04600697414263899
+    },
+    {
+     "weld": "parallel_1",
+     "x": 100.0,
+     "force_along_kN": 8.323211444732426,
+     "tau_par_MPa": 208.08028611831065,
+     "sigma_perp_MPa": -3.4816690761586857,
+     "tau_perp_MPa": -2.9474999234197994,
+     "plastic_strain": 0.045859914862030324
+    },
+    {
+     "weld": "parallel_1",
+     "x": 110.0,
+     "force_along_kN": 8.32366361649931,
+     "tau_par_MPa": 208.09159041248276,
+     "sigma_perp_MPa": 0.33024254787322993,
+     "tau_perp_MPa": -2.767983821342984,
+     "plastic_strain": 0.04572433238588124
+    },
+    {
+     "weld": "parallel_1",
+     "x": 120.0,
+     "force_along_kN": 8.32310261273065,
+     "tau_par_MPa": 208.07756531826627,
+     "sigma_perp_MPa": 4.737219621822982,
+     "tau_perp_MPa": -2.398402130389445,
+     "plastic_strain": 0.045598596002632164
+    },
+    {
+     "weld": "parallel_1",
+     "x": 130.0,
+     "force_along_kN": 8.3208560912587,
+     "tau_par_MPa": 208.0214022814675,
+     "sigma_perp_MPa": 10.009993621370256,
+     "tau_perp_MPa": -1.7115972740498022,
+     "plastic_strain": 0.045485166582224096
+    },
+    {
+     "weld": "parallel_1",
+     "x": 140.0,
+     "force_along_kN": 8.31570883571059,
+     "tau_par_MPa": 207.89272089276474,
+     "sigma_perp_MPa": 16.36480879782035,
+     "tau_perp_MPa": -0.6002720635236898,
+     "plastic_strain": 0.04539334606170184
+    },
+    {
+     "weld": "parallel_1",
+     "x": 150.0,
+     "force_along_kN": 8.305886205079085,
+     "tau_par_MPa": 207.6471551269771,
+     "sigma_perp_MPa": 23.909191344519154,
+     "tau_perp_MPa": 1.0016322196228544,
+     "plastic_strain": 0.045343989070173014
+    },
+    {
+     "weld": "parallel_1",
+     "x": 160.0,
+     "force_along_kN": 8.289291604873442,
+     "tau_par_MPa": 207.23229012183606,
+     "sigma_perp_MPa": 32.594967283605456,
+     "tau_perp_MPa": 3.099897953169395,
+     "plastic_strain": 0.04537781763454085
+    },
+    {
+     "weld": "parallel_1",
+     "x": 170.0,
+     "force_along_kN": 8.264073680690506,
+     "tau_par_MPa": 206.60184201726264,
+     "sigma_perp_MPa": 42.19273596426964,
+     "tau_perp_MPa": 5.629802176815517,
+     "plastic_strain": 0.04556482572838961
+    },
+    {
+     "weld": "parallel_1",
+     "x": 180.0,
+     "force_along_kN": 8.22936314221621,
+     "tau_par_MPa": 205.73407855540523,
+     "sigma_perp_MPa": 52.32073407301797,
+     "tau_perp_MPa": 8.458753427004742,
+     "plastic_strain": 0.0460322337536986
+    },
+    {
+     "weld": "parallel_1",
+     "x": 190.0,
+     "force_along_kN": 8.185747989563207,
+     "tau_par_MPa": 204.6436997390802,
+     "sigma_perp_MPa": 62.5383611326223,
+     "tau_perp_MPa": 11.407735271333262,
+     "plastic_strain": 0.04699535521833976
+    },
+    {
+     "weld": "parallel_1",
+     "x": 200.0,
+     "force_along_kN": 4.067315412831537,
+     "tau_par_MPa": 203.36577064157683,
+     "sigma_perp_MPa": 72.59725051334537,
+     "tau_perp_MPa": 14.330582521328296,
+     "plastic_strain": 0.04987761064197811
+    },
+    {
+     "weld": "parallel_2",
+     "x": 0.0,
+     "force_along_kN": 4.144741071752763,
+     "tau_par_MPa": 207.23705358763814,
+     "sigma_perp_MPa": -31.467942437554303,
+     "tau_perp_MPa": -6.790701664293019,
+     "plastic_strain": 0.05137465168150218
+    },
+    {
+     "weld": "parallel_2",
+     "x": 10.0,
+     "force_along_kN": 8.288768152382598,
+     "tau_par_MPa": 207.21920380956493,
+     "sigma_perp_MPa": -31.724921471026626,
+     "tau_perp_MPa": -6.577100689820232,
+     "plastic_strain": 0.04936069963030998
+    },
+    {
+     "weld": "parallel_2",
+     "x": 20.0,
+     "force_along_kN": 8.291986417716931,
+     "tau_par_MPa": 207.29966044292328,
+     "sigma_perp_MPa": -30.18183816951547,
+     "tau_perp_MPa": -6.271760608097759,
+     "plastic_strain": 0.04835585126187936
+    },
+    {
+     "weld": "parallel_2",
+     "x": 30.0,
+     "force_along_kN": 8.297023470402856,
+     "tau_par_MPa": 207.42558676007138,
+     "sigma_perp_MPa": -27.70925807074114,
+     "tau_perp_MPa": -5.763565939056588,
+     "plastic_strain": 0.04768802407613327
+    },
+    {
+     "weld": "parallel_2",
+     "x": 40.0,
+     "force_along_kN": 8.302848193840278,
+     "tau_par_MPa": 207.57120484600696,
+     "sigma_perp_MPa": -24.56667721757667,
+     "tau_perp_MPa": -5.138461903967534,
+     "plastic_strain": 0.04721185409450968
+    },
+    {
+     "weld": "parallel_2",
+     "x": 50.0,
+     "force_along_kN": 8.308508208889357,
+     "tau_par_MPa": 207.71270522223395,
+     "sigma_perp_MPa": -21.051978597156477,
+     "tau_perp_MPa": -4.497770524095832,
+     "plastic_strain": 0.04685552917665938
+    },
+    {
+     "weld": "parallel_2",
+     "x": 60.0,
+     "force_along_kN": 8.313387419882543,
+     "tau_par_MPa": 207.8346854970636,
+     "sigma_perp_MPa": -17.418968306417895,
+     "tau_perp_MPa": -3.932766704472324,
+     "plastic_strain": 0.046579575003431656
+    },
+    {
+     "weld": "parallel_2",
+     "x": 70.0,
+     "force_along_kN": 8.317232721942133,
+     "tau_par_MPa": 207.93081804855333,
+     "sigma_perp_MPa": -13.838338774434002,
+     "tau_perp_MPa": -3.5028871560324952,
+     "plastic_strain": 0.04635703623065339
+    },
+    {
+     "weld": "parallel_2",
+     "x": 80.0,
+     "force_along_kN": 8.320059647207385,
+     "tau_par_MPa": 208.00149118018462,
+     "sigma_perp_MPa": -10.373094222494013,
+     "tau_perp_MPa": -3.223660583757286,
+     "plastic_strain": 0.046170121937764395
+    },
+    {
+     "weld": "parallel_2",
+     "x": 90.0,
+     "force_along_kN": 8.322009260286526,
+     "tau_par_MPa": 208.05023150716315,
+     "sigma_perp_MPa": -6.972184272593202,
+     "tau_perp_MPa": -3.0634421736188626,
+     "plastic_strain": 0.046006974134726444
+    },
+    {
+     "weld": "parallel_2",
+     "x": 100.0,
+     "force_along_kN": 8.32321144476314,
+     "tau_par_MPa": 208.08028611907852,
+     "sigma_perp_MPa": -3.481669047183914,
+     "tau_perp_MPa": -2.947499878464082,
+     "plastic_strain": 0.04585991485672439
+    },
+    {
+     "weld": "parallel_2",
+     "x": 110.0,
+     "force_along_kN": 8.323663616492102,
+     "tau_par_MPa": 208.09159041230254,
+     "sigma_perp_MPa": 0.33024258803002376,
+     "tau_perp_MPa": -2.7679838295742663,
+     "plastic_strain": 0.04572433237731553
+    },
+    {
+     "weld": "parallel_2",
+     "x": 120.0,
+     "force_along_kN": 8.323102612703464,
+     "tau_par_MPa": 208.0775653175866,
+     "sigma_perp_MPa": 4.7372196529862425,
+     "tau_perp_MPa": -2.3984021667603383,
+     "plastic_strain": 0.04559859599848347
+    },
+    {
+     "weld": "parallel_2",
+     "x": 130.0,
+     "force_along_kN": 8.320856091317822,
+     "tau_par_MPa": 208.02140228294556,
+     "sigma_perp_MPa": 10.009993517120483,
+     "tau_perp_MPa": -1.7115972936463506,
+     "plastic_strain": 0.045485166576538345
+    },
+    {
+     "weld": "parallel_2",
+     "x": 140.0,
+     "force_along_kN": 8.315708835820214,
+     "tau_par_MPa": 207.89272089550536,
+     "sigma_perp_MPa": 16.364808689053547,
+     "tau_perp_MPa": -0.6002720865276643,
+     "plastic_strain": 0.04539334605359133
+    },
+    {
+     "weld": "parallel_2",
+     "x": 150.0,
+     "force_along_kN": 8.305886205130193,
+     "tau_par_MPa": 207.64715512825484,
+     "sigma_perp_MPa": 23.909191305398117,
+     "tau_perp_MPa": 1.0016322535995799,
+     "plastic_strain": 0.04534398905982365
+    },
+    {
+     "weld": "parallel_2",
+     "x": 160.0,
+     "force_along_kN": 8.289291604849055,
+     "tau_par_MPa": 207.23229012122638,
+     "sigma_perp_MPa": 32.594967269489295,
+     "tau_perp_MPa": 3.0998980404618237,
+     "plastic_strain": 0.04537781762695716
+    },
+    {
+     "weld": "parallel_2",
+     "x": 170.0,
+     "force_along_kN": 8.264073680369894,
+     "tau_par_MPa": 206.60184200924732,
+     "sigma_perp_MPa": 42.192736065475344,
+     "tau_perp_MPa": 5.6298022159644034,
+     "plastic_strain": 0.04556482571823263
+    },
+    {
+     "weld": "parallel_2",
+     "x": 180.0,
+     "force_along_kN": 8.229363142132547,
+     "tau_par_MPa": 205.73407855331365,
+     "sigma_perp_MPa": 52.320734101012455,
+     "tau_perp_MPa": 8.458753419659192,
+     "plastic_strain": 0.04603223375019622
+    },
+    {
+     "weld": "parallel_2",
+     "x": 190.0,
+     "force_along_kN": 8.18574799014101,
+     "tau_par_MPa": 204.64369975352525,
+     "sigma_perp_MPa": 62.53836103079557,
+     "tau_perp_MPa": 11.407735197663154,
+     "plastic_strain": 0.04699535521250194
+    },
+    {
+     "weld": "parallel_2",
+     "x": 200.0,
+     "force_along_kN": 4.067315412735372,
+     "tau_par_MPa": 203.3657706367686,
+     "sigma_perp_MPa": 72.59725071383751,
+     "tau_perp_MPa": 14.330582250249734,
+     "plastic_strain": 0.04987761063297232
+    }
+   ]
+  },
+  {
+   "case": "P200a6",
+   "length": 200.0,
+   "throat": 6.0,
+   "thickness": 20.0,
+   "status": "limit_reached",
+   "F_Rd_kN": 995.5259286504322,
+   "bracket_kN": [
+    995.523801392855,
+    995.5931563133122
+   ],
+   "governing": "parallel_1 x = 0",
+   "steps": 47,
+   "displacement_mm": 0.7900000000000003,
+   "IDEA_kN": null,
+   "CM_kN": 997.6612651596735,
+   "weld_force_sum_kN": 497.796578156656,
+   "joint_force_at_end_kN": 995.5931563133122,
+   "max_plate_membrane_stress_MPa": 206.09776634441224,
+   "nodes": 1608,
+   "plate_elements": 1416,
+   "weld_stations": 42,
+   "iterations": 104,
+   "seconds": 20.517365600040648,
+   "seconds_build": 0.052300000039394945,
+   "stations": [
+    {
+     "weld": "parallel_1",
+     "x": 0.0,
+     "force_along_kN": 6.218967087090144,
+     "tau_par_MPa": 207.29890290300483,
+     "sigma_perp_MPa": -30.43093649833421,
+     "tau_perp_MPa": -6.388385567592588,
+     "plastic_strain": 0.05093365517940291
+    },
+    {
+     "weld": "parallel_1",
+     "x": 10.0,
+     "force_along_kN": 12.435898514758993,
+     "tau_par_MPa": 207.2649752459832,
+     "sigma_perp_MPa": -30.967439901370696,
+     "tau_perp_MPa": -6.159838837691606,
+     "plastic_strain": 0.04845670326515051
+    },
+    {
+     "weld": "parallel_1",
+     "x": 20.0,
+     "force_along_kN": 12.44189412376987,
+     "tau_par_MPa": 207.3649020628312,
+     "sigma_perp_MPa": -29.03603669888258,
+     "tau_perp_MPa": -5.734353579847744,
+     "plastic_strain": 0.04751693011569115
+    },
+    {
+     "weld": "parallel_1",
+     "x": 30.0,
+     "force_along_kN": 12.449838299426917,
+     "tau_par_MPa": 207.4973049904486,
+     "sigma_perp_MPa": -26.348979767174253,
+     "tau_perp_MPa": -5.107543623282386,
+     "plastic_strain": 0.04690340032830031
+    },
+    {
+     "weld": "parallel_1",
+     "x": 40.0,
+     "force_along_kN": 12.45852692247909,
+     "tau_par_MPa": 207.6421153746515,
+     "sigma_perp_MPa": -23.037446296171517,
+     "tau_perp_MPa": -4.410506480352154,
+     "plastic_strain": 0.04647359532814721
+    },
+    {
+     "weld": "parallel_1",
+     "x": 50.0,
+     "force_along_kN": 12.466526876359211,
+     "tau_par_MPa": 207.77544793932017,
+     "sigma_perp_MPa": -19.45333142108193,
+     "tau_perp_MPa": -3.7464889654403484,
+     "plastic_strain": 0.04614416844587756
+    },
+    {
+     "weld": "parallel_1",
+     "x": 60.0,
+     "force_along_kN": 12.47310348164875,
+     "tau_par_MPa": 207.88505802747918,
+     "sigma_perp_MPa": -15.836631569761925,
+     "tau_perp_MPa": -3.2212065798893366,
+     "plastic_strain": 0.04587625072146461
+    },
+    {
+     "weld": "parallel_1",
+     "x": 70.0,
+     "force_along_kN": 12.477992626523369,
+     "tau_par_MPa": 207.96654377538945,
+     "sigma_perp_MPa": -12.41632799963365,
+     "tau_perp_MPa": -2.856328651840612,
+     "plastic_strain": 0.045650365992771676
+    },
+    {
+     "weld": "parallel_1",
+     "x": 80.0,
+     "force_along_kN": 12.481416042783295,
+     "tau_par_MPa": 208.0236007130549,
+     "sigma_perp_MPa": -9.199348993960077,
+     "tau_perp_MPa": -2.6711843817325476,
+     "plastic_strain": 0.04545589402217916
+    },
+    {
+     "weld": "parallel_1",
+     "x": 90.0,
+     "force_along_kN": 12.483646550367146,
+     "tau_par_MPa": 208.06077583945245,
+     "sigma_perp_MPa": -6.138831630305654,
+     "tau_perp_MPa": -2.627336424959907,
+     "plastic_strain": 0.045284472812765944
+    },
+    {
+     "weld": "parallel_1",
+     "x": 100.0,
+     "force_along_kN": 12.484936624934797,
+     "tau_par_MPa": 208.0822770822466,
+     "sigma_perp_MPa": -3.063292239793573,
+     "tau_perp_MPa": -2.6493235718940245,
+     "plastic_strain": 0.045130407963680355
+    },
+    {
+     "weld": "parallel_1",
+     "x": 110.0,
+     "force_along_kN": 12.485347157181861,
+     "tau_par_MPa": 208.08911928636434,
+     "sigma_perp_MPa": 0.277427955564562,
+     "tau_perp_MPa": -2.633339448005252,
+     "plastic_strain": 0.04498926235658876
+    },
+    {
+     "weld": "parallel_1",
+     "x": 120.0,
+     "force_along_kN": 12.484614804886343,
+     "tau_par_MPa": 208.07691341477238,
+     "sigma_perp_MPa": 4.147403241808055,
+     "tau_perp_MPa": -2.4480023251897296,
+     "plastic_strain": 0.044858827363809
+    },
+    {
+     "weld": "parallel_1",
+     "x": 130.0,
+     "force_along_kN": 12.481948462172891,
+     "tau_par_MPa": 208.0324743695482,
+     "sigma_perp_MPa": 8.845860118246796,
+     "tau_perp_MPa": -1.9619300072243055,
+     "plastic_strain": 0.04473996663612503
+    },
+    {
+     "weld": "parallel_1",
+     "x": 140.0,
+     "force_along_kN": 12.47579235833991,
+     "tau_par_MPa": 207.92987263899852,
+     "sigma_perp_MPa": 14.620204448364621,
+     "tau_perp_MPa": -1.0577418141343486,
+     "plastic_strain": 0.044639357102540154
+    },
+    {
+     "weld": "parallel_1",
+     "x": 150.0,
+     "force_along_kN": 12.463749943034696,
+     "tau_par_MPa": 207.72916571724494,
+     "sigma_perp_MPa": 21.599280672067657,
+     "tau_perp_MPa": 0.37091873783167556,
+     "plastic_strain": 0.04457803004897541
+    },
+    {
+     "weld": "parallel_1",
+     "x": 160.0,
+     "force_along_kN": 12.442695563638072,
+     "tau_par_MPa": 207.37825939396785,
+     "sigma_perp_MPa": 29.794555343439885,
+     "tau_perp_MPa": 2.3348806296121762,
+     "plastic_strain": 0.04459709007612713
+    },
+    {
+     "weld": "parallel_1",
+     "x": 170.0,
+     "force_along_kN": 12.409610362268225,
+     "tau_par_MPa": 206.82683937113708,
+     "sigma_perp_MPa": 39.0127332179827,
+     "tau_perp_MPa": 4.777915827744012,
+     "plastic_strain": 0.04476428621375202
+    },
+    {
+     "weld": "parallel_1",
+     "x": 180.0,
+     "force_along_kN": 12.362836931794154,
+     "tau_par_MPa": 206.04728219656923,
+     "sigma_perp_MPa": 48.85513031662399,
+     "tau_perp_MPa": 7.582822919902503,
+     "plastic_strain": 0.0452172791808961
+    },
+    {
+     "weld": "parallel_1",
+     "x": 190.0,
+     "force_along_kN": 12.303516871575384,
+     "tau_par_MPa": 205.0586145262564,
+     "sigma_perp_MPa": 58.738967097141014,
+     "tau_perp_MPa": 10.56774647035,
+     "plastic_strain": 0.046137688566205017
+    },
+    {
+     "weld": "parallel_1",
+     "x": 200.0,
+     "force_along_kN": 6.115429473385869,
+     "tau_par_MPa": 203.84764911286229,
+     "sigma_perp_MPa": 69.00897477677289,
+     "tau_perp_MPa": 13.29313191579966,
+     "plastic_strain": 0.04912659339414685
+    },
+    {
+     "weld": "parallel_2",
+     "x": 0.0,
+     "force_along_kN": 6.218967087111088,
+     "tau_par_MPa": 207.29890290370295,
+     "sigma_perp_MPa": -30.430936480204423,
+     "tau_perp_MPa": -6.388385572456597,
+     "plastic_strain": 0.05093365517264855
+    },
+    {
+     "weld": "parallel_2",
+     "x": 10.0,
+     "force_along_kN": 12.43589851471978,
+     "tau_par_MPa": 207.26497524532968,
+     "sigma_perp_MPa": -30.967439931871663,
+     "tau_perp_MPa": -6.159838806849908,
+     "plastic_strain": 0.048456703256335276
+    },
+    {
+     "weld": "parallel_2",
+     "x": 20.0,
+     "force_along_kN": 12.441894123771787,
+     "tau_par_MPa": 207.3649020628631,
+     "sigma_perp_MPa": -29.03603669386874,
+     "tau_perp_MPa": -5.734353585604329,
+     "plastic_strain": 0.047516930108293616
+    },
+    {
+     "weld": "parallel_2",
+     "x": 30.0,
+     "force_along_kN": 12.449838299557715,
+     "tau_par_MPa": 207.49730499262859,
+     "sigma_perp_MPa": -26.348979701656482,
+     "tau_perp_MPa": -5.107543645386062,
+     "plastic_strain": 0.04690340031980436
+    },
+    {
+     "weld": "parallel_2",
+     "x": 40.0,
+     "force_along_kN": 12.45852692247332,
+     "tau_par_MPa": 207.64211537455535,
+     "sigma_perp_MPa": -23.0374463259476,
+     "tau_perp_MPa": -4.410506432546635,
+     "plastic_strain": 0.046473595326355865
+    },
+    {
+     "weld": "parallel_2",
+     "x": 50.0,
+     "force_along_kN": 12.466526876182604,
+     "tau_par_MPa": 207.77544793637674,
+     "sigma_perp_MPa": -19.453331532182006,
+     "tau_perp_MPa": -3.7464889322377966,
+     "plastic_strain": 0.04614416843293977
+    },
+    {
+     "weld": "parallel_2",
+     "x": 60.0,
+     "force_along_kN": 12.473103481749526,
+     "tau_par_MPa": 207.88505802915876,
+     "sigma_perp_MPa": -15.836631494330932,
+     "tau_perp_MPa": -3.221206592634139,
+     "plastic_strain": 0.045876250714825983
+    },
+    {
+     "weld": "parallel_2",
+     "x": 70.0,
+     "force_along_kN": 12.477992626588687,
+     "tau_par_MPa": 207.96654377647812,
+     "sigma_perp_MPa": -12.416327931544949,
+     "tau_perp_MPa": -2.856328667769401,
+     "plastic_strain": 0.04565036598453463
+    },
+    {
+     "weld": "parallel_2",
+     "x": 80.0,
+     "force_along_kN": 12.481416042803644,
+     "tau_par_MPa": 208.02360071339407,
+     "sigma_perp_MPa": -9.199348969663863,
+     "tau_perp_MPa": -2.6711843811793874,
+     "plastic_strain": 0.04545589401767494
+    },
+    {
+     "weld": "parallel_2",
+     "x": 90.0,
+     "force_along_kN": 12.483646550364424,
+     "tau_par_MPa": 208.06077583940709,
+     "sigma_perp_MPa": -6.138831652758392,
+     "tau_perp_MPa": -2.6273364075199623,
+     "plastic_strain": 0.04528447280501251
+    },
+    {
+     "weld": "parallel_2",
+     "x": 100.0,
+     "force_along_kN": 12.484936624933443,
+     "tau_par_MPa": 208.08227708222407,
+     "sigma_perp_MPa": -3.0632922465729915,
+     "tau_perp_MPa": -2.6493235686124916,
+     "plastic_strain": 0.04513040795829889
+    },
+    {
+     "weld": "parallel_2",
+     "x": 110.0,
+     "force_along_kN": 12.485347157204112,
+     "tau_par_MPa": 208.0891192867352,
+     "sigma_perp_MPa": 0.2774278451684367,
+     "tau_perp_MPa": -2.63333941994371,
+     "plastic_strain": 0.044989262350821776
+    },
+    {
+     "weld": "parallel_2",
+     "x": 120.0,
+     "force_along_kN": 12.48461480484308,
+     "tau_par_MPa": 208.07691341405135,
+     "sigma_perp_MPa": 4.147403251959149,
+     "tau_perp_MPa": -2.4480023751763746,
+     "plastic_strain": 0.044858827352468024
+    },
+    {
+     "weld": "parallel_2",
+     "x": 130.0,
+     "force_along_kN": 12.481948462156563,
+     "tau_par_MPa": 208.03247436927603,
+     "sigma_perp_MPa": 8.845860115288769,
+     "tau_perp_MPa": -1.9619300366004107,
+     "plastic_strain": 0.04473996662971444
+    },
+    {
+     "weld": "parallel_2",
+     "x": 140.0,
+     "force_along_kN": 12.475792358438056,
+     "tau_par_MPa": 207.92987264063427,
+     "sigma_perp_MPa": 14.620204388749759,
+     "tau_perp_MPa": -1.057741758569648,
+     "plastic_strain": 0.04463935709490901
+    },
+    {
+     "weld": "parallel_2",
+     "x": 150.0,
+     "force_along_kN": 12.463749943083986,
+     "tau_par_MPa": 207.7291657180664,
+     "sigma_perp_MPa": 21.599280646903342,
+     "tau_perp_MPa": 0.3709187440050187,
+     "plastic_strain": 0.04457803004211659
+    },
+    {
+     "weld": "parallel_2",
+     "x": 160.0,
+     "force_along_kN": 12.442695563558786,
+     "tau_par_MPa": 207.3782593926464,
+     "sigma_perp_MPa": 29.794555383150602,
+     "tau_perp_MPa": 2.334880572930208,
+     "plastic_strain": 0.044597090066151444
+    },
+    {
+     "weld": "parallel_2",
+     "x": 170.0,
+     "force_along_kN": 12.409610362326069,
+     "tau_par_MPa": 206.82683937210112,
+     "sigma_perp_MPa": 39.01273322189566,
+     "tau_perp_MPa": 4.777915773481664,
+     "plastic_strain": 0.04476428620626967
+    },
+    {
+     "weld": "parallel_2",
+     "x": 180.0,
+     "force_along_kN": 12.362836931451971,
+     "tau_par_MPa": 206.04728219086618,
+     "sigma_perp_MPa": 48.855130386224864,
+     "tau_perp_MPa": 7.582822923817484,
+     "plastic_strain": 0.04521727917093832
+    },
+    {
+     "weld": "parallel_2",
+     "x": 190.0,
+     "force_along_kN": 12.303516871184065,
+     "tau_par_MPa": 205.05861451973442,
+     "sigma_perp_MPa": 58.738967186859,
+     "tau_perp_MPa": 10.5677464303247,
+     "plastic_strain": 0.0461376885631065
+    },
+    {
+     "weld": "parallel_2",
+     "x": 200.0,
+     "force_along_kN": 6.115429473734285,
+     "tau_par_MPa": 203.84764912447616,
+     "sigma_perp_MPa": 69.00897462035691,
+     "tau_perp_MPa": 13.293132007828744,
+     "plastic_strain": 0.04912659338814209
+    }
+   ]
+  },
+  {
+   "case": "P200t10",
+   "length": 200.0,
+   "throat": 3.0,
+   "thickness": 10.0,
+   "status": "limit_reached",
+   "F_Rd_kN": 497.2852655669542,
+   "bracket_kN": [
+    497.2816414162282,
+    497.45228423296834
+   ],
+   "governing": "parallel_1 x = 0",
+   "steps": 28,
+   "displacement_mm": 0.5200000000000001,
+   "IDEA_kN": null,
+   "CM_kN": 498.83063257983673,
+   "weld_force_sum_kN": 248.72614211648414,
+   "joint_force_at_end_kN": 497.45228423296834,
+   "max_plate_membrane_stress_MPa": 205.4559258086137,
+   "nodes": 1608,
+   "plate_elements": 1416,
+   "weld_stations": 42,
+   "iterations": 70,
+   "seconds": 13.445506300020497,
+   "seconds_build": 0.05430700001306832,
+   "stations": [
+    {
+     "weld": "parallel_1",
+     "x": 0.0,
+     "force_along_kN": 3.09430594413086,
+     "tau_par_MPa": 206.28706294205733,
+     "sigma_perp_MPa": -48.06755223246062,
+     "tau_perp_MPa": 0.23134449056040013,
+     "plastic_strain": 0.051866408026827834
+    },
+    {
+     "weld": "parallel_1",
+     "x": 10.0,
+     "force_along_kN": 6.19757466756765,
+     "tau_par_MPa": 206.585822252255,
+     "sigma_perp_MPa": -43.42830370767365,
+     "tau_perp_MPa": 3.1388563804620313,
+     "plastic_strain": 0.048395344034163144
+    },
+    {
+     "weld": "parallel_1",
+     "x": 20.0,
+     "force_along_kN": 6.212917136867302,
+     "tau_par_MPa": 207.09723789557674,
+     "sigma_perp_MPa": -34.08856526202671,
+     "tau_perp_MPa": 6.008056042250251,
+     "plastic_strain": 0.04693028896847329
+    },
+    {
+     "weld": "parallel_1",
+     "x": 30.0,
+     "force_along_kN": 6.223256554202361,
+     "tau_par_MPa": 207.44188514007868,
+     "sigma_perp_MPa": -24.99888243118863,
+     "tau_perp_MPa": 8.357053569199227,
+     "plastic_strain": 0.04592519096890523
+    },
+    {
+     "weld": "parallel_1",
+     "x": 40.0,
+     "force_along_kN": 6.229101647538517,
+     "tau_par_MPa": 207.63672158461722,
+     "sigma_perp_MPa": -17.470510366754215,
+     "tau_perp_MPa": 9.677385911928997,
+     "plastic_strain": 0.045138171182482485
+    },
+    {
+     "weld": "parallel_1",
+     "x": 50.0,
+     "force_along_kN": 6.232594643482467,
+     "tau_par_MPa": 207.7531547827489,
+     "sigma_perp_MPa": -12.117179160983957,
+     "tau_perp_MPa": 9.821711913455813,
+     "plastic_strain": 0.04446477229294796
+    },
+    {
+     "weld": "parallel_1",
+     "x": 60.0,
+     "force_along_kN": 6.235388955923682,
+     "tau_par_MPa": 207.8462985307894,
+     "sigma_perp_MPa": -8.634537366312797,
+     "tau_perp_MPa": 8.967426763171037,
+     "plastic_strain": 0.0438692294041741
+    },
+    {
+     "weld": "parallel_1",
+     "x": 70.0,
+     "force_along_kN": 6.237954736179363,
+     "tau_par_MPa": 207.9318245393121,
+     "sigma_perp_MPa": -6.329979842989334,
+     "tau_perp_MPa": 7.42241028179272,
+     "plastic_strain": 0.043345590653538296
+    },
+    {
+     "weld": "parallel_1",
+     "x": 80.0,
+     "force_along_kN": 6.240164309510218,
+     "tau_par_MPa": 208.00547698367393,
+     "sigma_perp_MPa": -4.549342035858871,
+     "tau_perp_MPa": 5.461993592779434,
+     "plastic_strain": 0.042895555240716386
+    },
+    {
+     "weld": "parallel_1",
+     "x": 90.0,
+     "force_along_kN": 6.2417855623278165,
+     "tau_par_MPa": 208.05951874426054,
+     "sigma_perp_MPa": -2.8666861105077133,
+     "tau_perp_MPa": 3.257019504866238,
+     "plastic_strain": 0.042521060228486326
+    },
+    {
+     "weld": "parallel_1",
+     "x": 100.0,
+     "force_along_kN": 6.242612264709915,
+     "tau_par_MPa": 208.08707549033048,
+     "sigma_perp_MPa": -1.0967668935177628,
+     "tau_perp_MPa": 0.8740310903516232,
+     "plastic_strain": 0.04222352283706912
+    },
+    {
+     "weld": "parallel_1",
+     "x": 110.0,
+     "force_along_kN": 6.2424379797170095,
+     "tau_par_MPa": 208.08126599056698,
+     "sigma_perp_MPa": 0.7820932240196559,
+     "tau_perp_MPa": -1.6892013762352258,
+     "plastic_strain": 0.042004889072252596
+    },
+    {
+     "weld": "parallel_1",
+     "x": 120.0,
+     "force_along_kN": 6.241023798575675,
+     "tau_par_MPa": 208.03412661918915,
+     "sigma_perp_MPa": 2.737610067789809,
+     "tau_perp_MPa": -4.455052111987538,
+     "plastic_strain": 0.04186877667019294
+    },
+    {
+     "weld": "parallel_1",
+     "x": 130.0,
+     "force_along_kN": 6.23811222895664,
+     "tau_par_MPa": 207.93707429855468,
+     "sigma_perp_MPa": 4.817283013014659,
+     "tau_perp_MPa": -7.4071937576963105,
+     "plastic_strain": 0.041821038516856694
+    },
+    {
+     "weld": "parallel_1",
+     "x": 140.0,
+     "force_along_kN": 6.233520146007089,
+     "tau_par_MPa": 207.78400486690296,
+     "sigma_perp_MPa": 7.3172073699431435,
+     "tau_perp_MPa": -10.41664222420175,
+     "plastic_strain": 0.0418699383041639
+    },
+    {
+     "weld": "parallel_1",
+     "x": 150.0,
+     "force_along_kN": 6.227268498409448,
+     "tau_par_MPa": 207.5756166136483,
+     "sigma_perp_MPa": 10.96498275588681,
+     "tau_perp_MPa": -13.160922265370782,
+     "plastic_strain": 0.04202690042157849
+    },
+    {
+     "weld": "parallel_1",
+     "x": 160.0,
+     "force_along_kN": 6.2193247707077735,
+     "tau_par_MPa": 207.31082569025912,
+     "sigma_perp_MPa": 17.013906928682733,
+     "tau_perp_MPa": -15.077843236328091,
+     "plastic_strain": 0.04231297296093556
+    },
+    {
+     "weld": "parallel_1",
+     "x": 170.0,
+     "force_along_kN": 6.207975548850316,
+     "tau_par_MPa": 206.93251829501054,
+     "sigma_perp_MPa": 27.037142780300783,
+     "tau_perp_MPa": -15.427184548010747,
+     "plastic_strain": 0.04278048967673345
+    },
+    {
+     "weld": "parallel_1",
+     "x": 180.0,
+     "force_along_kN": 6.186604895541718,
+     "tau_par_MPa": 206.22016318472393,
+     "sigma_perp_MPa": 42.217423860214055,
+     "tau_perp_MPa": -13.559779417371237,
+     "plastic_strain": 0.043609814048709464
+    },
+    {
+     "weld": "parallel_1",
+     "x": 190.0,
+     "force_along_kN": 6.14371214014831,
+     "tau_par_MPa": 204.79040467161033,
+     "sigma_perp_MPa": 62.04211300255865,
+     "tau_perp_MPa": -9.29536528672902,
+     "plastic_strain": 0.04521671039712522
+    },
+    {
+     "weld": "parallel_1",
+     "x": 200.0,
+     "force_along_kN": 3.0354346287100156,
+     "tau_par_MPa": 202.3623085806677,
+     "sigma_perp_MPa": 84.10625092579136,
+     "tau_perp_MPa": -3.2985934519105133,
+     "plastic_strain": 0.049690068482874855
+    },
+    {
+     "weld": "parallel_2",
+     "x": 0.0,
+     "force_along_kN": 3.0943059440532923,
+     "tau_par_MPa": 206.28706293688617,
+     "sigma_perp_MPa": -48.0675523007187,
+     "tau_perp_MPa": 0.23134433887350572,
+     "plastic_strain": 0.05186640802003059
+    },
+    {
+     "weld": "parallel_2",
+     "x": 10.0,
+     "force_along_kN": 6.197574667398714,
+     "tau_par_MPa": 206.5858222466238,
+     "sigma_perp_MPa": -43.42830377332996,
+     "tau_perp_MPa": 3.1388564433399933,
+     "plastic_strain": 0.04839534402126116
+    },
+    {
+     "weld": "parallel_2",
+     "x": 20.0,
+     "force_along_kN": 6.212917136909616,
+     "tau_par_MPa": 207.0972378969872,
+     "sigma_perp_MPa": -34.088565221049514,
+     "tau_perp_MPa": 6.008056069672559,
+     "plastic_strain": 0.04693028896118736
+    },
+    {
+     "weld": "parallel_2",
+     "x": 30.0,
+     "force_along_kN": 6.223256554115385,
+     "tau_par_MPa": 207.44188513717947,
+     "sigma_perp_MPa": -24.99888248696701,
+     "tau_perp_MPa": 8.357053583860543,
+     "plastic_strain": 0.04592519095717518
+    },
+    {
+     "weld": "parallel_2",
+     "x": 40.0,
+     "force_along_kN": 6.229101647582104,
+     "tau_par_MPa": 207.63672158607014,
+     "sigma_perp_MPa": -17.470510265573516,
+     "tau_perp_MPa": 9.677385940431407,
+     "plastic_strain": 0.04513817117272474
+    },
+    {
+     "weld": "parallel_2",
+     "x": 50.0,
+     "force_along_kN": 6.232594643545642,
+     "tau_par_MPa": 207.75315478485476,
+     "sigma_perp_MPa": -12.117179035329421,
+     "tau_perp_MPa": 9.821711919710834,
+     "plastic_strain": 0.04446477228579191
+    },
+    {
+     "weld": "parallel_2",
+     "x": 60.0,
+     "force_along_kN": 6.235388955938033,
+     "tau_par_MPa": 207.84629853126776,
+     "sigma_perp_MPa": -8.634537382133221,
+     "tau_perp_MPa": 8.96742674624144,
+     "plastic_strain": 0.04386922939847361
+    },
+    {
+     "weld": "parallel_2",
+     "x": 70.0,
+     "force_along_kN": 6.237954736203959,
+     "tau_par_MPa": 207.93182454013197,
+     "sigma_perp_MPa": -6.3299799292536045,
+     "tau_perp_MPa": 7.4224102328632435,
+     "plastic_strain": 0.043345590644642974
+    },
+    {
+     "weld": "parallel_2",
+     "x": 80.0,
+     "force_along_kN": 6.2401643095131245,
+     "tau_par_MPa": 208.00547698377082,
+     "sigma_perp_MPa": -4.54934211620642,
+     "tau_perp_MPa": 5.461993564883344,
+     "plastic_strain": 0.04289555523208225
+    },
+    {
+     "weld": "parallel_2",
+     "x": 90.0,
+     "force_along_kN": 6.241785562327815,
+     "tau_par_MPa": 208.0595187442605,
+     "sigma_perp_MPa": -2.8666860875517357,
+     "tau_perp_MPa": 3.2570195077522044,
+     "plastic_strain": 0.04252106021804413
+    },
+    {
+     "weld": "parallel_2",
+     "x": 100.0,
+     "force_along_kN": 6.242612264701162,
+     "tau_par_MPa": 208.08707549003873,
+     "sigma_perp_MPa": -1.0967668429282387,
+     "tau_perp_MPa": 0.8740311676325503,
+     "plastic_strain": 0.04222352282736379
+    },
+    {
+     "weld": "parallel_2",
+     "x": 110.0,
+     "force_along_kN": 6.242437979695287,
+     "tau_par_MPa": 208.0812659898429,
+     "sigma_perp_MPa": 0.7820931160953531,
+     "tau_perp_MPa": -1.6892014769898016,
+     "plastic_strain": 0.04200488906508685
+    },
+    {
+     "weld": "parallel_2",
+     "x": 120.0,
+     "force_along_kN": 6.24102379849918,
+     "tau_par_MPa": 208.03412661663933,
+     "sigma_perp_MPa": 2.73761001150622,
+     "tau_perp_MPa": -4.455052238801041,
+     "plastic_strain": 0.041868776656167804
+    },
+    {
+     "weld": "parallel_2",
+     "x": 130.0,
+     "force_along_kN": 6.238112229043659,
+     "tau_par_MPa": 207.93707430145528,
+     "sigma_perp_MPa": 4.8172831436592825,
+     "tau_perp_MPa": -7.407193646228527,
+     "plastic_strain": 0.04182103850625105
+    },
+    {
+     "weld": "parallel_2",
+     "x": 140.0,
+     "force_along_kN": 6.233520146142962,
+     "tau_par_MPa": 207.78400487143207,
+     "sigma_perp_MPa": 7.3172073572400445,
+     "tau_perp_MPa": -10.41664213630498,
+     "plastic_strain": 0.041869938299590855
+    },
+    {
+     "weld": "parallel_2",
+     "x": 150.0,
+     "force_along_kN": 6.227268498334174,
+     "tau_par_MPa": 207.57561661113914,
+     "sigma_perp_MPa": 10.96498262681752,
+     "tau_perp_MPa": -13.160922339792153,
+     "plastic_strain": 0.042026900410645274
+    },
+    {
+     "weld": "parallel_2",
+     "x": 160.0,
+     "force_along_kN": 6.219324770575006,
+     "tau_par_MPa": 207.31082568583352,
+     "sigma_perp_MPa": 17.013907022151987,
+     "tau_perp_MPa": -15.077843260696138,
+     "plastic_strain": 0.04231297294431815
+    },
+    {
+     "weld": "parallel_2",
+     "x": 170.0,
+     "force_along_kN": 6.207975548836778,
+     "tau_par_MPa": 206.9325182945593,
+     "sigma_perp_MPa": 27.037142956902336,
+     "tau_perp_MPa": -15.427184450334828,
+     "plastic_strain": 0.04278048966954151
+    },
+    {
+     "weld": "parallel_2",
+     "x": 180.0,
+     "force_along_kN": 6.186604895423112,
+     "tau_par_MPa": 206.22016318077038,
+     "sigma_perp_MPa": 42.217423982251994,
+     "tau_perp_MPa": -13.559779350072384,
+     "plastic_strain": 0.043609814039988704
+    },
+    {
+     "weld": "parallel_2",
+     "x": 190.0,
+     "force_along_kN": 6.143712140074277,
+     "tau_par_MPa": 204.79040466914256,
+     "sigma_perp_MPa": 62.04211297744801,
+     "tau_perp_MPa": -9.295365396524842,
+     "plastic_strain": 0.045216710393725434
+    },
+    {
+     "weld": "parallel_2",
+     "x": 200.0,
+     "force_along_kN": 3.0354346295067023,
+     "tau_par_MPa": 202.36230863378015,
+     "sigma_perp_MPa": 84.10625054866841,
+     "tau_perp_MPa": -3.2985933959302733,
+     "plastic_strain": 0.04969006847498148
+    }
+   ]
+  }
+ ]
+}

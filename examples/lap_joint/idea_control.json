@@ -1,0 +1,16 @@
+{
+ "note": "Значения, измеренные в IDEA StatiCa Connection на контрольных вариантах. null = ещё не измерено. tau_par_MPa: по одному значению на участок 10 мм от торца накладки.",
+ "P200a4": {
+  "F_Rd_kN": null,
+  "forces": {
+   "load_kN": 500,
+   "tau_par_MPa": {
+    "parallel_1": null,
+    "parallel_2": null
+   }
+  }
+ },
+ "P200t10": {
+  "F_Rd_kN": null
+ }
+}

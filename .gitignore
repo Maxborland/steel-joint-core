@@ -1,0 +1,7 @@
+.tools/
+.venv/
+references/_downloads/
+__pycache__/
+*.pyc
+runs/
+.pytest_cache/

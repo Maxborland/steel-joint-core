@@ -1,0 +1,19 @@
+{
+ "name": "cube",
+ "description": "Проверочный куб 10x10x10 мм: растяжение 20 кН через жёсткую верхнюю грань, упругая стадия",
+ "materials": {"S235": {"E": 210000, "nu": 0.3, "fy": 235, "hardening": 210}},
+ "parts": [{"id": "block", "type": "plate", "material": "S235", "thickness": 10,
+            "outline": [[0, 0], [10, 0], [10, 10], [0, 10]]}],
+ "welds": [],
+ "bolts": [],
+ "contacts": [],
+ "supports": [
+  {"id": "bottom", "region": {"part": "block", "box": [[0, 0, 0], [10, 10, 0]]}, "dofs": ["uz"]},
+  {"id": "corner", "region": {"part": "block", "box": [[0, 0, 0], [0, 0, 0]]}, "dofs": ["ux", "uy"]},
+  {"id": "edge", "region": {"part": "block", "box": [[10, 0, 0], [10, 0, 0]]}, "dofs": ["uy"]}
+ ],
+ "load_points": [{"id": "top", "region": {"part": "block", "box": [[0, 0, 10], [10, 10, 10]]}, "point": [5, 5, 10]}],
+ "combinations": [{"id": "N", "loads": [{"at": "top", "F": [0, 0, 20000]}]}],
+ "limits": {"plate_plastic_strain": 0.05},
+ "analysis": {"mode": "forces", "combination": "N", "increments": 2, "mesh": {"size": 5, "plate_layers": 2}}
+}

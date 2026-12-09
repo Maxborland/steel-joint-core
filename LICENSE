@@ -1,0 +1,48 @@
+Copyright (c) 2026 Max Butakov. All rights reserved.
+
+This repository is published for review only. It is not open source.
+
+You may, without further permission:
+
+  1. read the source code and documents in this repository;
+  2. run the software unmodified on your own computer for the sole purpose
+     of checking the results stated in this repository.
+
+You may not, without the prior written permission of the copyright holder:
+
+  1. use the software or any part of it for any other purpose, including
+     commercial use, production use, consulting, or use inside another
+     product or service;
+  2. copy, modify, merge, publish, distribute, sublicense or sell the
+     software, or any work derived from it;
+  3. remove or alter this notice.
+
+The rights that the GitHub Terms of Service give to other GitHub users
+(viewing this repository and forking it on GitHub) are not limited by this
+notice. A fork receives no rights beyond the ones listed above.
+
+Third-party software. CalculiX, gmsh, OpenSees, NumPy, SciPy and the other
+programs and libraries this software calls are not part of this repository.
+Each is subject to its own licence.
+
+Third-party data. The reference values in references/data and in the result
+tables are taken from verification pages published by IDEA StatiCa and are
+quoted for comparison, with the source named next to them. IDEA StatiCa is a
+trademark of its owner. This project is not affiliated with or endorsed by
+IDEA StatiCa.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+To ask for permission, open an issue in this repository.
+
+---
+
+Кратко по-русски. Все права защищены. Код можно читать и запускать без
+изменений, чтобы проверить приведённые здесь результаты. Любое другое
+использование, копирование, изменение и распространение без письменного
+разрешения автора запрещены.
