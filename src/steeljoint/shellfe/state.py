@@ -118,6 +118,8 @@ def extract(b: Built, system, u: np.ndarray, f_ext: np.ndarray, multiplier: floa
         contacts.append({"id": c.id, "slave": c.slave.part, "master": c.master.part, "normal_force": normal,
                          "shear_force": float(np.linalg.norm(f - normal * n)), "force_vector": f.tolist(),
                          "area_in_contact": float(g.area[closed].sum()),
+                         "max_opening": max(float(g.law.gap.max()), 0.0),
+                         "opening_location": g.points[int(np.argmax(g.law.gap))].tolist(),
                          "sliding_pairs": int(np.count_nonzero(g.law.slip & closed)) if g.law.mu > 0 else 0})
 
     part_res = {}

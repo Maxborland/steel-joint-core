@@ -56,6 +56,9 @@ class ContactGaps:
     areas: np.ndarray  # slave area each gap stands for, mm2
     normal: np.ndarray  # unit normal of the master face, pointing to the slave
     weights: list[tuple[np.ndarray, np.ndarray]]  # per gap: master face nodes and the shape-function weights of q
+    slave_nset: str = ""  # the slave surface nodes of the gaps, in the order of `nodes`
+    slaves: np.ndarray = field(default_factory=lambda: np.array([], int))
+    clearance: np.ndarray = field(default_factory=lambda: np.array([]))  # initial opening of each gap, mm
 
 
 @dataclass
@@ -359,6 +362,27 @@ def _master_faces(coords, faces, w: Weld, leg: np.ndarray, reach: float):
     return out
 
 
+def _loaded_face_nodes(b: "_Builder", coords, faces, w: Weld, leg: np.ndarray, leg_nodes: np.ndarray) -> np.ndarray:
+    """Plate nodes that carry the tie force of one weld leg: the in-plane nodes of the master faces onto which a
+    weld node projects. The master surface of the *TIE is wider (it must cover the leg with a margin), and the
+    faces of that margin receive no force."""
+    normal = np.cross(w.axis, leg)
+    normal /= np.linalg.norm(normal)
+    st = np.column_stack([(coords[leg_nodes] - w.start) @ w.axis, (coords[leg_nodes] - w.start) @ leg])
+    tol = GEOM_TOL * 10
+    out = []
+    for eid, f in faces:
+        conn = b.elements[eid - 1][2]
+        table = HEX_FACES if len(conn) in (8, 20) else WEDGE_FACES
+        c = coords[[conn[i] for i in table[f - 1]]] - w.start
+        cs, ct = c @ w.axis, c @ leg
+        inside = ((st[:, 0] >= cs.min() - tol) & (st[:, 0] <= cs.max() + tol)
+                  & (st[:, 1] >= ct.min() - tol) & (st[:, 1] <= ct.max() + tol))
+        if inside.any():
+            out += [n for n in conn if abs((coords[n] - w.start) @ normal) < tol]
+    return np.unique(np.array(out, dtype=int))
+
+
 def _in_box(coords: np.ndarray, ids: np.ndarray, box) -> np.ndarray:
     lo, hi = box
     c = coords[ids]
@@ -638,7 +662,7 @@ def _contact_gaps(b: "_Builder", joint: Joint, c, k: int, plate_faces: dict, pen
     lo = np.array([cc.min(axis=0) for cc in corners]) - 1e-6
     hi = np.array([cc.max(axis=0) for cc in corners]) + 1e-6
     tag = f"C{k}"
-    elements, eqs, gap_nodes, gap_areas, weights = [], ["*EQUATION"], [], [], []
+    elements, eqs, gap_nodes, gap_areas, weights, slaves, opening0 = [], ["*EQUATION"], [], [], [], [], []
     for n, a in area.items():
         if a <= 0:
             continue
@@ -666,10 +690,13 @@ def _contact_gaps(b: "_Builder", joint: Joint, c, k: int, plate_faces: dict, pen
                      f"{CONTACT_TENSION * a:.9g}"]
         gap_nodes.append(q)
         gap_areas.append(a)
+        slaves.append(n)
+        opening0.append(float((coords[n] - xq) @ normal))
         weights.append((np.asarray(nodes), nf))
     if not gap_nodes:
         raise ValueError(f"контакт '{c.id}': ни один узел поверхности {c.slave.part} не лежит над поверхностью {c.master.part}")
-    return ContactGaps(f"{tag}Q", np.array(gap_nodes), np.array(gap_areas), normal, weights), elements, eqs
+    return ContactGaps(f"{tag}Q", np.array(gap_nodes), np.array(gap_areas), normal, weights, f"{tag}P",
+                       np.array(slaves, int), np.array(opening0)), elements, eqs
 
 
 # ---------------------------------------------------------------- deck
@@ -725,7 +752,7 @@ def assemble(joint: Joint, workdir: Path) -> FeModel:
         return np.unique(np.concatenate([_in_box(coords, part_nodes[p], region.box) for p in region.parts]))
 
     errors = []
-    weld_faces = {}  # (weld index, side) -> (master faces, master-face nodes in the leg plane)
+    weld_faces = {}  # (weld index, side) -> (master faces, plate nodes that carry the tie force of the leg)
     for k, wm in enumerate(welds, start=1):
         w = wm.weld
         for side, pid in enumerate(w.parts):
@@ -735,9 +762,8 @@ def assemble(joint: Joint, workdir: Path) -> FeModel:
                 errors.append(f"шов '{w.id}': катет {side + 1} не лежит на поверхности детали '{pid}' "
                               f"(нет граней детали в плоскости катета); проверьте start, end и legs")
                 continue
-            plane_n = np.cross(w.axis, w.legs[side])
-            elem_nodes = np.unique([n for eid, _ in faces for n in b.elements[eid - 1][2]])
-            weld_faces[(k, side)] = (faces, elem_nodes[np.abs((coords[elem_nodes] - w.start) @ plane_n) < GEOM_TOL * 10])
+            leg_nodes = (wm.nodes_a, wm.nodes_b)[side]
+            weld_faces[(k, side)] = (faces, _loaded_face_nodes(b, coords, faces, w, w.legs[side], leg_nodes))
     tied = {}
     for (k, side), (_, nodes) in weld_faces.items():
         pid = welds[k - 1].weld.parts[side]
@@ -867,6 +893,8 @@ def assemble(joint: Joint, workdir: Path) -> FeModel:
     for cg in contact_gaps.values():
         lines.append(f"*NSET, NSET={cg.nset}")
         _write_ids(lines, cg.nodes)
+        lines.append(f"*NSET, NSET={cg.slave_nset}")
+        _write_ids(lines, cg.slaves)
     lines += bolt_eqs + gap_eqs
     lines.append("*BOUNDARY")
     for s in joint.supports:
@@ -888,6 +916,8 @@ def assemble(joint: Joint, workdir: Path) -> FeModel:
             output += [f"*NODE PRINT, NSET={name}", "RF"]
     for cg in contact_gaps.values():
         output += [f"*NODE PRINT, NSET={cg.nset}", "RF"]
+        # displacements of both ends of every gap: the opening of the joint
+        output += [f"*NODE PRINT, NSET={cg.nset}", "U", f"*NODE PRINT, NSET={cg.slave_nset}", "U"]
     for slave, master in contact_names.values():
         output += [f"*CONTACT PRINT, SLAVE={slave}, MASTER={master}", "CF"]
     output += ["*EL PRINT, ELSET=PLATES", "S, PEEQ"]

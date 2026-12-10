@@ -12,7 +12,7 @@ import numpy as np
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "examples" / "bolted"))
 
-from joints import clamp, splice  # noqa: E402
+from joints import clamp, splice, tension_pair  # noqa: E402
 from steeljoint.joint import InputError, parse_joint  # noqa: E402
 from steeljoint.pipeline import analyze  # noqa: E402
 from steeljoint.shellfe.material import ModalLaw  # noqa: E402
@@ -230,6 +230,13 @@ class JointTests(unittest.TestCase):
         self.assertAlmostEqual(pre["bolts"][0]["tension"], 50000.0, delta=50.0)
         self.assertAlmostEqual(pre["contacts"][0]["normal_force"], 50000.0, delta=50.0)
         self.assertAlmostEqual(res["bolts"][0]["tension"], 50000.0, delta=50.0)
+
+    def test_pulled_plates_open_at_the_corners(self):
+        # CalculiX gives 0.176 mm for the same joint (tests/test_bolts.py)
+        res = analyze(tension_pair(force=40000.0, contact=True), Path("."), solver="shell")
+        contact = res["contacts"][0]
+        self.assertEqual(contact["area_in_contact"], 0.0)
+        self.assertAlmostEqual(contact["max_opening"], 0.171, delta=0.005)
 
     def test_end_plate_182_bolt_row_1_governs(self):
         # bolted end plate, half model: member plates joined at mid-surfaces, end plate welded, 5 bolt rows with

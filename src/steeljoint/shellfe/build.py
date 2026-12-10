@@ -574,7 +574,7 @@ def add_contacts(b: Built):
         areas = np.zeros(len(sp.nodes))
         np.add.at(areas, sp.quads, sp.shells.area[:, None] / 4)
         Bs, Bm = point_block(zs * ns), point_block(zm * nm)
-        dofs, Cs, d0, A = [], [], [], []
+        dofs, Cs, d0, A, points = [], [], [], [], []
         for node, a in zip(sp.nodes, areas):
             p = mp.plate.to_local(X[node] + zs * ns)[:2]
             for e in np.flatnonzero(np.all((p >= lo) & (p <= hi), axis=1)):
@@ -589,11 +589,13 @@ def add_contacts(b: Built):
             dofs.append(np.concatenate([node_dofs(node)] + [node_dofs(v) for v in q]))
             d0.append([n_c @ (X[node] + zs * ns - N @ X[q] - zm * nm), 0.0, 0.0])
             A.append(a)
+            points.append(X[node] + zs * ns)
         if not A:
             raise ValueError(f"контакт {c.id}: грани пластин не перекрываются")
         A = np.array(A)
         g = LinkGroup(f"contact.{c.id}", np.array(dofs), np.array(Cs), Contact(kn * A, kt * A, c.friction), np.array(d0))
         g.area = A
+        g.points = np.array(points)  # slave face points of the pairs
         m.links.append(g)
         b.contacts.append((c, g, Q))
 

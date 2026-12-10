@@ -18,7 +18,7 @@ import numpy as np
 from .assemble import CONTACT_TENSION, FeModel
 from .joint import Joint
 
-_HEADER = re.compile(r"^\s*(forces|stresses|equivalent plastic strain)\b.*?for set\s+(\S+)\s+and time\s+(\S+)")
+_HEADER = re.compile(r"^\s*(forces|displacements|stresses|equivalent plastic strain)\b.*?for set\s+(\S+)\s+and time\s+(\S+)")
 _CONTACT = re.compile(r"^\s*statistics for slave set\s+(\S+),\s*master set\s+(\S+)\s+and time\s+(\S+)")
 _FORTRAN_EXP = re.compile(r"(?<=\d)([+-]\d{3})")
 
@@ -30,6 +30,7 @@ class Increment:
     stresses: dict[str, tuple[np.ndarray, np.ndarray]] = field(default_factory=dict)  # set -> (elem ids, Nx6)
     peeq: dict[str, tuple[np.ndarray, np.ndarray]] = field(default_factory=dict)  # set -> (elem ids, N)
     contacts: dict[tuple[str, str], dict] = field(default_factory=dict)  # (slave, master) -> CF statistics
+    displacements: dict[str, tuple[np.ndarray, np.ndarray]] = field(default_factory=dict)  # set -> (node ids, Nx3)
 
 
 def _rows(lines: list[str]) -> np.ndarray:
@@ -52,6 +53,8 @@ def parse_dat(path: Path) -> list[Increment]:
         inc = incs.setdefault(time, Increment(time))
         if kind == "forces":
             inc.forces[name] = (a[:, 0].astype(int), a[:, 1:4])
+        elif kind == "displacements":
+            inc.displacements[name] = (a[:, 0].astype(int), a[:, 1:4])
         elif kind == "stresses":
             inc.stresses[name] = (a[:, 0].astype(int), a[:, 2:8])
         elif kind == "contact":
@@ -313,9 +316,25 @@ def _gap_contact(fe: FeModel, c, inc: Increment, part_force: dict) -> dict:
     part_force[c.master.part] -= f
     normal = float(f @ cg.normal)
     pressed = rf @ cg.normal > 10 * CONTACT_TENSION * cg.areas
+    opening, where = _gap_opening(fe, cg, inc)
     return {"id": c.id, "slave": c.slave.part, "master": c.master.part, "normal_force": normal,
             "shear_force": float(np.linalg.norm(f - normal * cg.normal)), "force_vector": f.tolist(),
-            "area_in_contact": float(cg.areas[pressed].sum())}
+            "area_in_contact": float(cg.areas[pressed].sum()), "max_opening": opening, "opening_location": where}
+
+
+def _gap_opening(fe: FeModel, cg, inc: Increment) -> tuple[float | None, list | None]:
+    """Largest opening of the joint along the master normal, mm, and the slave node where it is.
+
+    Opening of a gap = its initial clearance + (displacement of the slave node - displacement of the master face
+    point under it) along the normal. None when the .dat has no displacements (written by an earlier version)."""
+    if cg.nset not in inc.displacements or cg.slave_nset not in inc.displacements:
+        return None, None
+    u_q = dict(zip(*inc.displacements[cg.nset]))
+    u_s = dict(zip(*inc.displacements[cg.slave_nset]))
+    rel = np.array([u_s[int(s)] - u_q[int(q)] for s, q in zip(cg.slaves, cg.nodes)])
+    opening = cg.clearance + rel @ cg.normal
+    k = int(np.argmax(opening))
+    return max(float(opening[k]), 0.0), fe.coords[int(cg.slaves[k])].tolist()
 
 
 def _contacts(fe: FeModel, joint: Joint, inc: Increment, part_force: dict) -> list[dict]:
@@ -336,5 +355,5 @@ def _contacts(fe: FeModel, joint: Joint, inc: Increment, part_force: dict) -> li
         normal = float(f @ n)
         out.append({"id": c.id, "slave": c.slave.part, "master": c.master.part, "normal_force": normal,
                     "shear_force": float(np.linalg.norm(f - normal * n)), "force_vector": f.tolist(),
-                    "area_in_contact": rec["area"] if rec else None})
+                    "area_in_contact": rec["area"] if rec else None, "max_opening": None, "opening_location": None})
     return out

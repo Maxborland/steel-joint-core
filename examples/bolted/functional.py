@@ -25,14 +25,14 @@ PRELOAD = 0.7 * M16["fub"] * 157  # Fp,C = 0.7 fub As (EN 1993-1-8, 3.9.1) = 87 
 MU = 0.3  # assumed slip factor (EN 1090-2 class C surface)
 
 
-def states(case: dict, out: Path, reuse: bool) -> tuple[dict | None, list[dict], float | None]:
+def states(case: dict, out: Path, reuse: bool, threads: int = 4) -> tuple[dict | None, list[dict], float | None]:
     """State at the end of the preload step (None without preload), every load increment, solver seconds."""
     joint = parse_joint(case)
     fe = assemble(joint, out)
     dat = fe.inp_path.with_suffix(".dat")
     seconds = None
     if not (reuse and dat.exists()):
-        run = run_ccx(fe.inp_path, threads=4)
+        run = run_ccx(fe.inp_path, threads=threads)
         if not run.finished:
             raise RuntimeError(f"{case['name']}: CalculiX остановился: {run.message}")
         seconds = run.seconds
@@ -62,9 +62,9 @@ def no_preload(out: Path, reuse: bool) -> list[str]:
     return lines
 
 
-def friction(out: Path, reuse: bool) -> list[str]:
+def friction(out: Path, reuse: bool, threads: int = 4) -> list[str]:
     force = 90000.0
-    pre, st, sec = states(splice(force=force, preload=PRELOAD, friction=MU, increments=18), out / "friction", reuse)
+    pre, st, sec = states(splice(force=force, preload=PRELOAD, friction=MU, increments=18), out / "friction", reuse, threads)
     lines = [f"Стыковая накладка, преднатяг {PRELOAD:.0f} Н на болт, mu = {MU}, F до {force:g} Н ({_sec(sec)}):",
              f"  конец шага преднатяга: натяжения {', '.join(format(b['tension'], '.1f') for b in pre['bolts'])} Н, "
              f"N контакта {pre['contacts'][0]['normal_force']:.1f} Н, сумма преднатягов {2 * PRELOAD:.1f} Н",
@@ -93,9 +93,12 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", type=Path, default=Path("runs/functional"))
     ap.add_argument("--reuse", action="store_true")
+    ap.add_argument("--threads", type=int, default=4, help="потоков ccx в расчёте с трением")
+    ap.add_argument("--only-friction", action="store_true")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
-    lines = no_preload(args.out, args.reuse) + friction(args.out, args.reuse)
+    args.out.mkdir(parents=True, exist_ok=True)
+    lines = ([] if args.only_friction else no_preload(args.out, args.reuse)) + friction(args.out, args.reuse, args.threads)
     print("\n".join(lines))
     (args.out / "functional.json").write_text(json.dumps(lines, ensure_ascii=False, indent=1), encoding="utf-8")
 

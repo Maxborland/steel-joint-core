@@ -1,0 +1,2705 @@
+{
+ "schema_version": 1,
+ "joint": "lap_T400L100",
+ "mode": "limit",
+ "combination": "N",
+ "units": {
+  "length": "mm",
+  "force": "N",
+  "stress": "MPa",
+  "moment": "N*mm"
+ },
+ "converged": true,
+ "status": "limit_reached",
+ "limit": {
+  "multiplier": 1.0553640640260136,
+  "governing": {
+   "component": "weld",
+   "id": "parallel_2",
+   "segment": 0,
+   "criterion": "plastic_strain",
+   "value": 0.05097409,
+   "limit": 0.05,
+   "utilization": 1.0194817999999999
+  },
+  "bracket": [
+   1.05211788,
+   1.055647296
+  ],
+  "bracket_utilization": [
+   0.7767147999999999,
+   1.0194817999999999
+  ],
+  "by_criterion": {
+   "plate.plastic_strain": null,
+   "weld.plastic_strain": 1.0553640640260136
+  }
+ },
+ "multiplier": 1.0553640640260136,
+ "max_utilization": 1.0000000000000062,
+ "governing": {
+  "component": "weld",
+  "id": "parallel_2",
+  "segment": 0,
+  "criterion": "plastic_strain",
+  "value": 0.050000000000000315,
+  "limit": 0.05,
+  "utilization": 1.0000000000000062
+ },
+ "welds": [
+  {
+   "id": "transverse",
+   "parts": [
+    "main",
+    "cover"
+   ],
+   "throat": 3.0,
+   "length": 400.0,
+   "axes": {
+    "l": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "b": [
+     0.7071067811865475,
+     0.0,
+     0.7071067811865475
+    ],
+    "n": [
+     0.7071067811865475,
+     0.0,
+     -0.7071067811865475
+    ]
+   },
+   "force": [
+    330951.5301545457,
+    3.5948077495946444,
+    -26289.59956786413
+   ],
+   "segments": [
+    {
+     "index": 0,
+     "s_from": 0.0,
+     "s_to": 10.0,
+     "force": [
+      9221.040259043773,
+      -819.4490712123935,
+      -2746.7129480852454
+     ],
+     "sigma_perp": 282.0826482775994,
+     "tau_perp": 152.6013581733347,
+     "tau_par": -27.314969040413114,
+     "sigma_eq": 389.45199264235595,
+     "plastic_strain": 0.048647594816841194,
+     "utilization": 0.9729518963368239
+    },
+    {
+     "index": 1,
+     "s_from": 10.0,
+     "s_to": 20.0,
+     "force": [
+      9037.664170978594,
+      -120.81414152037313,
+      -2091.7646257392526
+     ],
+     "sigma_perp": 262.3231524297342,
+     "tau_perp": 163.71642232930984,
+     "tau_par": -4.027138050679104,
+     "sigma_eq": 386.36270847812773,
+     "plastic_strain": 0.04507368204172761,
+     "utilization": 0.9014736408345522
+    },
+    {
+     "index": 2,
+     "s_from": 20.0,
+     "s_to": 30.0,
+     "force": [
+      8741.026835710007,
+      -178.25459782162338,
+      -1480.2216219914192
+     ],
+     "sigma_perp": 240.91713655444056,
+     "tau_perp": 171.13882011650173,
+     "tau_par": -5.941819927387446,
+     "sigma_eq": 382.12180831870205,
+     "plastic_strain": 0.043249705093287336,
+     "utilization": 0.8649941018657467
+    },
+    {
+     "index": 3,
+     "s_from": 30.0,
+     "s_to": 40.0,
+     "force": [
+      8495.871644545785,
+      -210.8869129030129,
+      -1023.3205179096449
+     ],
+     "sigma_perp": 224.3695109830023,
+     "tau_perp": 176.12971914691963,
+     "tau_par": -7.029563763433764,
+     "sigma_eq": 378.89120186351323,
+     "plastic_strain": 0.041619451896938546,
+     "utilization": 0.8323890379387708
+    },
+    {
+     "index": 4,
+     "s_from": 40.0,
+     "s_to": 50.0,
+     "force": [
+      8324.96476316402,
+      -238.99130354780328,
+      -717.7676998166576
+     ],
+     "sigma_perp": 213.1392481676456,
+     "tau_perp": 179.30335431051034,
+     "tau_par": -7.966376784926776,
+     "sigma_eq": 376.9222038333942,
+     "plastic_strain": 0.04050373051469135,
+     "utilization": 0.8100746102938269
+    },
+    {
+     "index": 5,
+     "s_from": 50.0,
+     "s_to": 60.0,
+     "force": [
+      8209.755125877859,
+      -256.606064217508,
+      -509.40810716353695
+     ],
+     "sigma_perp": 205.51264827853308,
+     "tau_perp": 181.4989198140837,
+     "tau_par": -8.553535473916934,
+     "sigma_eq": 375.8757670885339,
+     "plastic_strain": 0.040021918670709256,
+     "utilization": 0.8004383734141851
+    },
+    {
+     "index": 6,
+     "s_from": 60.0,
+     "s_to": 70.0,
+     "force": [
+      8130.2123211763155,
+      -258.9939115264844,
+      -383.4916341721082
+     ],
+     "sigma_perp": 200.6699266613867,
+     "tau_perp": 182.59195765795945,
+     "tau_par": -8.633130384216146,
+     "sigma_eq": 374.8506318599424,
+     "plastic_strain": 0.03900877458882825,
+     "utilization": 0.780175491776565
+    },
+    {
+     "index": 7,
+     "s_from": 70.0,
+     "s_to": 80.0,
+     "force": [
+      8105.979282566915,
+      -261.25020735449743,
+      -330.35533711398153
+     ],
+     "sigma_perp": 198.84631393117314,
+     "tau_perp": 183.27321399287553,
+     "tau_par": -8.708340245149914,
+     "sigma_eq": 374.880960797462,
+     "plastic_strain": 0.03867424814314989,
+     "utilization": 0.7734849628629977
+    },
+    {
+     "index": 8,
+     "s_from": 80.0,
+     "s_to": 90.0,
+     "force": [
+      8088.79855929608,
+      -254.11352782341677,
+      -305.39377892884926
+     ],
+     "sigma_perp": 197.8530108314336,
+     "tau_perp": 183.45661003058197,
+     "tau_par": -8.470450927447226,
+     "sigma_eq": 374.60773201378004,
+     "plastic_strain": 0.03851151061622077,
+     "utilization": 0.7702302123244154
+    },
+    {
+     "index": 9,
+     "s_from": 90.0,
+     "s_to": 100.0,
+     "force": [
+      8069.567553776567,
+      -239.13893556449682,
+      -278.0472455164003
+     ],
+     "sigma_perp": 196.75516771044124,
+     "tau_perp": 183.64789485744876,
+     "tau_par": -7.971297852149894,
+     "sigma_eq": 374.2774581998259,
+     "plastic_strain": 0.038376218543995144,
+     "utilization": 0.7675243708799029
+    },
+    {
+     "index": 10,
+     "s_from": 100.0,
+     "s_to": 110.0,
+     "force": [
+      8074.57764403185,
+      -217.93855912561713,
+      -279.1823033013136
+     ],
+     "sigma_perp": 196.90001023879518,
+     "tau_perp": 183.73923024868594,
+     "tau_par": -7.264618637520571,
+     "sigma_eq": 374.444647673444,
+     "plastic_strain": 0.03800627108430745,
+     "utilization": 0.7601254216861489
+    },
+    {
+     "index": 11,
+     "s_from": 110.0,
+     "s_to": 120.0,
+     "force": [
+      8076.74936765796,
+      -202.42630368460283,
+      -286.4912457538294
+     ],
+     "sigma_perp": 197.12347168127388,
+     "tau_perp": 183.61814483973293,
+     "tau_par": -6.747543456153426,
+     "sigma_eq": 374.35487506745966,
+     "plastic_strain": 0.03787395390670094,
+     "utilization": 0.7574790781340187
+    },
+    {
+     "index": 12,
+     "s_from": 120.0,
+     "s_to": 130.0,
+     "force": [
+      8082.118006658599,
+      -176.4725328863959,
+      -290.4688631491514
+     ],
+     "sigma_perp": 197.34376505715034,
+     "tau_perp": 183.65093153339618,
+     "tau_par": -5.882417762879863,
+     "sigma_eq": 374.47513510410545,
+     "plastic_strain": 0.03803182981948975,
+     "utilization": 0.760636596389795
+    },
+    {
+     "index": 13,
+     "s_from": 130.0,
+     "s_to": 140.0,
+     "force": [
+      8097.971525923911,
+      -157.70286263015862,
+      -319.879825339399
+     ],
+     "sigma_perp": 198.4106591166209,
+     "tau_perp": 183.33137953913715,
+     "tau_par": -5.256762087671955,
+     "sigma_eq": 374.54119583988705,
+     "plastic_strain": 0.0380371141165812,
+     "utilization": 0.760742282331624
+    },
+    {
+     "index": 14,
+     "s_from": 140.0,
+     "s_to": 150.0,
+     "force": [
+      8105.468369279332,
+      -127.93620381552563,
+      -327.28042829556733
+     ],
+     "sigma_perp": 198.76179529359717,
+     "tau_perp": 183.33364794710164,
+     "tau_par": -4.264540127184188,
+     "sigma_eq": 374.6926528528429,
+     "plastic_strain": 0.03765660414402315,
+     "utilization": 0.753132082880463
+    },
+    {
+     "index": 15,
+     "s_from": 150.0,
+     "s_to": 160.0,
+     "force": [
+      8109.096379468815,
+      -107.14141551569011,
+      -335.320628841317
+     ],
+     "sigma_perp": 199.0368176581037,
+     "tau_perp": 183.22965162307486,
+     "tau_par": -3.5713805171896706,
+     "sigma_eq": 374.66427896159774,
+     "plastic_strain": 0.037074090214576395,
+     "utilization": 0.7414818042915279
+    },
+    {
+     "index": 16,
+     "s_from": 160.0,
+     "s_to": 170.0,
+     "force": [
+      8117.959240162955,
+      -85.87931452325546,
+      -345.818425832877
+     ],
+     "sigma_perp": 199.4931527360301,
+     "tau_perp": 183.19111580498446,
+     "tau_par": -2.8626438174418487,
+     "sigma_eq": 374.8321293412286,
+     "plastic_strain": 0.03756299791910791,
+     "utilization": 0.7512599583821581
+    },
+    {
+     "index": 17,
+     "s_from": 170.0,
+     "s_to": 180.0,
+     "force": [
+      8130.253980875235,
+      -57.70347348131282,
+      -365.80574312534236
+     ],
+     "sigma_perp": 200.25404814022383,
+     "tau_perp": 183.00980003616291,
+     "tau_par": -1.9234491160437606,
+     "sigma_eq": 374.9540845502544,
+     "plastic_strain": 0.03772195971240765,
+     "utilization": 0.754439194248153
+    },
+    {
+     "index": 18,
+     "s_from": 180.0,
+     "s_to": 190.0,
+     "force": [
+      8127.750834940021,
+      -35.351377832121564,
+      -362.2300038540248
+     ],
+     "sigma_perp": 200.1107674418374,
+     "tau_perp": 183.0350813035434,
+     "tau_par": -1.1783792610707187,
+     "sigma_eq": 374.90534206353624,
+     "plastic_strain": 0.03775459049245602,
+     "utilization": 0.7550918098491203
+    },
+    {
+     "index": 19,
+     "s_from": 190.0,
+     "s_to": 200.0,
+     "force": [
+      8126.323603707621,
+      -6.741764348698224,
+      -361.65405238459107
+     ],
+     "sigma_perp": 200.06355197275667,
+     "tau_perp": 183.01501644710734,
+     "tau_par": -0.2247254782899408,
+     "sigma_eq": 374.84539058941687,
+     "plastic_strain": 0.03759846581700177,
+     "utilization": 0.7519693163400354
+    },
+    {
+     "index": 20,
+     "s_from": 200.0,
+     "s_to": 210.0,
+     "force": [
+      8124.444287140163,
+      11.4989899667097,
+      -358.53520525458566
+     ],
+     "sigma_perp": 199.94574412462475,
+     "tau_perp": 183.04423246264957,
+     "tau_par": 0.38329966555699,
+     "sigma_eq": 374.8257234241051,
+     "plastic_strain": 0.03739507926348337,
+     "utilization": 0.7479015852696674
+    },
+    {
+     "index": 21,
+     "s_from": 210.0,
+     "s_to": 220.0,
+     "force": [
+      8119.761292009244,
+      33.13817683035673,
+      -355.7679553335914
+     ],
+     "sigma_perp": 199.77014016470113,
+     "tau_perp": 182.99907791501744,
+     "tau_par": 1.1046058943452244,
+     "sigma_eq": 374.6702133120091,
+     "plastic_strain": 0.03752392623616911,
+     "utilization": 0.7504785247233822
+    },
+    {
+     "index": 22,
+     "s_from": 220.0,
+     "s_to": 230.0,
+     "force": [
+      8131.107195602724,
+      60.32671169107116,
+      -363.6349454975346
+     ],
+     "sigma_perp": 200.22299241343745,
+     "tau_perp": 183.08107669092362,
+     "tau_par": 2.010890389702372,
+     "sigma_eq": 375.0432649151083,
+     "plastic_strain": 0.037654375255953526,
+     "utilization": 0.7530875051190705
+    },
+    {
+     "index": 23,
+     "s_from": 230.0,
+     "s_to": 240.0,
+     "force": [
+      8128.142375356207,
+      82.06514999207903,
+      -364.6628395793497
+     ],
+     "sigma_perp": 200.17733862591353,
+     "tau_perp": 182.9869675116935,
+     "tau_par": 2.735504999735968,
+     "sigma_eq": 374.8948521531467,
+     "plastic_strain": 0.03812191781946504,
+     "utilization": 0.7624383563893008
+    },
+    {
+     "index": 24,
+     "s_from": 240.0,
+     "s_to": 250.0,
+     "force": [
+      8116.551575575488,
+      111.44546670965039,
+      -343.5568319087846
+     ],
+     "sigma_perp": 199.40666748351504,
+     "tau_perp": 183.2112431124705,
+     "tau_par": 3.71484889032168,
+     "sigma_eq": 374.8381047991707,
+     "plastic_strain": 0.03797688939620324,
+     "utilization": 0.7595377879240647
+    },
+    {
+     "index": 25,
+     "s_from": 250.0,
+     "s_to": 260.0,
+     "force": [
+      8104.440010492481,
+      126.90506996728195,
+      -325.7238512196056
+     ],
+     "sigma_perp": 198.70086777101292,
+     "tau_perp": 183.34609817157417,
+     "tau_par": 4.230168998909399,
+     "sigma_eq": 374.6774405616887,
+     "plastic_strain": 0.03770579568003917,
+     "utilization": 0.7541159136007833
+    },
+    {
+     "index": 26,
+     "s_from": 260.0,
+     "s_to": 270.0,
+     "force": [
+      8092.326643764515,
+      158.12765384402164,
+      -311.0970324193981
+     ],
+     "sigma_perp": 198.07059555377435,
+     "tau_perp": 183.40534080505654,
+     "tau_par": 5.270921794800721,
+     "sigma_eq": 374.470437156129,
+     "plastic_strain": 0.03776731376053611,
+     "utilization": 0.7553462752107222
+    },
+    {
+     "index": 27,
+     "s_from": 270.0,
+     "s_to": 280.0,
+     "force": [
+      8096.15016010729,
+      175.23684268173508,
+      -308.00812371739113
+     ],
+     "sigma_perp": 198.08791042191763,
+     "tau_perp": 183.5682682258435,
+     "tau_par": 5.841228089391169,
+     "sigma_eq": 374.7443956204265,
+     "plastic_strain": 0.03808264519623371,
+     "utilization": 0.7616529039246741
+    },
+    {
+     "index": 28,
+     "s_from": 280.0,
+     "s_to": 290.0,
+     "force": [
+      8074.776355687033,
+      203.32917839689014,
+      -286.1218424877761
+     ],
+     "sigma_perp": 197.06826042465983,
+     "tau_perp": 183.58034742008007,
+     "tau_par": 6.777639279896338,
+     "sigma_eq": 374.27181703371224,
+     "plastic_strain": 0.037741990798782654,
+     "utilization": 0.7548398159756531
+    },
+    {
+     "index": 29,
+     "s_from": 290.0,
+     "s_to": 300.0,
+     "force": [
+      8076.682906343228,
+      217.50648762523866,
+      -281.44351073803267
+     ],
+     "sigma_perp": 197.00292891775268,
+     "tau_perp": 183.7355545868319,
+     "tau_par": 7.250216254174622,
+     "sigma_eq": 374.49245768256066,
+     "plastic_strain": 0.03825551998133218,
+     "utilization": 0.7651103996266435
+    },
+    {
+     "index": 30,
+     "s_from": 300.0,
+     "s_to": 310.0,
+     "force": [
+      8070.498989843496,
+      239.49794191793436,
+      -277.307093255796
+     ],
+     "sigma_perp": 196.75967631299403,
+     "tau_perp": 183.6872945721738,
+     "tau_par": 7.983264730597812,
+     "sigma_eq": 374.3386042982345,
+     "plastic_strain": 0.038505203097488824,
+     "utilization": 0.7701040619497764
+    },
+    {
+     "index": 31,
+     "s_from": 310.0,
+     "s_to": 320.0,
+     "force": [
+      8072.359466238318,
+      252.83302580620517,
+      -279.9958744014631
+     ],
+     "sigma_perp": 196.8669033415355,
+     "tau_perp": 183.66777124196676,
+     "tau_par": 8.427767526873506,
+     "sigma_eq": 374.39571853538587,
+     "plastic_strain": 0.03896831421778112,
+     "utilization": 0.7793662843556224
+    },
+    {
+     "index": 32,
+     "s_from": 320.0,
+     "s_to": 330.0,
+     "force": [
+      8093.487910796311,
+      257.1377691446258,
+      -314.4829262735881
+     ],
+     "sigma_perp": 198.17777316369526,
+     "tau_perp": 183.352905847999,
+     "tau_par": 8.571258971487527,
+     "sigma_eq": 374.6343121865613,
+     "plastic_strain": 0.039029240265093974,
+     "utilization": 0.7805848053018795
+    },
+    {
+     "index": 33,
+     "s_from": 330.0,
+     "s_to": 340.0,
+     "force": [
+      8136.69230145412,
+      265.32914141812734,
+      -388.0483443058579
+     ],
+     "sigma_perp": 200.9300639491156,
+     "tau_perp": 182.63728956998997,
+     "tau_par": 8.844304713937579,
+     "sigma_eq": 375.07096071767626,
+     "plastic_strain": 0.039548029430161724,
+     "utilization": 0.7909605886032345
+    },
+    {
+     "index": 34,
+     "s_from": 340.0,
+     "s_to": 350.0,
+     "force": [
+      8217.378132987762,
+      256.75143467456036,
+      -527.4742677115926
+     ],
+     "sigma_perp": 206.1181477669991,
+     "tau_perp": 181.25277232698073,
+     "tau_par": 8.55838115581868,
+     "sigma_eq": 375.8511017091352,
+     "plastic_strain": 0.04007181955288022,
+     "utilization": 0.8014363910576044
+    },
+    {
+     "index": 35,
+     "s_from": 350.0,
+     "s_to": 360.0,
+     "force": [
+      8326.926759193031,
+      238.09796790842353,
+      -718.7305524452274
+     ],
+     "sigma_perp": 213.20818751163623,
+     "tau_perp": 179.32690434630462,
+     "tau_par": 7.936598930280784,
+     "sigma_eq": 376.9930692133482,
+     "plastic_strain": 0.04080548310623798,
+     "utilization": 0.8161096621247595
+    },
+    {
+     "index": 36,
+     "s_from": 360.0,
+     "s_to": 370.0,
+     "force": [
+      8504.685874654186,
+      210.81319215385713,
+      -1033.4930676534734
+     ],
+     "sigma_perp": 224.81703367588258,
+     "tau_perp": 176.09770324607868,
+     "tau_par": 7.0271064051285705,
+     "sigma_eq": 379.11158496584176,
+     "plastic_strain": 0.04189948803717178,
+     "utilization": 0.8379897607434356
+    },
+    {
+     "index": 37,
+     "s_from": 370.0,
+     "s_to": 380.0,
+     "force": [
+      8732.307894526894,
+      176.39333480720856,
+      -1473.8298532284077
+     ],
+     "sigma_perp": 240.56097370539234,
+     "tau_perp": 171.08396813652695,
+     "tau_par": 5.8797778269069525,
+     "sigma_eq": 381.82043470828035,
+     "plastic_strain": 0.043220004929805475,
+     "utilization": 0.8644000985961094
+    },
+    {
+     "index": 38,
+     "s_from": 380.0,
+     "s_to": 390.0,
+     "force": [
+      9042.279299725335,
+      126.36854520271521,
+      -2096.550476146267
+     ],
+     "sigma_perp": 262.5447356333813,
+     "tau_perp": 163.71239838118734,
+     "tau_par": 4.212284840090507,
+     "sigma_eq": 386.5142252063004,
+     "plastic_strain": 0.045356243220141486,
+     "utilization": 0.9071248644028297
+    },
+    {
+     "index": 39,
+     "s_from": 390.0,
+     "s_to": 400.0,
+     "force": [
+      9217.381254205307,
+      814.5852083458931,
+      -2740.519937971886
+     ],
+     "sigma_perp": 281.8504340582398,
+     "tau_perp": 152.6610852504493,
+     "tau_par": 27.152840278196436,
+     "sigma_eq": 389.3201356567231,
+     "plastic_strain": 0.048740359217571125,
+     "utilization": 0.9748071843514224
+    }
+   ],
+   "max_plastic_strain": {
+    "value": 0.04875449747987201,
+    "element": 5411,
+    "location": [
+     102.121,
+     163.70290443100777,
+     11.061
+    ]
+   },
+   "utilization": 0.9748071843514224
+  },
+  {
+   "id": "parallel_1",
+   "parts": [
+    "main",
+    "cover"
+   ],
+   "throat": 3.0,
+   "length": 100.0,
+   "axes": {
+    "l": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "b": [
+     0.0,
+     0.7071067811865475,
+     0.7071067811865475
+    ],
+    "n": [
+     0.0,
+     0.7071067811865475,
+     -0.7071067811865475
+    ]
+   },
+   "force": [
+    61426.16422285117,
+    3178.405200641818,
+    4565.297676441164
+   ],
+   "segments": [
+    {
+     "index": 0,
+     "s_from": 0.0,
+     "s_to": 10.0,
+     "force": [
+      6071.796005443733,
+      -599.3048472463012,
+      2283.48403819953
+     ],
+     "sigma_perp": -67.94798565426521,
+     "tau_perp": 39.6964842218767,
+     "tau_par": 202.3932001814578,
+     "sigma_eq": 363.6506514002935,
+     "plastic_strain": 0.0488524876930146,
+     "utilization": 0.9770497538602919
+    },
+    {
+     "index": 1,
+     "s_from": 10.0,
+     "s_to": 20.0,
+     "force": [
+      6119.751299534984,
+      -266.92261239246875,
+      1659.9903541558888
+     ],
+     "sigma_perp": -45.41777418008768,
+     "tau_perp": 32.83492156177148,
+     "tau_par": 203.9917099844995,
+     "sigma_eq": 360.746141043093,
+     "plastic_strain": 0.044691836734811856,
+     "utilization": 0.893836734696237
+    },
+    {
+     "index": 2,
+     "s_from": 20.0,
+     "s_to": 30.0,
+     "force": [
+      6140.528831261699,
+      -241.90159525876845,
+      1437.8168263642506
+     ],
+     "sigma_perp": -39.59134288045337,
+     "tau_perp": 28.187992321298783,
+     "tau_par": 204.68429437539,
+     "sigma_eq": 360.0553098867434,
+     "plastic_strain": 0.039824473249782964,
+     "utilization": 0.7964894649956592
+    },
+    {
+     "index": 3,
+     "s_from": 30.0,
+     "s_to": 40.0,
+     "force": [
+      6157.4588113890195,
+      -166.59102719231055,
+      1201.6312792248086
+     ],
+     "sigma_perp": -32.2493090346081,
+     "tau_perp": 24.396132700440415,
+     "tau_par": 205.24862704630064,
+     "sigma_eq": 359.45494741043996,
+     "plastic_strain": 0.03685055196285351,
+     "utilization": 0.7370110392570701
+    },
+    {
+     "index": 4,
+     "s_from": 40.0,
+     "s_to": 50.0,
+     "force": [
+      6180.527656895452,
+      -79.48962715719209,
+      932.3712370423218
+     ],
+     "sigma_perp": -23.849789289758547,
+     "tau_perp": 20.10261232996916,
+     "tau_par": 206.01758856318173,
+     "sigma_eq": 359.3214624200109,
+     "plastic_strain": 0.038247988863503085,
+     "utilization": 0.7649597772700617
+    },
+    {
+     "index": 5,
+     "s_from": 50.0,
+     "s_to": 60.0,
+     "force": [
+      6182.66643886119,
+      57.09328570478918,
+      638.9603100538789
+     ],
+     "sigma_perp": -13.714737288869308,
+     "tau_perp": 16.406140587674468,
+     "tau_par": 206.088881295373,
+     "sigma_eq": 358.3494188109195,
+     "plastic_strain": 0.043205617150354286,
+     "utilization": 0.8641123430070857
+    },
+    {
+     "index": 6,
+     "s_from": 60.0,
+     "s_to": 70.0,
+     "force": [
+      6208.319989597895,
+      269.1059879232116,
+      257.4935707421879
+     ],
+     "sigma_perp": 0.27370729782230274,
+     "tau_perp": 12.41207063007157,
+     "tau_par": 206.94399965326318,
+     "sigma_eq": 359.08300487511707,
+     "plastic_strain": 0.04494526924221193,
+     "utilization": 0.8989053848442385
+    },
+    {
+     "index": 7,
+     "s_from": 70.0,
+     "s_to": 80.0,
+     "force": [
+      6171.352952310092,
+      597.6548633734894,
+      -262.8231810127076
+     ],
+     "sigma_perp": 20.281662008253964,
+     "tau_perp": 7.8920584384469645,
+     "tau_par": 205.71176507700307,
+     "sigma_eq": 357.14464095121735,
+     "plastic_strain": 0.04377479327718373,
+     "utilization": 0.8754958655436745
+    },
+    {
+     "index": 8,
+     "s_from": 80.0,
+     "s_to": 90.0,
+     "force": [
+      6141.815076254813,
+      1056.3114303634804,
+      -947.6347918166128
+     ],
+     "sigma_perp": 47.23346542789025,
+     "tau_perp": 2.5615329357683123,
+     "tau_par": 204.7271692084938,
+     "sigma_eq": 357.7671355522727,
+     "plastic_strain": 0.04003526202254867,
+     "utilization": 0.8007052404509735
+    },
+    {
+     "index": 9,
+     "s_from": 90.0,
+     "s_to": 100.0,
+     "force": [
+      6051.947161302241,
+      2552.449342523889,
+      -2635.991966512385
+     ],
+     "sigma_perp": 122.29273444693186,
+     "tau_perp": -1.9691185313461141,
+     "tau_par": 201.73157204340802,
+     "sigma_eq": 370.238565335282,
+     "plastic_strain": 0.043503155180020674,
+     "utilization": 0.8700631036004134
+    }
+   ],
+   "max_plastic_strain": {
+    "value": 0.0488524876930146,
+    "element": 5503,
+    "location": [
+     1.667,
+     252.121,
+     11.061
+    ]
+   },
+   "utilization": 0.9770497538602919
+  },
+  {
+   "id": "parallel_2",
+   "parts": [
+    "main",
+    "cover"
+   ],
+   "throat": 3.0,
+   "length": 100.0,
+   "axes": {
+    "l": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "b": [
+     0.0,
+     -0.7071067811865475,
+     0.7071067811865475
+    ],
+    "n": [
+     0.0,
+     -0.7071067811865475,
+     -0.7071067811865475
+    ]
+   },
+   "force": [
+    61428.81124314592,
+    -3181.9998751347925,
+    4564.35130974843
+   ],
+   "segments": [
+    {
+     "index": 0,
+     "s_from": 0.0,
+     "s_to": 10.0,
+     "force": [
+      6070.394523271732,
+      626.808208980458,
+      2301.7745084829476
+     ],
+     "sigma_perp": -69.0273566261367,
+     "tau_perp": 39.47933428790494,
+     "tau_par": 202.34648410905774,
+     "sigma_eq": 363.70491893434445,
+     "plastic_strain": 0.050000000000000315,
+     "utilization": 1.0000000000000062
+    },
+    {
+     "index": 1,
+     "s_from": 10.0,
+     "s_to": 20.0,
+     "force": [
+      6121.96145350819,
+      253.69722708477457,
+      1653.4797076359753
+     ],
+     "sigma_perp": -44.95259144878719,
+     "tau_perp": 32.99318947279602,
+     "tau_par": 204.06538178360634,
+     "sigma_eq": 360.85629046141463,
+     "plastic_strain": 0.04533418763354192,
+     "utilization": 0.9066837526708383
+    },
+    {
+     "index": 2,
+     "s_from": 20.0,
+     "s_to": 30.0,
+     "force": [
+      6141.179269753774,
+      232.25214104563014,
+      1432.3202472777493
+     ],
+     "sigma_perp": -39.23434745197829,
+     "tau_perp": 28.28587652674765,
+     "tau_par": 204.70597565845912,
+     "sigma_eq": 360.0762807230302,
+     "plastic_strain": 0.04011418615185779,
+     "utilization": 0.8022837230371558
+    },
+    {
+     "index": 3,
+     "s_from": 30.0,
+     "s_to": 40.0,
+     "force": [
+      6157.684264934229,
+      165.22205489779196,
+      1191.3115433089035
+     ],
+     "sigma_perp": -31.973803539978064,
+     "tau_perp": 24.185161178657747,
+     "tau_par": 205.2561421644743,
+     "sigma_eq": 359.400374184913,
+     "plastic_strain": 0.0372174214284069,
+     "utilization": 0.744348428568138
+    },
+    {
+     "index": 4,
+     "s_from": 40.0,
+     "s_to": 50.0,
+     "force": [
+      6177.335878319327,
+      72.74738855931905,
+      932.7732955638539
+     ],
+     "sigma_perp": -23.70034981222773,
+     "tau_perp": 20.271005027967256,
+     "tau_par": 205.91119594397756,
+     "sigma_eq": 359.1569898211466,
+     "plastic_strain": 0.03845768294235235,
+     "utilization": 0.7691536588470469
+    },
+    {
+     "index": 5,
+     "s_from": 50.0,
+     "s_to": 60.0,
+     "force": [
+      6183.174866345665,
+      -56.191087529024806,
+      634.530967740419
+     ],
+     "sigma_perp": -13.631601704269746,
+     "tau_perp": 16.28047497320443,
+     "tau_par": 206.10582887818882,
+     "sigma_eq": 358.35823834295553,
+     "plastic_strain": 0.04342503791552418,
+     "utilization": 0.8685007583104835
+    },
+    {
+     "index": 6,
+     "s_from": 60.0,
+     "s_to": 70.0,
+     "force": [
+      6196.466991884902,
+      -270.265085038178,
+      259.0191397621542
+     ],
+     "sigma_perp": 0.2650694721843081,
+     "tau_perp": 12.475348817712664,
+     "tau_par": 206.54889972949675,
+     "sigma_eq": 358.4065145334749,
+     "plastic_strain": 0.04500906136091834,
+     "utilization": 0.9001812272183668
+    },
+    {
+     "index": 7,
+     "s_from": 70.0,
+     "s_to": 80.0,
+     "force": [
+      6182.834338161553,
+      -596.7058504780447,
+      -264.39598964780606
+     ],
+     "sigma_perp": 20.296365014840113,
+     "tau_perp": 7.832618534940654,
+     "tau_par": 206.09447793871843,
+     "sigma_eq": 357.80282503178734,
+     "plastic_strain": 0.04407280076183361,
+     "utilization": 0.8814560152366722
+    },
+    {
+     "index": 8,
+     "s_from": 80.0,
+     "s_to": 90.0,
+     "force": [
+      6131.000996923492,
+      -1054.2400995509174,
+      -945.191012886906
+     ],
+     "sigma_perp": 47.12704327067158,
+     "tau_perp": 2.5703116220773987,
+     "tau_par": 204.3666998974497,
+     "sigma_eq": 357.1342874424741,
+     "plastic_strain": 0.040063511116297,
+     "utilization": 0.80127022232594
+    },
+    {
+     "index": 9,
+     "s_from": 90.0,
+     "s_to": 100.0,
+     "force": [
+      6066.778660043067,
+      -2555.324773106603,
+      -2631.27109748887
+     ],
+     "sigma_perp": 122.24923704574012,
+     "tau_perp": -1.7900720325631458,
+     "tau_par": 202.2259553347689,
+     "sigma_eq": 371.0300346793662,
+     "plastic_strain": 0.0442328545766932,
+     "utilization": 0.884657091533864
+    }
+   ],
+   "max_plastic_strain": {
+    "value": 0.050000000000000315,
+    "element": 5623,
+    "location": [
+     1.667,
+     -252.121,
+     11.061
+    ]
+   },
+   "utilization": 1.0000000000000062
+  }
+ ],
+ "plates": [
+  {
+   "id": "main",
+   "max_von_mises": {
+    "value": 235.26796197814488,
+    "element": 2120,
+    "location": [
+     2.13,
+     252.537,
+     7.5
+    ]
+   },
+   "max_plastic_strain": {
+    "value": 0.0012760239821820968,
+    "element": 2120,
+    "location": [
+     2.13,
+     252.537,
+     7.5
+    ]
+   },
+   "utilization": 0.025520479643641934,
+   "plastic_strain_limit": 0.05
+  },
+  {
+   "id": "cover",
+   "max_von_mises": {
+    "value": 235.05221204449617,
+    "element": 4379,
+    "location": [
+     -2.318,
+     248.438,
+     15.0
+    ]
+   },
+   "max_plastic_strain": {
+    "value": 0.00024877574496286686,
+    "element": 4379,
+    "location": [
+     -2.318,
+     248.438,
+     15.0
+    ]
+   },
+   "utilization": 0.0049755148992573365,
+   "plastic_strain_limit": 0.05
+  }
+ ],
+ "supports": [
+  {
+   "id": "symmetry_z_main",
+   "parts": [
+    "main"
+   ],
+   "force": [
+    0.0,
+    0.0,
+    -17160.055428745894
+   ],
+   "moment_about_origin": [
+    -113.94003918440184,
+    5412843.511891798,
+    0.0
+   ]
+  },
+  {
+   "id": "clamp_cover",
+   "parts": [
+    "cover"
+   ],
+   "force": [
+    -453806.549181058,
+    0.00011131459569803228,
+    17160.050298507063
+   ],
+   "moment_about_origin": [
+    110.10930910059366,
+    -8006235.766481334,
+    -21.260221766438697
+   ]
+  }
+ ],
+ "bolts": [],
+ "contacts": [],
+ "equilibrium": {
+  "applied_force": [
+   453806.54753118585,
+   0.0,
+   0.0
+  ],
+  "applied_moment_about_origin": [
+   0.0,
+   2269032.737655929,
+   0.0
+  ],
+  "reaction_force": [
+   -453806.549181058,
+   0.00011131459569803228,
+   -0.005130238830343265
+  ],
+  "reaction_moment_about_origin": [
+   -3.8307300838081755,
+   -2593392.254589536,
+   -21.260221766438697
+  ],
+  "reaction_force_error": 1.1943136654888137e-08,
+  "reaction_moment_error": 0.0008583508716551317,
+  "part_force_residual": {
+   "main": 2.609316746242736e-07,
+   "cover": 2.057248748031861e-08
+  },
+  "weld_force_residual": 1.1656840914312554e-07,
+  "bolt_force_residual": 0.0,
+  "max_error": 0.0008583508716551317
+ },
+ "history": [
+  {
+   "multiplier": 0.0287647404,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.001191838894446077,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.0575294808,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918375167764845,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.08629422120000001,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918376348702714,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.1150589616,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.001191835657124904,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.143823702,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918380286775256,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.17258844240000001,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918391985294681,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.2013531828,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918394234761494,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.2301179232,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918385674362915,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.2588826636,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918391345441361,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.287647404,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.001191838894445637,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.3164121444,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918374809104066,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.34517688480000003,
+   "max_utilization": 0.0,
+   "governing": {
+    "component": "plate",
+    "id": "main",
+    "criterion": "plastic_strain",
+    "value": 0.0,
+    "limit": 0.05,
+    "utilization": 0.0,
+    "location": [
+     19.058,
+     247.747,
+     2.5
+    ]
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0
+   },
+   "equilibrium_error": 0.0011918349262526008,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.3739416252,
+   "max_utilization": 0.0035656559999999995,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.0001782828,
+    "limit": 0.05,
+    "utilization": 0.0035656559999999995
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0035656559999999995
+   },
+   "equilibrium_error": 0.0011918007128943675,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.4027063656,
+   "max_utilization": 0.0073758719999999995,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.0003687936,
+    "limit": 0.05,
+    "utilization": 0.0073758719999999995
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.0073758719999999995
+   },
+   "equilibrium_error": 0.001191745834043429,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.431471106,
+   "max_utilization": 0.011199446,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.0005599723,
+    "limit": 0.05,
+    "utilization": 0.011199446
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.011199446
+   },
+   "equilibrium_error": 0.0011916888398267559,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.4602358464,
+   "max_utilization": 0.015126694,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.0007563347,
+    "limit": 0.05,
+    "utilization": 0.015126694
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.015126694
+   },
+   "equilibrium_error": 0.0011915960490780136,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.4890005868,
+   "max_utilization": 0.01903707,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.0009518535,
+    "limit": 0.05,
+    "utilization": 0.01903707
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.01903707
+   },
+   "equilibrium_error": 0.0011914627919581444,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.5177653272,
+   "max_utilization": 0.02317532,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.001158766,
+    "limit": 0.05,
+    "utilization": 0.02317532
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.02317532
+   },
+   "equilibrium_error": 0.001191276038432814,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.5465300676,
+   "max_utilization": 0.02713018,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.001356509,
+    "limit": 0.05,
+    "utilization": 0.02713018
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.02713018
+   },
+   "equilibrium_error": 0.0011909865860207298,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.575294808,
+   "max_utilization": 0.031161719999999997,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.001558086,
+    "limit": 0.05,
+    "utilization": 0.031161719999999997
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.031161719999999997
+   },
+   "equilibrium_error": 0.0011906463649791373,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.6040595484,
+   "max_utilization": 0.03522482,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.001761241,
+    "limit": 0.05,
+    "utilization": 0.03522482
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.03522482
+   },
+   "equilibrium_error": 0.0011901010594203125,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.6328242888,
+   "max_utilization": 0.03958696,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.001979348,
+    "limit": 0.05,
+    "utilization": 0.03958696
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.03958696
+   },
+   "equilibrium_error": 0.0011887266043330335,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.6615890292,
+   "max_utilization": 0.044629419999999996,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.002231471,
+    "limit": 0.05,
+    "utilization": 0.044629419999999996
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.044629419999999996
+   },
+   "equilibrium_error": 0.0011858732010027154,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.6903537696000001,
+   "max_utilization": 0.05002132,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.002501066,
+    "limit": 0.05,
+    "utilization": 0.05002132
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.05002132
+   },
+   "equilibrium_error": 0.001182519012281388,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.71911851,
+   "max_utilization": 0.05574862,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.002787431,
+    "limit": 0.05,
+    "utilization": 0.05574862
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0,
+    "weld.plastic_strain": 0.05574862
+   },
+   "equilibrium_error": 0.0011787921073196856,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.7478832504,
+   "max_utilization": 0.061962279999999995,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.003098114,
+    "limit": 0.05,
+    "utilization": 0.061962279999999995
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.00015953037999999998,
+    "weld.plastic_strain": 0.061962279999999995
+   },
+   "equilibrium_error": 0.0011715678196748543,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.7766479908,
+   "max_utilization": 0.06938957999999999,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.003469479,
+    "limit": 0.05,
+    "utilization": 0.06938957999999999
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0013365132,
+    "weld.plastic_strain": 0.06938957999999999
+   },
+   "equilibrium_error": 0.0011566223766655934,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.8054127312,
+   "max_utilization": 0.07819618,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.003909809,
+    "limit": 0.05,
+    "utilization": 0.07819618
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0025672359999999997,
+    "weld.plastic_strain": 0.07819618
+   },
+   "equilibrium_error": 0.0011375668108414346,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.8341774716,
+   "max_utilization": 0.08879532,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.004439766,
+    "limit": 0.05,
+    "utilization": 0.08879532
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.00386297,
+    "weld.plastic_strain": 0.08879532
+   },
+   "equilibrium_error": 0.0011132593168849223,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.862942212,
+   "max_utilization": 0.10117759999999999,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.00505888,
+    "limit": 0.05,
+    "utilization": 0.10117759999999999
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.005346755999999999,
+    "weld.plastic_strain": 0.10117759999999999
+   },
+   "equilibrium_error": 0.0010869176377413389,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.8917069524,
+   "max_utilization": 0.11562272,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.005781136,
+    "limit": 0.05,
+    "utilization": 0.11562272
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.0072397780000000005,
+    "weld.plastic_strain": 0.11562272
+   },
+   "equilibrium_error": 0.0010613539753148932,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.9204716928,
+   "max_utilization": 0.13272536,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.006636268,
+    "limit": 0.05,
+    "utilization": 0.13272536
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.008889184,
+    "weld.plastic_strain": 0.13272536
+   },
+   "equilibrium_error": 0.0010375626562011092,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.9492364332000001,
+   "max_utilization": 0.1565112,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.00782556,
+    "limit": 0.05,
+    "utilization": 0.1565112
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.010240701999999999,
+    "weld.plastic_strain": 0.1565112
+   },
+   "equilibrium_error": 0.0010174130118532764,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.978000144,
+   "max_utilization": 0.19851976,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.009925988,
+    "limit": 0.05,
+    "utilization": 0.19851976
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.011167224,
+    "weld.plastic_strain": 0.19851976
+   },
+   "equilibrium_error": 0.0010003966215565573,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.98152956,
+   "max_utilization": 0.2046906,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01023453,
+    "limit": 0.05,
+    "utilization": 0.2046906
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.011462912,
+    "weld.plastic_strain": 0.2046906
+   },
+   "equilibrium_error": 0.0009981869016173815,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.985058976,
+   "max_utilization": 0.2112088,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01056044,
+    "limit": 0.05,
+    "utilization": 0.2112088
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.011752743999999999,
+    "weld.plastic_strain": 0.2112088
+   },
+   "equilibrium_error": 0.000995951047845551,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.988588392,
+   "max_utilization": 0.2180596,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01090298,
+    "limit": 0.05,
+    "utilization": 0.2180596
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.012041722,
+    "weld.plastic_strain": 0.2180596
+   },
+   "equilibrium_error": 0.000993710277068832,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.992117808,
+   "max_utilization": 0.22523479999999999,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01126174,
+    "limit": 0.05,
+    "utilization": 0.22523479999999999
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.012337612,
+    "weld.plastic_strain": 0.22523479999999999
+   },
+   "equilibrium_error": 0.0009914462030167427,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.995647224,
+   "max_utilization": 0.2327858,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01163929,
+    "limit": 0.05,
+    "utilization": 0.2327858
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.012638729999999999,
+    "weld.plastic_strain": 0.2327858
+   },
+   "equilibrium_error": 0.000989125193348494,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 0.99917664,
+   "max_utilization": 0.24075019999999997,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01203751,
+    "limit": 0.05,
+    "utilization": 0.24075019999999997
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.01294346,
+    "weld.plastic_strain": 0.24075019999999997
+   },
+   "equilibrium_error": 0.0009866380158448046,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.002706056,
+   "max_utilization": 0.2491668,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01245834,
+    "limit": 0.05,
+    "utilization": 0.2491668
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.013246613999999999,
+    "weld.plastic_strain": 0.2491668
+   },
+   "equilibrium_error": 0.000983874971934104,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.006235472,
+   "max_utilization": 0.2582564,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01291282,
+    "limit": 0.05,
+    "utilization": 0.2582564
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.013550149999999999,
+    "weld.plastic_strain": 0.2582564
+   },
+   "equilibrium_error": 0.0009805078954562001,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.009764888,
+   "max_utilization": 0.26813539999999997,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01340677,
+    "limit": 0.05,
+    "utilization": 0.26813539999999997
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.013863364,
+    "weld.plastic_strain": 0.26813539999999997
+   },
+   "equilibrium_error": 0.0009760809057678512,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.013294304,
+   "max_utilization": 0.2793578,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01396789,
+    "limit": 0.05,
+    "utilization": 0.2793578
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.014192111999999998,
+    "weld.plastic_strain": 0.2793578
+   },
+   "equilibrium_error": 0.0009698593711494092,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.01682372,
+   "max_utilization": 0.29144939999999997,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01457247,
+    "limit": 0.05,
+    "utilization": 0.29144939999999997
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.014522482,
+    "weld.plastic_strain": 0.29144939999999997
+   },
+   "equilibrium_error": 0.0009628940923246943,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.020353136,
+   "max_utilization": 0.3044474,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01522237,
+    "limit": 0.05,
+    "utilization": 0.3044474
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.014889796,
+    "weld.plastic_strain": 0.3044474
+   },
+   "equilibrium_error": 0.0009552826486296174,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.0238825520000001,
+   "max_utilization": 0.3189758,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01594879,
+    "limit": 0.05,
+    "utilization": 0.3189758
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.015362655999999999,
+    "weld.plastic_strain": 0.3189758
+   },
+   "equilibrium_error": 0.0009470422497901078,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.027411968,
+   "max_utilization": 0.33493139999999993,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01674657,
+    "limit": 0.05,
+    "utilization": 0.33493139999999993
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.015838461999999998,
+    "weld.plastic_strain": 0.33493139999999993
+   },
+   "equilibrium_error": 0.0009381417932589243,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.0309413840000001,
+   "max_utilization": 0.3526854,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.01763427,
+    "limit": 0.05,
+    "utilization": 0.3526854
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.016315286,
+    "weld.plastic_strain": 0.3526854
+   },
+   "equilibrium_error": 0.0009285787372620873,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.0344708,
+   "max_utilization": 0.3779536,
+   "governing": {
+    "component": "weld",
+    "id": "parallel_2",
+    "segment": 0,
+    "criterion": "plastic_strain",
+    "value": 0.01889768,
+    "limit": 0.05,
+    "utilization": 0.3779536
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.016793184,
+    "weld.plastic_strain": 0.3779536
+   },
+   "equilibrium_error": 0.0009183447213105832,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.038000216,
+   "max_utilization": 0.41071879999999994,
+   "governing": {
+    "component": "weld",
+    "id": "parallel_2",
+    "segment": 0,
+    "criterion": "plastic_strain",
+    "value": 0.02053594,
+    "limit": 0.05,
+    "utilization": 0.41071879999999994
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.017285384,
+    "weld.plastic_strain": 0.41071879999999994
+   },
+   "equilibrium_error": 0.0009073836487941408,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.041529632,
+   "max_utilization": 0.451635,
+   "governing": {
+    "component": "weld",
+    "id": "parallel_2",
+    "segment": 0,
+    "criterion": "plastic_strain",
+    "value": 0.02258175,
+    "limit": 0.05,
+    "utilization": 0.451635
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.017812386,
+    "weld.plastic_strain": 0.451635
+   },
+   "equilibrium_error": 0.000895497431591995,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.045059048,
+   "max_utilization": 0.5083416,
+   "governing": {
+    "component": "weld",
+    "id": "parallel_2",
+    "segment": 0,
+    "criterion": "plastic_strain",
+    "value": 0.02541708,
+    "limit": 0.05,
+    "utilization": 0.5083416
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.018427546,
+    "weld.plastic_strain": 0.5083416
+   },
+   "equilibrium_error": 0.0008825319832686815,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.048588464,
+   "max_utilization": 0.6056542,
+   "governing": {
+    "component": "weld",
+    "id": "parallel_2",
+    "segment": 0,
+    "criterion": "plastic_strain",
+    "value": 0.03028271,
+    "limit": 0.05,
+    "utilization": 0.6056542
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.019288462,
+    "weld.plastic_strain": 0.6056542
+   },
+   "equilibrium_error": 0.0008723796091934461,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.05211788,
+   "max_utilization": 0.7767147999999999,
+   "governing": {
+    "component": "weld",
+    "id": "parallel_2",
+    "segment": 0,
+    "criterion": "plastic_strain",
+    "value": 0.03883574,
+    "limit": 0.05,
+    "utilization": 0.7767147999999999
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.02236864,
+    "weld.plastic_strain": 0.7767147999999999
+   },
+   "equilibrium_error": 0.0008648523973079248,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.055647296,
+   "max_utilization": 1.0194817999999999,
+   "governing": {
+    "component": "weld",
+    "id": "parallel_2",
+    "segment": 0,
+    "criterion": "plastic_strain",
+    "value": 0.05097409,
+    "limit": 0.05,
+    "utilization": 1.0194817999999999
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.02579548,
+    "weld.plastic_strain": 1.0194817999999999
+   },
+   "equilibrium_error": 0.0008577836086996714,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.059176712,
+   "max_utilization": 1.3628129999999998,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.06814065,
+    "limit": 0.05,
+    "utilization": 1.3628129999999998
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.028685479999999996,
+    "weld.plastic_strain": 1.3628129999999998
+   },
+   "equilibrium_error": 0.0008517908430353018,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.062706128,
+   "max_utilization": 1.809945,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.09049725,
+    "limit": 0.05,
+    "utilization": 1.809945
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.03046914,
+    "weld.plastic_strain": 1.809945
+   },
+   "equilibrium_error": 0.0008462805778163323,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.066235544,
+   "max_utilization": 2.361452,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.1180726,
+    "limit": 0.05,
+    "utilization": 2.361452
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.036335299999999994,
+    "weld.plastic_strain": 2.361452
+   },
+   "equilibrium_error": 0.0008407955716389784,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.06976496,
+   "max_utilization": 3.0678879999999995,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.1533944,
+    "limit": 0.05,
+    "utilization": 3.0678879999999995
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.054253199999999994,
+    "weld.plastic_strain": 3.0678879999999995
+   },
+   "equilibrium_error": 0.0008351567875600163,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.073294376,
+   "max_utilization": 3.931042,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.1965521,
+    "limit": 0.05,
+    "utilization": 3.931042
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.06796095999999999,
+    "weld.plastic_strain": 3.931042
+   },
+   "equilibrium_error": 0.0008294806980913478,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.0768237920000001,
+   "max_utilization": 4.940772,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.2470386,
+    "limit": 0.05,
+    "utilization": 4.940772
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.08986018,
+    "weld.plastic_strain": 4.940772
+   },
+   "equilibrium_error": 0.0008239694806879776,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.080353208,
+   "max_utilization": 6.075469999999999,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.3037735,
+    "limit": 0.05,
+    "utilization": 6.075469999999999
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.11443869999999999,
+    "weld.plastic_strain": 6.075469999999999
+   },
+   "equilibrium_error": 0.0008186392404298674,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.0838826240000001,
+   "max_utilization": 7.311503999999999,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.3655752,
+    "limit": 0.05,
+    "utilization": 7.311503999999999
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.13616034,
+    "weld.plastic_strain": 7.311503999999999
+   },
+   "equilibrium_error": 0.0008135230524482839,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.08741204,
+   "max_utilization": 8.634174,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.4317087,
+    "limit": 0.05,
+    "utilization": 8.634174
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.15785153999999998,
+    "weld.plastic_strain": 8.634174
+   },
+   "equilibrium_error": 0.0008085928100887628,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.0909414560000001,
+   "max_utilization": 10.02876,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.501438,
+    "limit": 0.05,
+    "utilization": 10.02876
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.18284315999999998,
+    "weld.plastic_strain": 10.02876
+   },
+   "equilibrium_error": 0.0008038537500860034,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.094470872,
+   "max_utilization": 11.478547999999998,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.5739274,
+    "limit": 0.05,
+    "utilization": 11.478547999999998
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.20990219999999998,
+    "weld.plastic_strain": 11.478547999999998
+   },
+   "equilibrium_error": 0.000799269558843535,
+   "bolts": [],
+   "contacts": []
+  },
+  {
+   "multiplier": 1.098,
+   "max_utilization": 12.975224,
+   "governing": {
+    "component": "weld",
+    "id": "transverse",
+    "segment": 39,
+    "criterion": "plastic_strain",
+    "value": 0.6487612,
+    "limit": 0.05,
+    "utilization": 12.975224
+   },
+   "by_criterion": {
+    "plate.plastic_strain": 0.23986739999999998,
+    "weld.plastic_strain": 12.975224
+   },
+   "equilibrium_error": 0.0007948259474145606,
+   "bolts": [],
+   "contacts": []
+  }
+ ],
+ "solver": {
+  "program": "CalculiX",
+  "version": "2.24",
+  "finished": true,
+  "converged": true,
+  "message": "",
+  "output_increments": 68,
+  "last_time": 1.0,
+  "seconds": 625.6,
+  "threads": 4,
+  "weld_model": "throat",
+  "preload_step": false,
+  "mesh": {
+   "nodes": 33961,
+   "elements": 5652,
+   "element_types": {
+    "C3D20R": 5644,
+    "C3D15": 8
+   },
+   "plate_elements": 4932,
+   "weld_elements": 720,
+   "size": 20.0,
+   "weld_size": 4.0,
+   "plate_layers": 2,
+   "plate_element": "C3D20R",
+   "weld_divisions": 2
+  }
+ },
+ "warnings": [],
+ "assumptions": [
+  "Геометрия образца на странице IDEA дана только рисунком; размеры ниже выбраны нами.",
+  "Модель: половина симметричного двухстороннего нахлёста (плоскость симметрии z = 0 посередине основной пластины); сопротивление узла = 2 x сопротивление модели.",
+  "Основная пластина t = 20 мм (в модели половина толщины), накладка t = 20 мм, S235. Катет шва по расчётному сечению a = 3 мм.",
+  "Ширина накладки (расстояние между продольными швами) 500 мм, нахлёст 100 мм.",
+  "Основная пластина шире накладки на 100 мм с каждой стороны, чтобы пластины не текли раньше швов.",
+  "Накладка выступает за торец основной пластины на 150 мм и защемлена по торцу; основная пластина нагружена через жёсткий торец в 200 мм за нахлёстом.",
+  "Контакта между накладкой и основной пластиной в модели нет.",
+  "Материал шва: упругопластический, предел текучести = sigma_w,Rd = fu/(beta_w*gamma_M2) = 360 МПа, упрочнение 10 МПа.",
+  "Предельные состояния перечислены в поле limits. Предел пластической деформации шва 5 % принят как у пластин в CBFEM: на странице эталона F_Rd получено в режиме Stop at limit strain, отдельного предела для шва открытая теория не называет."
+ ]
+}

@@ -439,9 +439,9 @@ def contacts_section(doc: dict) -> str:
     if not contacts:
         return section("contacts", title, "<p>Контактных поверхностей в узле нет.</p>")
     rows = [[_e(c.get("id")), kn(c.get("normal_force")), kn(c.get("shear_force")), *_vec(c.get("force_vector"), kn),
-             _fmt(c.get("area_in_contact"), 0)] for c in contacts]
+             _fmt(c.get("area_in_contact"), 0), _fmt(c.get("max_opening"), 3)] for c in contacts]
     return section("contacts", title, table(["Контакт", "Fn, кН", "Fs, кН", "Fx, кН", "Fy, кН", "Fz, кН",
-                                             "Площадь в контакте, мм²"], rows, [f"contact-{c.get('id')}" for c in contacts]))
+                                             "Площадь в контакте, мм²", "Раскрытие, мм"], rows, [f"contact-{c.get('id')}" for c in contacts]))
 
 
 def equilibrium_section(doc: dict) -> str:

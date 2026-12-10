@@ -6,12 +6,14 @@ at M = M_CBFEM against the IDEA labels; as secondary evidence the bolt, weld and
 resistance against the published IDEA utilisations.
 
 Run: .venv/Scripts/python.exe examples/end_plate/verify.py [--cases 164 3 ... | --all] [--out runs/ep_verify]
-     [--workers 2] [--reuse]
+     [--workers 2] [--reuse] [--report results/end_plate_ccx]
      (default cases: one per group of the first mode-3 row of the CM, combination 164 first; --all: every
-     combination with published row forces; --reuse takes result.json of a case already run in --out)
+     combination with published row forces; --reuse takes result.json of a case already run in --out;
+     --report runs nothing: it writes comparison.md and table.json from the results found in --out)
 """
 import argparse
 import json
+import shutil
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -86,6 +88,10 @@ def dev(v, ref):
     return "n/a" if v is None else f"{100 * (v / ref - 1):+.1f}"
 
 
+def pct(v, ref):
+    return "n/a" if v is None else dev(v, ref) + " %"
+
+
 def table(rows: list[dict]) -> str:
     out = ["| Комб. | Группа | t, болт | IDEA: M_CBFEM, кНм (причина) | Наш первый предел, кНм | к CBFEM, % | Что определило | "
            "M по первому болту, кНм | к CBFEM, % | Силы в рядах при M_CBFEM, кН: наши | IDEA | "
@@ -103,6 +109,49 @@ def table(rows: list[dict]) -> str:
     return "\n".join(out)
 
 
+def report(out: Path, dest: Path, combos: list[int]) -> Path:
+    """Comparison table in Markdown from the result files that exist in `out`."""
+    rows = []
+    for c in combos:
+        case = end_plate(c)
+        path = out / case["name"] / "result.json"
+        if path.exists():
+            rows.append(row(case, json.loads(path.read_text(encoding="utf-8"))))
+            (dest / case["name"]).mkdir(parents=True, exist_ok=True)
+            for name in ("result.json", "model.sta"):
+                shutil.copyfile(path.with_name(name), dest / case["name"] / name)
+    rows.sort(key=lambda r: r["combo"])
+    (dest / "table.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
+    d = [100 * (r["M_first"] / r["M_cbfem"] - 1) for r in rows if r["M_first"]]
+    db = [100 * (r["M_bolt"] / r["M_cbfem"] - 1) for r in rows if r["M_bolt"] and r["idea_collapse"] == "Bolt collapse"]
+    sec = [r["seconds"] for r in rows]
+    md = ["# Торцевая пластина на CalculiX: сравнение с IDEA StatiCa", "",
+          "Файл собран командой `examples/end_plate/verify.py --report`, вручную не правится. В папках комбинаций "
+          "лежат `result.json` и протокол шагов CalculiX `model.sta`.", "",
+          f"Посчитано комбинаций: {len(rows)} из 300 опубликованных, все с опубликованными силами в рядах болтов. "
+          f"Время на расчёт от {min(sec) / 60:.0f} до {max(sec) / 60:.0f} минут.", "",
+          f"Первый предел: отклонение момента от CBFEM от {min(d):+.1f} до {max(d):+.1f} %, среднее по модулю "
+          f"{sum(map(abs, d)) / len(d):.1f} %, в пределах 10 %: {sum(abs(x) <= 10 for x in d)} из {len(d)}.", "",
+          f"По растяжению болта, там где IDEA называет причиной разрушение болта ({len(db)} комбинаций): "
+          f"от {min(db):+.1f} до {max(db):+.1f} %, среднее по модулю {sum(map(abs, db)) / len(db):.1f} %, "
+          f"в пределах 10 %: {sum(abs(x) <= 10 for x in db)}.", "",
+          "Первый предел: первый достигнутый предел из описания узла (растяжение болта, взаимодействие, 5 % пластической "
+          "деформации пластины, напряжения и деформация шва). По болту: момент, при котором растяжение первого болта "
+          "достигает несущей способности, n/a если расчёт остановлен раньше. Силы в рядах: при опубликованном моменте CBFEM, ряды сверху вниз.", "",
+          "| № | t, мм | Болт | CBFEM, кНм | Причина IDEA | Первый предел, кНм | Отклонение | Определяет | По болту, кНм | "
+          "Отклонение | Силы в рядах, кН: наши | IDEA | Узлов | Время, с |",
+          "|" + "---|" * 14]
+    for r in rows:
+        ours = " / ".join(f(v, ".0f") for v in r["rows_at_M_cbfem"])
+        idea = " / ".join(f(v, ".0f") for v in (r["rows_idea"] or []))
+        md.append(f"| {r['combo']} | {r['t']:g} | M{r['d']:g} | {r['M_cbfem']:g} | {r['idea_collapse']} | {f(r['M_first'])} | "
+                  f"{pct(r['M_first'], r['M_cbfem'])} | {r['first_limit']} | {f(r['M_bolt'])} | "
+                  f"{pct(r['M_bolt'], r['M_cbfem'])} | {ours} | {idea} | {r['nodes']} | {r['seconds']:.0f} |")
+    path = dest / "comparison.md"
+    path.write_text("\n".join(md) + "\n", encoding="utf-8")
+    return path
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--cases", type=int, nargs="*", default=DEFAULT)
@@ -111,8 +160,12 @@ def main():
     ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--reuse", action="store_true")
+    ap.add_argument("--report", type=Path)
     args = ap.parse_args()
     known = [c for g in GROUPS.values() for c in g]
+    if args.report:
+        print(report(args.out, args.report, known))
+        return
     combos = DEFAULT + [c for c in known if c not in DEFAULT] if args.all else args.cases
     if unknown := set(combos) - set(known):
         sys.exit(f"нет таких комбинаций в GROUPS: {sorted(unknown)}")

@@ -1,0 +1,337 @@
+[
+ {
+  "table": "4.1.1",
+  "case": "L50",
+  "CM": 125,
+  "IDEA": 117,
+  "ours": 123.23358075813162,
+  "shell": 124.62598754307128,
+  "attempts": 1,
+  "ramp": [
+   0.947,
+   1.067
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   123.227965,
+   123.669142
+  ],
+  "last_converged": 123.23358075813162,
+  "governing": "weld parallel_1 plastic_strain",
+  "nodes": 13532,
+  "seconds": 311.8,
+  "equilibrium_error": 1.9002343049828457e-06
+ },
+ {
+  "table": "4.1.1",
+  "case": "L100",
+  "CM": 249,
+  "IDEA": 234,
+  "ours": 245.2711427840365,
+  "governing": "weld parallel_2 plastic_strain",
+  "nodes": 18894,
+  "seconds": 163.4,
+  "status": "limit_reached",
+  "source": "p_series.py"
+ },
+ {
+  "table": "4.1.1",
+  "case": "L200",
+  "CM": 499,
+  "IDEA": 480,
+  "ours": 493.1446664363597,
+  "governing": "weld parallel_1 plastic_strain",
+  "nodes": 29548,
+  "seconds": 311.5,
+  "status": "limit_reached",
+  "source": "p_series.py"
+ },
+ {
+  "table": "4.1.1",
+  "case": "L300",
+  "CM": 748,
+  "IDEA": 738,
+  "ours": 742.0370373908147,
+  "governing": "weld parallel_2 plastic_strain",
+  "nodes": 40445,
+  "seconds": 461.0,
+  "status": "limit_reached",
+  "source": "p_series.py"
+ },
+ {
+  "table": "4.1.1",
+  "case": "L400",
+  "CM": 998,
+  "IDEA": 984,
+  "ours": 991.4314072128724,
+  "shell": 996.2493337738331,
+  "attempts": 1,
+  "ramp": [
+   0.9482,
+   1.0682
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   988.5720297280001,
+   992.0943868960001
+  ],
+  "last_converged": 991.4314072128724,
+  "governing": "weld parallel_1 plastic_strain",
+  "nodes": 51074,
+  "seconds": 2124.9,
+  "equilibrium_error": 4.941896318994414e-06
+ },
+ {
+  "table": "4.1.2",
+  "case": "T40",
+  "CM": 61,
+  "IDEA": 63,
+  "ours": 65.65537185610006,
+  "shell": 63.34791429636618,
+  "attempts": 1,
+  "ramp": [
+   0.9885,
+   1.1085
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   65.465573808,
+   65.68086818399999
+  ],
+  "last_converged": 65.65537185610006,
+  "governing": "weld transverse plastic_strain",
+  "nodes": 4344,
+  "seconds": 38.3,
+  "equilibrium_error": 0.002121156488593277
+ },
+ {
+  "table": "4.1.2",
+  "case": "T100",
+  "CM": 153,
+  "IDEA": 159,
+  "ours": 164.62744849942098,
+  "shell": 158.38589285487132,
+  "attempts": 2,
+  "ramp": [
+   1.0517,
+   1.1252
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   164.58245971830002,
+   165.1447347183
+  ],
+  "last_converged": 164.62744849942098,
+  "governing": "weld transverse plastic_strain",
+  "nodes": 7496,
+  "seconds": 99.7,
+  "equilibrium_error": 0.0019777024341713183
+ },
+ {
+  "table": "4.1.2",
+  "case": "T200",
+  "CM": 305,
+  "IDEA": 316,
+  "ours": 329.47459969284625,
+  "shell": 316.7077778267273,
+  "attempts": 1,
+  "ramp": [
+   0.9884,
+   1.1084
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   329.4503128,
+   330.52678468
+  ],
+  "last_converged": 329.47459969284625,
+  "governing": "weld transverse plastic_strain",
+  "nodes": 12401,
+  "seconds": 160.7,
+  "equilibrium_error": 0.0017490005019081111
+ },
+ {
+  "table": "4.1.2",
+  "case": "T300",
+  "CM": 458,
+  "IDEA": 471,
+  "ours": 494.13782746148826,
+  "shell": 474.9848040808196,
+  "attempts": 1,
+  "ramp": [
+   0.9871,
+   1.1071
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   494.12015168,
+   495.73662420799997
+  ],
+  "last_converged": 494.13782746148826,
+  "governing": "weld transverse plastic_strain",
+  "nodes": 17492,
+  "seconds": 244.4,
+  "equilibrium_error": 0.0015466021192068419
+ },
+ {
+  "table": "4.1.2",
+  "case": "T400",
+  "CM": 611,
+  "IDEA": 625,
+  "ours": 658.7215504104871,
+  "shell": 633.2558753006808,
+  "attempts": 1,
+  "ramp": [
+   0.9864,
+   1.1064
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   656.602317384,
+   658.7587905600001
+  ],
+  "last_converged": 658.7215504104871,
+  "governing": "weld transverse plastic_strain",
+  "nodes": 22562,
+  "seconds": 348.8,
+  "equilibrium_error": 0.0013742894442679802
+ },
+ {
+  "table": "4.1.2",
+  "case": "T500",
+  "CM": 764,
+  "IDEA": 780,
+  "ours": 823.3199267142451,
+  "shell": 791.5135711864687,
+  "attempts": 1,
+  "ramp": [
+   0.986,
+   1.106
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   820.715955616,
+   823.4124294400001
+  ],
+  "last_converged": 823.3199267142451,
+  "governing": "weld transverse plastic_strain",
+  "nodes": 27661,
+  "seconds": 458.9,
+  "equilibrium_error": 0.0012297427024768332
+ },
+ {
+  "table": "4.1.3",
+  "case": "T100L100",
+  "CM": 402,
+  "IDEA": 387,
+  "ours": 411.5575110070756,
+  "shell": 407.4196707371541,
+  "attempts": 1,
+  "ramp": [
+   0.9635,
+   1.0835
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   411.44708683199997,
+   412.86591206400004
+  ],
+  "last_converged": 411.5575110070756,
+  "governing": "weld parallel_2 plastic_strain",
+  "nodes": 23227,
+  "seconds": 373.0,
+  "equilibrium_error": 0.0004743826692487165
+ },
+ {
+  "table": "4.1.3",
+  "case": "T100L300",
+  "CM": 901,
+  "IDEA": 891,
+  "ours": 904.5982879017042,
+  "shell": 903.4840148785577,
+  "attempts": 1,
+  "ramp": [
+   0.9528,
+   1.0728
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   902.9929831679999,
+   906.172986984
+  ],
+  "last_converged": 904.5982879017042,
+  "governing": "weld transverse plastic_strain",
+  "nodes": 42793,
+  "seconds": 873.0,
+  "equilibrium_error": 0.0001880065573810792
+ },
+ {
+  "table": "4.1.3",
+  "case": "T200L200",
+  "CM": 804,
+  "IDEA": 785,
+  "ours": 820.6618387724806,
+  "shell": 812.0453299438011,
+  "attempts": 1,
+  "ramp": [
+   0.96,
+   1.08
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   820.080173664,
+   822.917824128
+  ],
+  "last_converged": 820.6618387724806,
+  "governing": "weld parallel_1 plastic_strain",
+  "nodes": 37479,
+  "seconds": 628.8,
+  "equilibrium_error": 0.0004501650507061239
+ },
+ {
+  "table": "4.1.3",
+  "case": "T300L100",
+  "CM": 708,
+  "IDEA": 680,
+  "ours": 739.706603894411,
+  "shell": 723.8330000099942,
+  "attempts": 1,
+  "ramp": [
+   0.9724,
+   1.0924
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   738.435832512,
+   740.93465904
+  ],
+  "last_converged": 739.706603894411,
+  "governing": "weld parallel_2 plastic_strain",
+  "nodes": 30217,
+  "seconds": 514.2,
+  "equilibrium_error": 0.0007969757295448665
+ },
+ {
+  "table": "4.1.3",
+  "case": "T400L100",
+  "CM": 860,
+  "IDEA": 832,
+  "ours": 907.6130950623717,
+  "shell": 884.115315920535,
+  "attempts": 1,
+  "ramp": [
+   0.978,
+   1.098
+  ],
+  "status": "limit_reached",
+  "bracket": [
+   904.8213767999999,
+   907.8566745600001
+  ],
+  "last_converged": 907.6130950623717,
+  "governing": "weld parallel_2 plastic_strain",
+  "nodes": 33961,
+  "seconds": 636.8,
+  "equilibrium_error": 0.0008583508716551317
+ }
+]

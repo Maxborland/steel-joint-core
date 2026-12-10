@@ -54,7 +54,7 @@ SYNTHETIC_FIXTURE = {
          "utilization": {"tension": 0.42, "shear": None, "interaction": None}, "limits": {}},
     ],
     "contacts": [{"id": "K1", "normal_force": 20500.0, "shear_force": 1500.0,
-                  "force_vector": [0.0, -1500.0, 20500.0], "area_in_contact": None}],
+                  "force_vector": [0.0, -1500.0, 20500.0], "area_in_contact": None, "max_opening": 0.1234}],
     "supports": [{"id": "fix", "part": "beam", "force": [0.0, 0.0, -15000.0],
                   "moment_about_origin": [2.0e6, 0.0, 0.0]}],
     "equilibrium": {"applied_force": [0.0, 0.0, 15000.0], "applied_moment_about_origin": [-2.0e6, 0.0, 0.0],
@@ -104,7 +104,7 @@ class ReportFromFixture(unittest.TestCase):
                          ["W1", "plate – beam", "4.0", "20.0", "1 (10.0–20.0)", "150.0", "60.0", "5.0", "183.5",
                           "0.12", "51.0", "✓ выполнено"])
         self.assertEqual(row_cells(self.page, "contact-K1"),
-                         ["K1", "20.50", "1.50", "0.00", "−1.50", "20.50", "—"])
+                         ["K1", "20.50", "1.50", "0.00", "−1.50", "20.50", "—", "0.123"])
 
     def test_charts_are_embedded_and_described(self):
         self.assertEqual(self.page.count('src="data:image/png;base64,'), 3)  # bolt tension, weld W1, history

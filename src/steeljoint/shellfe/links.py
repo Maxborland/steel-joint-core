@@ -121,11 +121,13 @@ class Contact:
         self.slip = np.zeros(E, bool)
         self.N = np.zeros(E)
         self.closed = np.zeros(E, bool)  # status of the last evaluate (system.newton watches the active set)
+        self.gap = np.zeros(E)  # normal gap of the last evaluate, mm (positive = open)
 
     def evaluate(self, d):
         g, s = d[:, 0], d[:, 1:]
         closed = g < 0
         self.closed = closed
+        self.gap = g.copy()
         N = np.where(closed, -self.kn * g, 0.0)
         E = len(g)
         F = np.zeros((E, 3))
