@@ -8902,78 +8902,6 @@
    ]
   },
   {
-   "combo": 125,
-   "group": 2,
-   "t": 26.0,
-   "d": 27,
-   "M_cbfem": 638.0,
-   "M_cm": 698.0,
-   "idea_collapse": null,
-   "status": "limit_reached",
-   "M_first": 630.2661908550651,
-   "governing": "weld flange_top_outer normal_stress",
-   "by_criterion": {
-    "plate.plastic_strain": null,
-    "weld.equivalent_stress": null,
-    "weld.plastic_strain": null,
-    "weld.normal_stress": 630.2661908550651,
-    "bolt.tension": null,
-    "bolt.shear": null,
-    "bolt.interaction": null
-   },
-   "rows_idea": [
-    524.1,
-    485.4,
-    430.7,
-    103.3,
-    7.1
-   ],
-   "rows_at_first": [
-    518.9715995885833,
-    492.49474020681953,
-    439.35696813144045,
-    196.11656432374102,
-    6.097110401326739
-   ],
-   "nodes": 2223,
-   "equations": 9471,
-   "increments": 9,
-   "probes": 3,
-   "iterations": 35,
-   "cutbacks": 0,
-   "seconds": 1.7424875000142492,
-   "seconds_by_stage": {
-    "mesh": 0.199,
-    "model": 0.108,
-    "setup": 0.274,
-    "shells": 0.149,
-    "links": 0.131,
-    "assembly": 0.348,
-    "linear_solve": 0.352,
-    "total": 1.722,
-    "other": 0.162
-   },
-   "equilibrium": 5.656515875495535e-07,
-   "plate_sizes": {
-    "end_plate": 37.5,
-    "beam_bf": 50.0,
-    "beam_tf": 50.0,
-    "beam_web": 50.0,
-    "col_flange": 50.0,
-    "col_web": 50.0,
-    "col_back": 50.0
-   },
-   "rows_from": "forces run (ok)",
-   "seconds_forces_run": 1.5247502999845892,
-   "rows_at_M_cbfem": [
-    524.372487367743,
-    496.9563417938063,
-    441.21861044117935,
-    205.09551853180204,
-    6.380716022188808
-   ]
-  },
-  {
    "combo": 126,
    "group": 1,
    "t": 22.0,
@@ -21517,6 +21445,75 @@
     353.7278124346697,
     212.8905768659391,
     -0.0003710970838728826
+   ]
+  },
+  {
+   "combo": 125,
+   "group": 2,
+   "t": 26.0,
+   "d": 27,
+   "M_cbfem": 638.0,
+   "M_cm": 698.0,
+   "idea_collapse": null,
+   "status": "limit_reached",
+   "M_first": 640.6107815437938,
+   "governing": "bolt R1 interaction",
+   "by_criterion": {
+    "plate.plastic_strain": null,
+    "weld.plastic_strain": null,
+    "bolt.tension": null,
+    "bolt.shear": null,
+    "bolt.interaction": 640.6107815437938
+   },
+   "rows_idea": [
+    524.1,
+    485.4,
+    430.7,
+    103.3,
+    7.1
+   ],
+   "rows_at_first": [
+    525.993771558335,
+    498.33310245203575,
+    441.8223723545358,
+    208.81170131185598,
+    6.4477926397310155
+   ],
+   "nodes": 2223,
+   "equations": 9471,
+   "increments": 10,
+   "probes": 3,
+   "iterations": 38,
+   "cutbacks": 1,
+   "seconds": 3.968697600008454,
+   "seconds_by_stage": {
+    "mesh": 0.342,
+    "model": 0.111,
+    "setup": 0.306,
+    "shells": 0.617,
+    "links": 0.242,
+    "assembly": 0.6,
+    "linear_solve": 0.715,
+    "total": 3.146,
+    "other": 0.214
+   },
+   "equilibrium": 1.096595876810221e-05,
+   "plate_sizes": {
+    "end_plate": 37.5,
+    "beam_bf": 50.0,
+    "beam_tf": 50.0,
+    "beam_web": 50.0,
+    "col_flange": 50.0,
+    "col_web": 50.0,
+    "col_back": 50.0
+   },
+   "rows_from": "limit run",
+   "rows_at_M_cbfem": [
+    524.1955826899836,
+    496.8406345450104,
+    441.1958403472843,
+    205.64217218751085,
+    6.362508911596175
    ]
   }
  ]

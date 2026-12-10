@@ -1,6 +1,6 @@
 """Verification table for benchmark 2 (bolted end plate) from actual runs of the example files.
 
-For each case: our resistance (the first limit state reached: bolt Ft,Rd, plate strain 5 %, weld stress) and
+For each case: our resistance (the first limit state reached: bolt Ft,Rd, plate and weld strain 5 %) and
 the moment at which the first bolt reaches Ft,Rd, both against the published "Resistance CBFEM"; bolt-row forces
 at M = M_CBFEM against the IDEA labels; as secondary evidence the bolt, weld and plate utilisations at our
 resistance against the published IDEA utilisations.
@@ -50,21 +50,46 @@ def _at(history: list[dict], m: float, value) -> float | None:
     return None
 
 
+def _first_limit(case: dict, doc: dict):
+    """Multiplier and name of the first limit among the criteria of the description `case`.
+
+    A result made with a description that carried more criteria (weld stresses) holds the multiplier of each
+    criterion, so the first limit of the present description is read from the same run."""
+    lim = doc["limit"]
+    keys = {k.replace("_", ".", 1) for k in case["limits"]}
+    reached = {k: v for k, v in lim["by_criterion"].items() if v and k in keys}
+    if not reached:
+        return None, doc["status"]
+    key = min(reached, key=reached.get)
+    gov = lim.get("governing") or {}
+    if key == f"{gov.get('component')}.{gov.get('criterion')}":
+        return reached[key], f"{gov['component']} {gov['id']} {gov['criterion']}"
+    component, criterion = key.split(".")
+    if component != "bolt":
+        return reached[key], f"{component} {criterion}"
+    ft, fv, (cv, ct) = case["limits"]["bolt_tension"], case["limits"]["bolt_shear"], case["limits"]["bolt_interaction"]
+    use = {"tension": lambda b: b["tension"] / ft, "shear": lambda b: b["shear"] / fv,
+           "interaction": lambda b: cv * b["shear"] / fv + ct * b["tension"] / ft}[criterion]
+    after = next(h for h in doc["history"] if h["multiplier"] >= reached[key] - 1e-9)
+    return reached[key], f"bolt {max(after['bolts'], key=use)['id']} {criterion}"
+
+
 def row(case: dict, doc: dict) -> dict:
     ref = case["benchmark"]["reference"]
     hist = doc["history"]
     lim = doc["limit"]
-    m_first, m_bolt = lim.get("multiplier"), lim["by_criterion"].get("bolt.tension")
+    m_first, first_limit = _first_limit(case, doc)
+    m_bolt = lim["by_criterion"].get("bolt.tension")
     # half model: one bolt of each row, so the row force is twice the bolt tension
     rows = [_at(hist, 1.0, lambda h, k=k: 2 * h["bolts"][k]["tension"] / 1000) for k in range(len(ref["row_heights"]))]
     by = lambda key: (lambda h: h["by_criterion"].get(key) or 0.0)
-    gov = lim.get("governing") or {}
     return {
         "combo": ref["combo"], "group": ref["mode3_row_cm"], "t": ref["t"], "d": ref["d"],
         "M_cbfem": ref["M_cbfem"], "M_cm": ref["M_cm"], "idea_collapse": ref["idea_collapse"],
         "M_first": m_first * ref["M_cbfem"] if m_first else None,
-        "first_limit": f"{gov.get('component')} {gov.get('id')} {gov.get('criterion')}" if gov else doc["status"],
+        "first_limit": first_limit,
         "M_bolt": m_bolt * ref["M_cbfem"] if m_bolt else None,
+        "weld_stress_reached": {k: lim["by_criterion"].get(f"weld.{k}") for k in ("normal_stress", "equivalent_stress")},
         "rows_at_M_cbfem": rows, "rows_idea": ref["idea_row_forces_kN"],
         "weld_u_at_first": _at(hist, m_first, by("weld.equivalent_stress")) if m_first else None,
         "weld_u_idea": ref["welds_ut"] / 100,
@@ -135,8 +160,8 @@ def report(out: Path, dest: Path, combos: list[int]) -> Path:
           f"По растяжению болта, там где IDEA называет причиной разрушение болта ({len(db)} комбинаций): "
           f"от {min(db):+.1f} до {max(db):+.1f} %, среднее по модулю {sum(map(abs, db)) / len(db):.1f} %, "
           f"в пределах 10 %: {sum(abs(x) <= 10 for x in db)}.", "",
-          "Первый предел: первый достигнутый предел из описания узла (растяжение болта, взаимодействие, 5 % пластической "
-          "деформации пластины, напряжения и деформация шва). По болту: момент, при котором растяжение первого болта "
+          "Первый предел: первый достигнутый предел из описания узла (растяжение и срез болта, их взаимодействие, 5 % "
+          "пластической деформации пластины и шва). По болту: момент, при котором растяжение первого болта "
           "достигает несущей способности, n/a если расчёт остановлен раньше. Силы в рядах: при опубликованном моменте CBFEM, ряды сверху вниз.", "",
           "| № | t, мм | Болт | CBFEM, кНм | Причина IDEA | Первый предел, кНм | Отклонение | Определяет | По болту, кНм | "
           "Отклонение | Силы в рядах, кН: наши | IDEA | Узлов | Время, с |",
@@ -147,6 +172,22 @@ def report(out: Path, dest: Path, combos: list[int]) -> Path:
         md.append(f"| {r['combo']} | {r['t']:g} | M{r['d']:g} | {r['M_cbfem']:g} | {r['idea_collapse']} | {f(r['M_first'])} | "
                   f"{pct(r['M_first'], r['M_cbfem'])} | {r['first_limit']} | {f(r['M_bolt'])} | "
                   f"{pct(r['M_bolt'], r['M_cbfem'])} | {ours} | {idea} | {r['nodes']} | {r['seconds']:.0f} |")
+    stress = [r for r in rows if any(r["weld_stress_reached"].values())]
+    if stress:
+        md += ["", "## Напряжения шва", "",
+               "Расчёты выполнены с описанием узла, в котором расчёт останавливали ещё и напряжения шва по участку 10 мм: "
+               "|σ⊥| ≤ 0.9·fu/γM2 = 352.8 МПа и σw,Ed ≤ fu/(βw·γM2) = 435.6 МПа. В таблице эталона использование швов IDEA "
+               "равно 98.0-98.6 % в 298 комбинациях из 300 при моментах от 124 до 642 кНм, то есть шов в IDEA течёт и "
+               "расчёт не останавливает. Поэтому в описании узла пределом шва оставлена пластическая деформация 5 %, как "
+               "в эталоне швов. Модель от пределов шва не зависит, первый предел нового описания взят из тех же расчётов "
+               "(`limit.by_criterion` в `result.json`). Поле `limit.governing` в этих файлах относится к прежнему "
+               "описанию.", "",
+               "Момент, при котором напряжение достигает предела в самом нагруженном участке шва, к моменту CBFEM:", "",
+               "| № | Болт | σ⊥ по модулю 352.8 МПа | σw,Ed 435.6 МПа | Первый предел |", "|---|---|---|---|---|"]
+        for r in stress:
+            w = r["weld_stress_reached"]
+            md.append(f"| {r['combo']} | M{r['d']:g} | {f(w['normal_stress'], '.3f')} | {f(w['equivalent_stress'], '.3f')} | "
+                      f"{f(r['M_first'] / r['M_cbfem'], '.3f')} |")
     path = dest / "comparison.md"
     path.write_text("\n".join(md) + "\n", encoding="utf-8")
     return path

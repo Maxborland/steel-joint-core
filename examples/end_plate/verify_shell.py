@@ -6,8 +6,8 @@ Run:  PYTHONIOENCODING=utf-8 PYTHONPATH=src .venv/Scripts/python.exe examples/en
        --json runs/ep_shell/table.json, -h)
 
 Per combination: the joint file of cases.end_plate (the one the CalculiX solver reads) with analysis.solver = "shell"
-and the shell settings of --set; limit mode up to the first limit state of the description (bolt Ft,Rd, plate 5 %,
-weld stresses and strain). Moment = multiplier x M_CBFEM (the half model carries M_CBFEM / 2). Row forces at the
+and the shell settings of --set; limit mode up to the first limit state of the description (bolt Ft,Rd, plate and
+weld strain 5 %). Moment = multiplier x M_CBFEM (the half model carries M_CBFEM / 2). Row forces at the
 published moment: from the limit run when it passes M_CBFEM, otherwise from a second run in forces mode at M_CBFEM
 (time reported separately). Row force = 2 x bolt tension (half model).
 The result file is rewritten after every combination, so an interrupted or failing run keeps the rows done so far; a

@@ -28,7 +28,6 @@ COLUMN = {"h": 400.0, "b": 300.0, "tw": 13.5, "tf": 24.0, "r": 27.0}
 A_F, A_W = 14.0, 8.0  # weld throats, fitted (references/end-plates.md)
 FU, FUB, FYB, GAMMA_M2, BETA_W = 490.0, 800.0, 640.0, 1.25, 0.9  # S355 fu (EN 10025-2), 8.8 (ISO 898-1), EN 1993-1-8
 SIGMA_W_RD = FU / (BETA_W * GAMMA_M2)  # 435.6 MPa
-SIGMA_PERP_RD = 0.9 * FU / GAMMA_M2  # 352.8 MPa
 BEAM_STUB = 600.0  # beam length from the end plate to the loaded end
 COLUMN_EXTRA = 400.0  # column length beyond each end of the end plate, both column ends fixed
 
@@ -49,7 +48,9 @@ ASSUMPTIONS = [
     "Контакт без трения между торцевой пластиной и полкой колонны. Болты без преднатяга, головка со стороны балки.",
     "Пятно опоры шайбы — наружный диаметр шайбы ISO 7089 (footprint_diameter по умолчанию).",
     f"Материал швов: упругопластический, предел текучести sigma_w,Rd = fu/(beta_w*gamma_M2) = {SIGMA_W_RD:.1f} МПа "
-    "(как в эталоне 1). Пределы шва: sigma_w,Ed и |sigma_perp| по участку, пластическая деформация 5 %.",
+    "(как в эталоне 1). Предел шва: пластическая деформация 5 %, как в эталоне швов. Напряжения по участкам шва "
+    "выдаются в результате, расчёт они не останавливают: в таблице эталона использование швов IDEA равно "
+    "98.0-98.6 % в 298 комбинациях из 300 при моментах от 124 до 642 кНм.",
     "Пределы болтов: Ft,Rd = 0.9 fub As/gamma_M2, Fv,Rd = 0.6 fub As/gamma_M2, взаимодействие "
     "Fv/Fv,Rd + Ft/(1.4 Ft,Rd) <= 1 (EN 1993-1-8, табл. 3.4).",
 ]
@@ -198,10 +199,7 @@ def end_plate(combo: int, *, column=None, stiffeners=False, size=40.0, plate_siz
                                                       "box": [[-big, y_end, -big], [big, y_end, big]]},
                          "point": [0, y_end, (hb - tf) / 2]}],
         "combinations": [{"id": "M", "loads": [{"at": "beam_end", "M": [-m_half, 0, 0]}]}],
-        "limits": {"plate_plastic_strain": 0.05,
-                   "weld_equivalent_stress": {w: SIGMA_W_RD for w in real_welds},
-                   "weld_normal_stress": {w: SIGMA_PERP_RD for w in real_welds},
-                   "weld_plastic_strain": 0.05,
+        "limits": {"plate_plastic_strain": 0.05, "weld_plastic_strain": 0.05,
                    "bolt_tension": ft_rd, "bolt_shear": fv_rd, "bolt_interaction": [1.0, 1 / 1.4]},
         "analysis": {"mode": mode, "combination": "M", "max_multiplier": max_multiplier, "increments": increments,
                      "threads": 4, "weld_model": "throat",

@@ -10,6 +10,10 @@
   "M_first": 134.6252307739741,
   "first_limit": "plate end_plate plastic_strain",
   "M_bolt": null,
+  "weld_stress_reached": {
+   "normal_stress": null,
+   "equivalent_stress": null
+  },
   "rows_at_M_cbfem": [
    145.8364732056132,
    122.13776656852657,
@@ -45,6 +49,10 @@
   "M_first": 288.41677461057685,
   "first_limit": "plate end_plate plastic_strain",
   "M_bolt": 337.5359580388068,
+  "weld_stress_reached": {
+   "normal_stress": null,
+   "equivalent_stress": null
+  },
   "rows_at_M_cbfem": [
    241.94207776807778,
    244.84073998814,
@@ -80,6 +88,10 @@
   "M_first": 261.343436923833,
   "first_limit": "bolt R1 tension",
   "M_bolt": 261.343436923833,
+  "weld_stress_reached": {
+   "normal_stress": null,
+   "equivalent_stress": null
+  },
   "rows_at_M_cbfem": [
    169.65234065010063,
    161.44431854609854,
@@ -115,6 +127,10 @@
   "M_first": 258.39830900881304,
   "first_limit": "bolt R2 tension",
   "M_bolt": 258.39830900881304,
+  "weld_stress_reached": {
+   "normal_stress": null,
+   "equivalent_stress": null
+  },
   "rows_at_M_cbfem": [
    167.51250690730689,
    168.126084026524,
@@ -147,9 +163,13 @@
   "M_cbfem": 613.0,
   "M_cm": 784.0,
   "idea_collapse": "Bolt collapse",
-  "M_first": 489.7509234312938,
-  "first_limit": "weld flange_top_outer normal_stress",
+  "M_first": 664.6254196895081,
+  "first_limit": "bolt R1 tension",
   "M_bolt": 664.6254196895081,
+  "weld_stress_reached": {
+   "normal_stress": 0.7989411475225021,
+   "equivalent_stress": 0.952057912641199
+  },
   "rows_at_M_cbfem": [
    498.34075842435846,
    456.96684027624025,
@@ -164,11 +184,11 @@
    116,
    5
   ],
-  "weld_u_at_first": 0.8828515284435221,
+  "weld_u_at_first": 1.1922248999440854,
   "weld_u_idea": 0.983,
-  "plate_strain_at_first": 0.35477958034504786,
+  "plate_strain_at_first": 2.6155399574153715,
   "plate_strain_idea": 1.36,
-  "bolt_u_at_first": 0.84581763623453,
+  "bolt_u_at_first": 1.0,
   "bolt_u_idea": 0.9979,
   "equilibrium_error": 0.006569997219316901,
   "nodes": 83933,
@@ -182,9 +202,13 @@
   "M_cbfem": 618.0,
   "M_cm": 791.0,
   "idea_collapse": "Bolt collapse",
-  "M_first": 564.9612746169793,
-  "first_limit": "weld flange_bot_outer normal_stress",
+  "M_first": 686.464670779434,
+  "first_limit": "bolt R1 tension",
   "M_bolt": 686.464670779434,
+  "weld_stress_reached": {
+   "normal_stress": 0.9141768197685749,
+   "equivalent_stress": 0.9925485843336923
+  },
   "rows_at_M_cbfem": [
    489.6281114323114,
    463.61326658426657,
@@ -199,11 +223,11 @@
    66,
    5
   ],
-  "weld_u_at_first": 0.8769176689701985,
+  "weld_u_at_first": 1.175805030935452,
   "weld_u_idea": 0.9839,
-  "plate_strain_at_first": 1.0865546229569043,
+  "plate_strain_at_first": 3.3765428126819517,
   "plate_strain_idea": 1.58,
-  "bolt_u_at_first": 0.8852060880317307,
+  "bolt_u_at_first": 1.0,
   "bolt_u_idea": 0.9899,
   "equilibrium_error": 0.006311782753338999,
   "nodes": 84544,
@@ -220,6 +244,10 @@
   "M_first": 415.95792303503293,
   "first_limit": "bolt R1 tension",
   "M_bolt": 415.95792303503293,
+  "weld_stress_reached": {
+   "normal_stress": 1.1684453614834065,
+   "equivalent_stress": 1.242731650025887
+  },
   "rows_at_M_cbfem": [
    267.4573627961628,
    256.82897054817056,
@@ -252,9 +280,13 @@
   "M_cbfem": 641.0,
   "M_cm": 627.0,
   "idea_collapse": "Bolt collapse",
-  "M_first": 587.2590311112472,
-  "first_limit": "weld flange_bot_outer normal_stress",
+  "M_first": 689.6180786697033,
+  "first_limit": "bolt R1 tension",
   "M_bolt": 689.6180786697033,
+  "weld_stress_reached": {
+   "normal_stress": 0.916160734962944,
+   "equivalent_stress": 0.9843616290035712
+  },
   "rows_at_M_cbfem": [
    498.3825801643802,
    453.9704181522182,
@@ -269,11 +301,11 @@
    41,
    4
   ],
-  "weld_u_at_first": 0.8924844679769955,
+  "weld_u_at_first": 1.1350529279871227,
   "weld_u_idea": 0.9813,
-  "plate_strain_at_first": 0.5175013912967122,
+  "plate_strain_at_first": 0.8923058659711741,
   "plate_strain_idea": 1.13,
-  "bolt_u_at_first": 0.8944058912755338,
+  "bolt_u_at_first": 1.0,
   "bolt_u_idea": 0.9924,
   "equilibrium_error": 0.006633354244002634,
   "nodes": 81767,
@@ -287,9 +319,13 @@
   "M_cbfem": 506.0,
   "M_cm": 519.0,
   "idea_collapse": "Bolt collapse",
-  "M_first": 507.656515971632,
-  "first_limit": "weld flange_bot_outer normal_stress",
+  "M_first": 554.24925490923,
+  "first_limit": "bolt R1 interaction",
   "M_bolt": 556.3533527114063,
+  "weld_stress_reached": {
+   "normal_stress": 1.0032737469795099,
+   "equivalent_stress": 1.0884850434226367
+  },
   "rows_at_M_cbfem": [
    379.4550626282626,
    369.1280779202779,
@@ -304,11 +340,11 @@
    117,
    0
   ],
-  "weld_u_at_first": 0.8672785408311766,
+  "weld_u_at_first": 1.0111696103902643,
   "weld_u_idea": 0.9833,
-  "plate_strain_at_first": 1.9055827434901806,
+  "plate_strain_at_first": 3.019344280479779,
   "plate_strain_idea": 1.15,
-  "bolt_u_at_first": 0.9352249594492048,
+  "bolt_u_at_first": 0.9970942944707992,
   "bolt_u_idea": 0.9922,
   "equilibrium_error": 0.007330764189894757,
   "nodes": 82786,
@@ -325,6 +361,10 @@
   "M_first": 248.17762855515747,
   "first_limit": "bolt R1 tension",
   "M_bolt": 248.17762855515747,
+  "weld_stress_reached": {
+   "normal_stress": null,
+   "equivalent_stress": null
+  },
   "rows_at_M_cbfem": [
    172.86593138053135,
    155.5774958720759,
@@ -357,9 +397,13 @@
   "M_cbfem": 642.0,
   "M_cm": 702.0,
   "idea_collapse": "Bolt collapse",
-  "M_first": 576.0388066618332,
-  "first_limit": "weld flange_bot_outer normal_stress",
+  "M_first": 672.7092666917434,
+  "first_limit": "bolt R1 tension",
   "M_bolt": 672.7092666917434,
+  "weld_stress_reached": {
+   "normal_stress": 0.8972567081960018,
+   "equivalent_stress": 0.9521905274335555
+  },
   "rows_at_M_cbfem": [
    507.8026382964383,
    458.50465547225554,
@@ -374,11 +418,11 @@
    51,
    0
   ],
-  "weld_u_at_first": 0.9101931094477502,
+  "weld_u_at_first": 1.1438703250902857,
   "weld_u_idea": 0.9833,
-  "plate_strain_at_first": 0.4628743580783959,
+  "plate_strain_at_first": 0.9255459137112818,
   "plate_strain_idea": 1.43,
-  "bolt_u_at_first": 0.8967126355685551,
+  "bolt_u_at_first": 1.0,
   "bolt_u_idea": 0.9940000000000001,
   "equilibrium_error": 0.006522259887314159,
   "nodes": 82740,
@@ -395,6 +439,10 @@
   "M_first": 408.97775896370575,
   "first_limit": "bolt R1 tension",
   "M_bolt": 408.97775896370575,
+  "weld_stress_reached": {
+   "normal_stress": 1.1984165101444364,
+   "equivalent_stress": 1.2570288026918641
+  },
   "rows_at_M_cbfem": [
    271.80140314020315,
    251.26673403613404,
@@ -430,6 +478,10 @@
   "M_first": 361.68845312449446,
   "first_limit": "bolt R1 tension",
   "M_bolt": 361.68845312449446,
+  "weld_stress_reached": {
+   "normal_stress": 1.2314247037992547,
+   "equivalent_stress": 1.2895820944136211
+  },
   "rows_at_M_cbfem": [
    267.6897868841869,
    255.96397683217683,

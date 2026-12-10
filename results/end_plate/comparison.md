@@ -7,7 +7,7 @@
 | Наш расчёт | -2.0 % | 3.3 % | -11.0…+8.2 % | 248 | 299 |
 | Ручной расчёт из отчёта | +3.7 % | 8.5 % | -16.3…+28.0 % | 114 | 185 |
 
-Посчитано 300 из 300. Время на случай: среднее 2.9 с, наибольшее 10.7 с.
+Посчитано 300 из 300. Время на случай: среднее 3.0 с, наибольшее 10.7 с.
 
 Повторить: `.venv/Scripts/python.exe examples/end_plate/verify_shell.py --all --json runs/ep_shell/table.json`, затем `examples/end_plate/summary.py runs/ep_shell/table.json --report results/end_plate`.
 
@@ -137,7 +137,7 @@
 | 122 | 24 | M20 | 381.6 | 381 | 351 | +0.2 % | bolt R1 tension | 3 |
 | 123 | 16 | M20 | 327.4 | 344 | 393 | -4.8 % | bolt R1 tension | 2 |
 | 124 | 24 | M27 | 604.4 | 613 | 784 | -1.4 % | bolt R1 tension | 2 |
-| 125 | 26 | M27 | 630.3 | 638 | 698 | -1.2 % | weld flange_top_outer normal_stress | 2 |
+| 125 | 26 | M27 | 640.6 | 638 | 698 | +0.4 % | bolt R1 interaction | 2 |
 | 126 | 22 | M24 | 506.3 | 496 | 463 | +2.1 % | bolt R1 tension | 2 |
 | 127 | 18 | M20 | 350.3 | 360 | 378 | -2.7 % | bolt R1 tension | 2 |
 | 128 | 26 | M16 | 256.9 | 258 | 226 | -0.4 % | bolt R1 tension | 3 |
